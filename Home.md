@@ -3,6 +3,24 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the Concepts page.
 
+## Dependencies
+These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is optional.
+* Vault 1.7.3 or newer **[Hard Dependency]**
+* Any economy plugin which uses Vault (like EssentialsX) **[Hard Dependency]**
+* QuickShop 4.0.2.9 or newer **[Soft Dependency]**
+* LuckPerms 5.1.15 or newer **[Soft Dependency]**
+
+## First-Time Installation
+1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
+2. Ensure that Vault and an economy plugin are also included in the "plugins" folder.
+3. Run the server, then stop the server. Konquest will create its default configuration files in the "plugins/Konquest" folder.
+4. Edit the core.yml and upgrades.yml configuration files to your liking.
+
+## Installing Updates
+1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
+2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
+3. Edit the new core.yml and upgrades.yml configuration files to your liking.
+
 ## This plugin is in BETA and has been written from scratch, so expect there to be bugs and issues.
 I have chosen to keep the source code for this plugin on a private repository for now. That may change in the future.
 Please use the [Issues](https://github.com/Rumsfield/konquest-doc/issues) tracker of this repository to submit any bugs, problems or feature requests. Thank you.
