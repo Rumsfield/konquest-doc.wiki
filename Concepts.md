@@ -41,6 +41,7 @@ Towns and their claimed territory offer several protections:
 * Prevents enemy players from using switches, buttons, pressure plates and doors.
 * Applies the Mining Fatigue potion effect to enemy players to slow their mining speed.
 * Blocks all non-resident kingdom members from editing blocks or interacting with entities (e.g. animals).
+
 Towns **DO NOT** prevent enemies from modifying blocks within claimed land. This allows enemies to mine through walls/doors and build over obstacles. However, when there are no online members of a kingdom, enemies cannot modify or capture towns (`core.kingdoms.no_enemy_edit_offline`).
 
 ### Claiming Land
