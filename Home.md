@@ -18,6 +18,7 @@ These are other plugins that must be included on the server which Konquest relie
 2. Ensure that Vault and an economy plugin are also included in the "plugins" folder.
 3. Run the server, then stop the server. Konquest will create its default configuration files in the "plugins/Konquest" folder.
 4. Edit the core.yml and upgrades.yml configuration files to your liking.
+5. Follow the [Konquest Setup Guide](https://github.com/Rumsfield/konquest-doc/wiki/Setup) page on how to set up your kingdoms on the server.
 
 ## Installing Updates
 1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
