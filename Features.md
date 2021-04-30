@@ -44,7 +44,7 @@ Barbarian players cannot settle towns, however they can create camps to protect 
 Ruins are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable.
 
 ### Monument Loot
-Chests within town monuments will periodically re-fill with random loot items. See the Loot Table page for details on all possible items and probabilities.
+Chests within town monuments will periodically re-fill with random loot items. See the [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table) page for details on all possible items and probabilities.
 
 ### Stats & Accomplishment Titles
-Konquest tracks stats per-player, from things like towns settled and land claimed to mobs killed and music discs played. From these stat values, players can unlock different title prefixes to apply to their names in the chat box. See the Stats and Accomplishments pages for details.
+Konquest tracks stats per-player, from things like towns settled and land claimed to mobs killed and music discs played. From these stat values, players can unlock different title prefixes to apply to their names in the chat box. See the [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats) and [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments) pages for details.
