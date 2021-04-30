@@ -5,10 +5,10 @@ Plugin concepts, configuration, commands and more details are broken out into th
 
 ## Dependencies
 These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is optional.
-* Vault 1.7.3 or newer **[Hard Dependency]**
-* Any economy plugin which uses Vault (like EssentialsX) **[Hard Dependency]**
-* QuickShop 4.0.2.9 or newer **[Soft Dependency]**
-* LuckPerms 5.1.15 or newer **[Soft Dependency]**
+* [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
+* Any economy plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
+* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.2.9 or newer **[Soft Dependency]**
+* [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.1.15 or newer **[Soft Dependency]**
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
