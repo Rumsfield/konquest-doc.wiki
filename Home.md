@@ -4,5 +4,6 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the Concepts page.
 
 ## This plugin is in BETA and has been written from scratch, so expect there to be bugs and issues.
-Please use the Issues tracker of this repository to submit any bugs, problems or feature requests. Thank you.
+I have chosen to keep the source code for this plugin on a private repository for now. That may change in the future.
+Please use the [Issues](https://github.com/Rumsfield/konquest-doc/issues) tracker of this repository to submit any bugs, problems or feature requests. Thank you.
 
