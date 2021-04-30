@@ -29,8 +29,9 @@ Any player which is not a Barbarian may settle a new town with the **/k settle (
 
 A new town will spawn a copy of the kingdom’s Monument Template in the center, and claim a small area of chunks around it (`core.towns.init_radius`). The more towns a player settles or is lord of, the higher the cost will be for the next settlement (`core.favor.cost_settle_increment`). Players cannot remove towns, nor move the town monument once it's been placed.
 
-_Example chunk grid showing a Town with 9 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 ![town chunks](https://github.com/Rumsfield/konquest-doc/blob/main/img/konquest_chunks.png)
+
+_Example chunk grid showing a Town with 9 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 
 The player that settles a new town becomes the town lord. Towns have a resident list of players who are allowed to modify blocks and access containers within town land. The town lord can promote some residents to knights, who are then able to add/kick other residents to/from the town. Any kingdom member can teleport to any town within their kingdom using **/k travel (town)**. This allows kingdom members to easily help defend against raids, in addition to visiting towns that grow into trading hubs or have strategic importance.
 
@@ -45,10 +46,38 @@ Towns **DO NOT** prevent enemies from modifying blocks within claimed land. This
 ### Claiming Land
 The Minecraft world is divided into areas of land called chunks. A chunk is a 16x16 block area, and can be visualized by pressing F3+G in-game. These chunks are the areas of land which can be claimed as parts of towns. By default, all chunks in the world are "The Wild" and unclaimed. Any player can claim land for any town in their own kingdom. When a player is standing in an adjacent wild chunk, the **/k claim** command will add the chunk to that town’s area. Players must spend favor to claim chunks (`core.favor.cost_claim`).
 
-_Example chunk grid showing a Town with 17 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 ![Town claimed chunks](https://github.com/Rumsfield/konquest-doc/blob/main/img/konquest_chunks_2.png)
+
+_Example chunk grid showing a Town with 17 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 
 Note that the Monument is still considered the Town center, even if the claimed land does not place it at the geometric center. All town territory must be contiguous, that is no breaks in claimed chunks.
 
 The **/k map** command will print a text map in the chat box of nearby chunk status. Gray “-” means unclaimed wilderness. Green-colored symbols are friendly claims, and red-colored symbols are enemy claims. Using **/k map far** will print a larger map. Using **/k map auto** will print a new map when the player enters a new chunk. The map also includes a proximity value in the bottom-right, which is the distance in chunks to the center of the nearest territory. If that is an enemy town, it will be colored red, and green for a friendly town, else gray. 
 
+### Upgrading Towns
+There are a variety of upgrades which town lords can purchase for their towns. Each upgrade offers an improvement or bonus mechanic to an individual town. Upgrades have a favor cost, plus a population requirement. A town's population is equal to the number of residents, including the town lord and knights. Some upgrades have multiple levels, where each level must be purchased prior to the next. Town lords use the **/k town (town) upgrade** command to open an inventory GUI menu which lists the available town upgrades, shown below.
+
+![town upgrade menu](https://github.com/Rumsfield/konquest-doc/blob/main/img/town_upgrade_menu.png)
+
+Each item lists a description, cost and population requirement. Clicking on an item attempts to apply the upgrade to the town. Applied upgrades will be shown in the town info message using **/k info (town)**. If, at some point in the future, a town loses residents and a purchased upgrade no longer meets the population requirement, that upgrade will automatically down-grade to a lower level until it's disabled. Increasing the population of the town will re-enable the upgrade, and re-purchasing it is not necessary.
+
+Town upgrade costs and population requirements can be configured in the upgrades.yml file.
+
+### Iron Golem Protection
+Iron Golems near town monuments will attack enemy players who enter the town border (`core.kingdoms.golem_attack_enemies`). Likewise, when a targeted enemy leaves the town, the Iron Golem(s) will stop their pursuit. When a town is captured, the Iron Golems will join sides with the controlling kingdom and attack the new enemy players. Players may build Iron Golems normally around their towns to offer protection. Iron Golems within friendly town land cannot be damaged by kingdom members (`core.kingdoms.attack_friendly_golems`).
+
+### Monument Loot
+If a kingdom's monument template structure includes any chests, then those chests will be copied into that kingdom's town monuments as loot chests. The Konquest plugin periodically (`core.monuments.loot_refresh`) fills loot chests with a configurable number of random items (`core.monuments.loot_count`). These items range from food, diamonds, or enchanted books. This provides an incentive for players to settle multiple towns, as well as reduces the grind for items needed to raid effectively.
+
+### Raiding Enemy Towns
+When a player enters an enemy town, all enemy players online will be notified of their intrusion. Players may break and place blocks (except containers) within the enemy town. Players may also break blocks within the enemy town monument, notably the Critical Blocks (`core.monuments.critical_block`). Players must destroy all of the Critical Blocks within the town monument in order to capture the town (`core.monuments.destroy_amount`). The attacking player which destroys the last Critical Block captures the town and becomes the town's new lord.
+
+Enemy players inside of town land will have the Mining Fatigue I potion effect placed on them. This will slow down the rate at which enemies can mine blocks. Enemies cannot interact with redstone switches like buttons, levers or pressure plates, but can however still mine through doors and walls. Once a town has been captured, there is a cooldown period until the town can be captured again (`core.towns.capture_cooldown`). If the town monument is damaged but not captured, there is another cooldown period until the monument re-generates all of its blocks (`core.monuments.damage_regen`).
+
+There are several methods for finding enemy towns in the world:
+* If a player has the `konquest.compass` permission, holding a compass will point to the nearest enemy town.
+* Using the **/k map** command will tell you the proximity to the nearest territory, friendly or enemy.
+* Using the **/k spy** command will provide an unexplored map item centered on the nearest enemy town, and a white marker for player position.
+
+### Defending Friendly Towns
+Players may travel to towns within their own kingdom to help defend them from enemy raids. Traveling with the **/k travel <name>** command costs favor (`core.favor.cost_travel`). Once a player travels, there is a cooldown period until that player can travel again (`core.towns.travel_cooldown`). To provide an incentive to assist, defending players will be rewarded with favor upon traveling to a town under attack (`core.favor.rewards.defend_raid`).
