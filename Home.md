@@ -3,6 +3,9 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the Concepts page.
 
+## Versions
+Starting with the initial public release v0.1.0, Konquest is made only for Minecraft Spigot/Paper version 1.16.5. Other versions have not been tested and are not guaranteed to work.
+
 ## Dependencies
 These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is optional.
 * [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
