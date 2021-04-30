@@ -10,7 +10,126 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
 For details on the settings within core.yml and upgrades.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
 
 ## core.yml
-
+```
+# Core Konquest Settings
+# core:
+#  debug:                           Enable debug messages for verbose console messages (true/false)
+#  world_name:                      Primary world name, this world is the only place that players can settle towns (string)
+#  save_interval:                   Save interval in minutes, 0 to disable (integer >= 0)
+#  community_link:                  URL which will appear in the /k community link icon (string)
+#  accomplishment_prefix:           Enable the usage of accomplishment prefixes applied to player names (true/false)
+#  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
+#  format_chat_messages:            Enable Konquest formatting chat messages, which overrides all other plugin chat formatting (true/false)
+#  travel_wild_random_radius:       Radius in blocks from the center of the primary world for random wild travel (integer > 0)
+#  integration:
+#    quickshop:                     Enable plugin integration with QuickShop (true/false)
+#    luckperms:                     Enable plugin integration with LuckPerms (true/false)
+#  kingdoms:
+#    capital_suffix:                Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
+#    capital_pvp:                   Allow player damage in capitals (true/false)
+#    protect_containers_use:        Prevent players in other kingdoms using containers in claimed land (true/false)
+#    protect_containers_break:      Prevent players in other kingdoms breaking containers in claimed land (true/false)
+#    no_enemy_enter:                Prevent enemy players from entering Kingdom Capitals (true/false)
+#    no_enemy_travel:               Prevent enemy players from traveling within Kingdom territory (true/false)
+#    no_enemy_edit_offline:         Prevent enemy players from breaking any blocks in a Kingdom with no players online (true/false)
+#    no_enemy_edit_offline_warmup:  Time in seconds when a Kingdom is protected from when the minimum player disconnects (integer >= 0)
+#    no_enemy_edit_offline_minimum: Number of players required for a Kingdom to be protected (integer >= 0)
+#    smallest_exp_boost_percent:    Percentage boost EXP gain for the smallest kingdom (0 to disable, 0 - 100)
+#    offline_timeout_days:          Time in days a player must be offline to be removed from their Kingdom (0 to disable, integer >= 0)
+#    golem_attack_enemies:          Force iron golems to attack enemy players (true/false)
+#    attack_friendly_golems:        Allow players to attack iron golems inside of friendly towns (true/false)
+#    max_player_diff:               Kingdoms with this many players more than other Kingdoms will not accept new players (0 to disable, integer >= 0)
+#    allow_exile_switch:            Allow barbarians to join any kingdom, even when exiled (true) or prevent exiled barbarians from switching kingdoms (false) (true/false)
+#  towns:
+#    min_settle_height:             Minimum height level for new town settlements (0 to disable, 0 - 256)
+#    max_settle_height:             Maximum height level for new town settlements (0 to disable, 0 - 256), Note, if max_settle_height is less than min_settle_height, things might break!
+#    min_distance_town:             Minimum distance in chunks between Towns and other Towns (integer >= 0)
+#    min_distance_capital:          Minimum distance in chunks between Towns and Capitals (integer >= 0)
+#    init_radius:                   Radius of initial settlements. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
+#    capture_cooldown:              Time in seconds before a town can be captured again (integer >= 0)
+#    raid_alert_cooldown:           Time in seconds between raid alerts for Towns (integer >= 0)
+#    travel_cooldown:               Time in seconds for travel cool-down (integer >= 0)
+#    enable_upgrades:               Enable town upgrades and the upgrade GUI menu (true/false)
+#  camps:
+#    init_radius:                   Radius of camps for barbarians. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
+#  monuments:
+#    critical_block:                Blocks which must be destroyed to capture a town monument (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    destroy_amount:                Amount of each destroy_blocks that must be destroyed to capture a town monument (integer >= 0)
+#    damage_regen:                  The time in seconds it takes a damaged monument to regenerate after being attacked (integer >= 0)
+#    loot_refresh:                  Time in seconds between monument loot refresh (integer >= 0)
+#    loot_count:                    Number of loot items to appear in monument loot chests (integer >= 0)
+#  ruins:
+#    critical_block:                Blocks which must be destroyed to capture a ruin (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    capture_cooldown:              Time in seconds between ruin captures (integer >= 0)
+#    respawn_cooldown:              Time in seconds for ruin golems to respawn (integer >= 0)
+#    capture_reward_favor:          Amount of Favor rewarded to players upon ruin capture (integer >= 0)
+#    capture_reward_exp:            Amount of experience rewarded to players upon ruin capture (integer >= 0)
+#  favor:
+#    cost_spy:                      Cost to use the spy command (decimal >= 0)
+#    cost_settle:                   Cost to settle a new Town (decimal >= 0)
+#    cost_settle_increment:         Additional cost for each town settled (decimal >= 0)
+#    cost_rename:                   Cost to rename a Town (decimal >= 0)
+#    cost_claim:                    Cost to claim land (decimal >= 0)
+#    cost_travel:                   Cost to travel (decimal >= 0)
+#    cost_travel_per_chunk:         Additional cost to travel per-chunk (decimal >= 0)
+#    allow_travel_always:           Allow players to travel even when they can't pay the cost (true/false)
+#    rewards:
+#      settle_town:                 Quest reward for settling a town, requires konquest.directive.settle permission (integer >= 0)
+#      claim_land:                  Quest reward for claiming land, requires konquest.directive.claim permission (integer >= 0)
+#      build_town:                  Quest reward for building in a town, requires konquest.directive.build permission (integer >= 0)
+#      create_golem:                Quest reward for creating an iron golem in a friendly town, requires konquest.directive.golem permission (integer >= 0)
+#      craft_armor:                 Quest reward for crafting iron armor, requires konquest.directive.armor permission (integer >= 0)
+#      enchant_item:                Quest reward for enchanting an item, requires konquest.directive.enchant permission (integer >= 0)
+#      attack_town:                 Quest reward for attacking an enemy town, requires konquest.directive.attack permission (integer >= 0)
+#      capture_town:                Quest reward for capturing an enemy town, requires konquest.directive.capture permission (integer >= 0)
+#      kill_enemy:                  Quest reward for killing an enemy, requires konquest.directive.kill permission (integer >= 0)
+#      defend_raid:                 Reward for defending a town from attack, does not require any permission (integer >= 0)
+#  combat:
+#    prevent_command_on_proximity:  Enable combat tagging when enemies are in close priximity (true/false) (NOT CURRENTLY IMPLEMENTED)
+#    prevent_command_on_damage:     Enable combat tagging when damaged by an enemy (true/false)
+#    enemy_proximity_chunks:        Distance in chunks for proximity combat tag (integer >= 0) (NOT CURRENTLY IMPLEMENTED)
+#    enemy_damage_cooldown_seconds: Time in seconds for combat tag cooldown (integer >= 0)
+#    prevent_command_list:          List of commands to prevent while combat tagged, each command belongs on its own line, e.g. - home (string list)
+# 
+# /!\ DO NOT MODIFY VERSION /!\
+```
 
 ## upgrades.yml
-
+```
+# Town Upgrades
+# Instructions: Change costs and populations values for each upgrade level.
+#   Set a costs line to -1 to disable that upgrade's level. DO NOT add or remove lines.
+#   For example: Loot upgrade level 1 costs 100, level 2 costs 200, level 3 is disabled.
+#      loot:
+#        costs:
+#        - 100
+#        - 200
+#        - -1
+# Upgrades:
+#   loot: Monument Loot
+#     Level 1: Adds 1 more loot item per chest
+#     Level 2: Adds 2 more loot items per chest
+#     Level 3: Adds 3 more loot items per chest
+#   drops: Animal Drops
+#     Level 1: Animal mobs drop 1 more item
+#   fatigue: Enemy Fatigue
+#     Level 1: Enemies get mining fatigue 2
+#   counter: Counter-Intelligence
+#     Level 1: Prevent spy maps from locating this town
+#     Level 2: Prevent compasses from pointing to this town
+#   health: Health Buff
+#     Level 1: Adds 1 heart to friendly health bars
+#     Level 2: Adds 2 hearts to friendly health bars
+#     Level 3: Adds 3 hearts to friendly health bars
+#   damage: Prevent Damage
+#     Level 1: Prevents all fire spread
+#     Level 2: Prevents all explosions
+#   watch: Town Watch
+#     Level 1: Prevents enemy raids unless at least 1 resident is online
+#     Level 2: Prevents enemy raids unless at least 2 residents are online
+#     Level 3: Prevents enemy raids unless at least 3 residents are online
+#   enchant: Better Enchantments
+#     Level 1: Raises enchantment offers by 1 level
+# 
+# /!\ DO NOT MODIFY VERSION /!\
+```
