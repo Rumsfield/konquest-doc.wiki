@@ -7,3 +7,18 @@ The overall steps for setup are:
 3. Build a monument structure within the capital
 4. Create the monument template
 5. Save & repeat for all desired kingdoms
+
+## 1 Create a Kingdom
+blurb
+
+## 2 Claim Capital Land
+blurb
+
+## 3 Build a Monument Structure
+blurb
+
+## 4 Create a Monument Template
+blurb
+
+## 5 Save & Repeat
+blurb
