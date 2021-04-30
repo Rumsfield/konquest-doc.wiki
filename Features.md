@@ -1,2 +1,50 @@
 # Konquest Features
-TODO
+The Konquest plugin implements many features and mechanics which allow server admins to create a fun and engaging experience. Most features are configurable. See the Configuration page for a full list of configuration options.
+
+## Feature Summary
+* Specify a single world name as the primary world for Konquest. Players can only settle towns in the primary world, but may still explore other worlds for resources.
+* Create any number of kingdoms for players to join, with relative name coloring based on friend/foe.
+* Claim land for kingdom capitals as a safe zone to build per-kingdom spawn areas.
+* Prevent enemies from accessing or breaking containers within town land.
+* Prevent enemies from entering kingdom capitals.
+* Settle towns and claim chunks of land to grow kingdom territory.
+* Travel (teleport) between friendly towns in your kingdom.
+* Allow players to always travel even if they run out of favor.
+* Manage residents of towns, promote some to knights with add/kick access.
+* Prevent non-residents of towns from interacting with any blocks or entities (anti-grief).
+* Control whether kingdoms can be raided when there are little to no players online.
+* Give an EXP orb drop boost to players in the smallest kingdom to incentivize joining.
+* Make iron golems attack enemy players that raid towns.
+* Force players that have been offline for too long to be removed from town resident lists.
+* Control town settlement constraints, such as min/max height and distance between other territories.
+* Set how much land new towns start with.
+* Enable or disable town upgrades, and set their costs and population requirements.
+* Set cooldown durations, such as time between town captures, traveling and raid alerts.
+* Customize kingdom monument templates with the critical block type, amount and loot amount and refresh time.
+* Set how large barbarian camps are.
+* Create ruin territories and customize their critical block types, cooldowns and rewards.
+* Customize the favor cost of all commands and quest rewards.
+* Enable or disable combat tagging, and prevent players from using a customized list of commands while tagged.
+* Track player stats and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
+* Allow players to complete tutorial quests (directives) for favor rewards.
+* Enable or disable plugin chat formatting.
+* Integrate with the QuickShop plugin to add chest shop features within town land.
+* Integrate with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
+
+## Select Features
+Here are more details on specific plugin features.
+
+### Name Colors
+All player names in chat and above player models are colored relatively: All enemies appear red, barbarians appear yellow and friendlies appear green. So two enemy players will see each other as red, while two friendly players will see each other as green.
+
+### Barbarian Camps
+Barbarian players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
+
+### Ruins
+Ruins are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable.
+
+### Monument Loot
+Chests within town monuments will periodically re-fill with random loot items. See the Loot Table page for details on all possible items and probabilities.
+
+### Stats & Accomplishment Titles
+Konquest tracks stats per-player, from things like towns settled and land claimed to mobs killed and music discs played. From these stat values, players can unlock different title prefixes to apply to their names in the chat box. See the Stats and Accomplishments pages for details.
