@@ -2,6 +2,9 @@ Plugin Info
 * [Home](https://github.com/Rumsfield/konquest-doc/wiki)
 * [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts)
 * [Features](https://github.com/Rumsfield/konquest-doc/wiki/Features)
+  * [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table)
+  * [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats)
+  * [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments)
 * [Integrations](https://github.com/Rumsfield/konquest-doc/wiki/Integrations)
 
 Server Help
