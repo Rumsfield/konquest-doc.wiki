@@ -19,7 +19,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Force players that have been offline for too long to be removed from town resident lists.
 * Control town settlement constraints, such as min/max height and distance between other territories.
 * Set how much land new towns start with.
-* Enable or disable town upgrades, and set their costs and population requirements.
+* Enable or disable [town upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades), and set their costs and population requirements.
 * Set cooldown durations, such as time between town captures, traveling and raid alerts.
 * Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
 * Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
