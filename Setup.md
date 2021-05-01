@@ -1,5 +1,5 @@
 # Konquest Setup Guide
-This page outlines the steps necessary to use Konquest on a Spigot or Paper server. You should have complete the first-time installation steps on the [Home](https://github.com/Rumsfield/konquest-doc/wiki#first-time-installation) page, and included Vault and your desired economy plugin on your server. This guide will continue assuming the default core.yml and upgrades.yml configuration files.
+This page outlines the steps necessary to use Konquest on a Spigot or Paper server. You should have completed the first-time installation steps on the [Home](https://github.com/Rumsfield/konquest-doc/wiki#first-time-installation) page, and included Vault and your desired economy plugin on your server. This guide will continue assuming the default core.yml and upgrades.yml configuration files.
 
 The overall steps for setup are:
 1. Create a kingdom
@@ -38,7 +38,7 @@ The overall steps for setup are:
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_3_structure.png)
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_3_structure_spawn.png)
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_3_structure_criticals.png)
-* In the example images, the structure uses half of the area for the spawn (bedrock block) and includes a single-chest as a loot chest. Inside of the structure in the other half of the plot are 12 critical (obsidian) blocks.
+* In the example images, the structure uses half of the area for the spawn (bedrock block) and includes a single-chest as a [loot chest](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table). Inside of the structure in the other half of the plot are 12 critical (obsidian) blocks.
 
 ## 4 Create a Monument Template
 * Once the structure is built, place a block in an upper corner of the plot. This will be used to help define the template region.
@@ -54,10 +54,13 @@ The overall steps for setup are:
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_4_region_red.png)
 * When the particles are green, click on the upper corner block. The particles should now be stuck in place.
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_4_region_done.png)
-* Click on the block for the travel/spawn point of the monument.
+* Click on the block for the travel/spawn point of the monument. In the example image, the bedrock block in the grass is the travel point.
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_4_success.png)
+* After successfully creating the monument template, remove the upper corner block. Whatever is inside of the green particle region will be copied into every town of this kingdom!
+* You may edit the blocks within the monument template region if you want to change the monument, without re-creating the region. All town monuments will update to the current monument template after a server re-start. Only re-create the region if you need to change its height for a taller monument, or if you move the physical location of the monument template structure within the capital.
 
 ## 5 Save & Repeat
 * After successfully creating a new monument template, save to file by typing **/k admin save**. Players may now join this kingdom and settle towns.
 * To double-check a monument template location, type **/k admin monument (name) show** to display the particle box around a valid template for a short duration of time.
+* Build any other structures within the kingdom capital that you like! It is basically a spawn area for the kingdom members. Set the capital spawn point by standing at the desired location and type **/k admin settravel**.
 * Repeat these steps for ever kingdom you want to include in your server. Kingdoms can each have unique monument templates.
