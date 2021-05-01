@@ -4,6 +4,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 ## Feature Summary
 * Specify a single world name as the primary world for Konquest. Players can only settle towns in the primary world, but may still explore other worlds for resources.
 * Create any number of kingdoms for players to join, with relative name coloring based on friend/foe.
+* Set whether players can switch kingdoms or are stuck with the first one they join.
 * Claim land for kingdom capitals as a safe zone to build per-kingdom spawn areas.
 * Prevent enemies from accessing or breaking containers within town land.
 * Prevent enemies from entering kingdom capitals.
