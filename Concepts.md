@@ -82,3 +82,16 @@ There are several methods for finding enemy towns in the world:
 
 ### Defending Friendly Towns
 Players may travel to towns within their own kingdom to help defend them from enemy raids. Traveling with the **/k travel <name>** command costs favor (`core.favor.cost_travel`). Once a player travels, there is a cooldown period until that player can travel again (`core.towns.travel_cooldown`). To provide an incentive to assist, defending players will be rewarded with favor upon traveling to a town under attack (`core.favor.rewards.defend_raid`).
+
+### Offline Raiding
+There are several mechanics which prevent your towns from being raided while you are offline, and prevent you from raiding enemy towns when there is no one to defend. Ideally, when there are players online from all kingdoms, they will travel to towns under attack to help defend. But what if one kingdom has far more players online? Nobody likes having their work destroyed while they're offline. Luckily Konquest includes some mechanics to help prevent that from happening.
+
+* **Maximum kingdom player difference** is a setting that prevents any one kingdom from having too many members. Players cannot join kingdoms which have too many more members than any other. For example, if this setting is 3, and kingdom A has 10 members but kingdom B has 13, then players cannot join kingdom B.
+  * `core.kingdoms.max_player_diff` - The maximum difference in kingdom members. Set to 0 to disable this mechanic.
+
+* **Minimum online players** is a group of settings in the core.yml config file that control how many players in a kingdom must be online for raiding to happen. If the number of online players in a kingdom goes below a threshold setting, then that kingdom becomes protected from raids, with an optional warmup time. For example, if the kingdom of Camelot has a threshold of 3 and a warmup timer of 5 minutes, and if its 3rd online player leaves only 2 remaining online players, then the kingdom will become protected from raids in 5 minutes from that point. The warmup timer can prevent defenders from abusing the protection by leaving intentionally.
+  * `core.kingdoms.no_enemy_edit_offline` - Set to true to prevent raids in kingdoms with not enough online players.
+  * `core.kingdoms.no_enemy_edit_offline_warmup` - Set a time in seconds until a kingdom is protected after there are not enough online players.
+  * `core.kingdoms.no_enemy_edit_offline_minimum` - Set the minimum number of online players until a kingdom is protected.
+
+* **Town Watch upgrade** is a town upgrade which makes a town un-raidable unless some amount of its residents are online. This mechanic is not default on all towns because not all towns are worth protecting. Some players may settle towns only as waypoints, or may abandon their towns. Having this mechanic as a town upgrade encourages players to choose which towns to protect and shapes the world in a more player-driven manner. See the Town Upgrades page for more details.
