@@ -1,3 +1,16 @@
+Table of Contents
+* [Konquest Core Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#konquest-core-concepts)
+* [Gameplay Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#gameplay-concepts)
+  * [Joining a Kingdom](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#joining-a-kingdom)
+  * [Settling a Town](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#settling-a-town)
+  * [Claiming Land](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#claiming-land)
+  * [Upgrading Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#upgrading-towns)
+  * [Iron Golem Protection](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#iron-golem-protection)
+  * [Monument Loot](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#monument-loot)
+  * [Raiding Enemy Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#raiding-enemy-towns)
+  * [Defending Friendly Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#defending-friendly-towns)
+  * [Offline Raiding](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#offline-raiding)
+
 # Konquest Core Concepts
 This plugin is focused on teams of players claiming territory and fighting other teams for control over all territory. In order to implement and expand on this core concept, Konquest provides many mechanics to survival Minecraft gameplay:
 * **Kingdoms** are global teams which players may join. Kingdoms own land claimed by their members in the world. They are fixed teams created by admins.
