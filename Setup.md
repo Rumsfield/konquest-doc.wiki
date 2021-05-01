@@ -9,16 +9,32 @@ The overall steps for setup are:
 5. Save & repeat for all desired kingdoms
 
 ## 1 Create a Kingdom
-blurb
+* Join the server and op yourself, or give yourself the `konquest.command.admin` permission, then go to a suitable location to place the kingdom capital.
+* Stand at the spot where you want the kingdom capital to be centered, and type **/k admin makekingdom (name)**.
+* The chunk you're standing in should be claimed for the new kingdom's capital, and you should see particles on the ground showing where the border is.
+* In order to ignore capital protections, type **/k admin bypass**. Admin bypass mode lets you ignore all konquest protections. When you're finished setting up, type this command again to disable it.
 
 ## 2 Claim Capital Land
-blurb
+* While standing in the single claimed chunk, type **/k map** to view the text map of your surrounding chunks. You are the arrow in the center, and if you're a barbarian like in the example image, the territory will appear red as an enemy.
+* Next, type **/k admin claim radius (value)** to claim an area of land around your current location.
+* Use the map command again to see the increase in claimed area.
 
 ## 3 Build a Monument Structure
-blurb
+* Find an area within the capital to create a 16x16 block plot of land. This will be the base for the monument structure. It does not need to be aligned with chunk boundaries.
+* Build the monument structure on the plot. It must contain at least 12 obsidian blocks, and may optionally include single-chests. Some guidelines for building monuments:
+  * Separate the spawn area from the critical block area. Players will teleport into the monument when there's a raid, and you don't want defenders spawning on top of attackers trying to break the critical blocks. Either split the area in half, like in the example image, or build multiple levels with the spawn area above the critical block area.
+  * Provide multiple entry points to the critical block area. You don't want to make it too difficult for the attackers.
+  * Keep in mind that attackers can break any monument block, but defenders cannot. Neither group can place blocks.
 
 ## 4 Create a Monument Template
-blurb
+* Once the structure is built, place a block in an upper corner of the plot. This will be used to help define the template region.
+* Type **/k admin monument (name) create** to begin creating the monument template.
+* Click on the lower corner opposite of the upper corner block. Particles will display the cuboid region based on your movement. They are colored orange when a dimension is too short, and red when too long. Green means just right.
+* Move to the upper corner block and look at it. The particles should turn green.
+* If the particles are not green, then click on air to cancel and re-adjust the upper corner block.
+* When the particles are green, click on the upper corner block. The particles should now be stuck in place.
+* Click on the block for the travel/spawn point of the monument.
 
 ## 5 Save & Repeat
-blurb
+* After successfully creating a new monument template, save to file by typing **/k admin save**. Players may now join this kingdom and settle towns.
+* Repeat these steps for ever kingdom you want to include in your server. Kingdoms can each have unique monument templates.
