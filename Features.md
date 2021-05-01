@@ -1,5 +1,5 @@
 # Konquest Features
-The Konquest plugin implements many features and mechanics which allow server admins to create a fun and engaging experience. Most features are configurable. See the Configuration page for a full list of configuration options.
+The Konquest plugin implements many features and mechanics which allow server admins to create a fun and engaging experience. Most features are configurable. See the [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration) page for a full list of configuration options.
 
 ## Feature Summary
 * Specify a single world name as the primary world for Konquest. Players can only settle towns in the primary world, but may still explore other worlds for resources.
