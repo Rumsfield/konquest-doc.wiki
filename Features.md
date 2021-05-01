@@ -3,7 +3,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 
 ## Feature Summary
 * Specify a single world name as the primary world for Konquest. Players can only settle towns in the primary world, but may still explore other worlds for resources.
-* Create any number of kingdoms for players to join, with relative name coloring based on friend/foe.
+* Create any number of kingdoms for players to join, with relative [name coloring](https://github.com/Rumsfield/konquest-doc/wiki/Features#name-colors) based on friend/foe.
 * Set whether players can switch kingdoms or are stuck with the first one they join.
 * Claim land for kingdom capitals as a safe zone to build per-kingdom spawn areas.
 * Prevent enemies from accessing or breaking containers within town land.
@@ -21,12 +21,12 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Set how much land new towns start with.
 * Enable or disable town upgrades, and set their costs and population requirements.
 * Set cooldown durations, such as time between town captures, traveling and raid alerts.
-* Customize kingdom monument templates with the critical block type, amount and loot amount and refresh time.
-* Set how large barbarian camps are.
-* Create ruin territories and customize their critical block types, cooldowns and rewards.
+* Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
+* Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
+* Create [ruin territories](https://github.com/Rumsfield/konquest-doc/wiki/Features#ruins) for PvE objectives with rewards for their capture, and customize their critical block types, cooldowns and rewards.
 * Customize the favor cost of all commands and quest rewards.
 * Enable or disable combat tagging, and prevent players from using a customized list of commands while tagged.
-* Track player stats and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
+* Track [player stats](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
 * Allow players to complete tutorial quests (directives) for favor rewards.
 * Enable or disable plugin chat formatting.
 * Integrate with the QuickShop plugin to add chest shop features within town land.
@@ -42,7 +42,7 @@ All player names in chat and above player models are colored relatively: All ene
 Barbarian players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
 
 ### Ruins
-Ruins are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable.
+[Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins) are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable. Ruins offer an objective for players to attack in a PvE setting.
 
 ### Monument Loot
 Chests within town monuments will periodically re-fill with random loot items. See the [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table) page for details on all possible items and probabilities.
