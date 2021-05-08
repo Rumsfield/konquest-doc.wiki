@@ -20,6 +20,13 @@ These are other plugins that must be included on the server which Konquest relie
 4. Edit the core.yml and upgrades.yml configuration files to your liking.
 5. Follow the [Konquest Setup Guide](https://github.com/Rumsfield/konquest-doc/wiki/Setup) page on how to set up your kingdoms on the server.
 
+### A Note on Server Online-Mode
+**Konquest has only been tested with `online-mode` set to TRUE.** The server's `online-mode` setting in [server.properties](https://minecraft.fandom.com/wiki/Server.properties#Java_Edition_2) **must not change** once the Konquest plugin has been installed and players have joined the server. Konquest keeps track of players by their UUID, and the `online-mode` setting affects how UUIDs are provided.
+* When `online-mode` is set to true, a player's UUID is fetched from their Mojang account and is always the same.
+* When `online-mode` is set to false, a player's UUID is newly generated based on their current name. When a player changes their name, their offline UUID changes too. The offline UUID is always different than the online Mojang UUID.
+
+**When `online-mode` is changed after Konquest is installed and players have already joined, the [data storage files](https://github.com/Rumsfield/konquest-doc/wiki/Configuration) become corrupted. You must then shut down the server and delete the plugins/Konquest folder. Upon server start, Konquest will create new default files.**
+
 ## Installing Updates
 1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
 2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
