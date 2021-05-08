@@ -29,8 +29,8 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Track [player stats](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
 * Allow players to complete tutorial quests (directives) for favor rewards.
 * Enable or disable plugin chat formatting.
-* Integrate with the QuickShop plugin to add chest shop features within town land.
-* Integrate with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
+* [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
+* [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
 
 ## Select Features
 Here are more details on specific plugin features.
