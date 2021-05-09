@@ -7,25 +7,28 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
 * _ruins.yml_ - Data storage for ruin info. DO NOT MODIFY
 * **upgrades.yml** - Supplemental plugin configuration settings for town upgrades.
 
+Only modify the **core.yml** and **upgrades.yml** files. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. **DO NOT use the "/reload" command, it will break Konquest and you'll have to restart the server.**
+
 For details on the settings within core.yml and upgrades.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
 
 ## core.yml
 ```
 # Core Konquest Settings
+# (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. NEVER USE /reload.
 # core:
-#  debug:                           Enable debug messages for verbose console messages (true/false)
-#  world_name:                      Primary world name, this world is the only place that players can settle towns (string)
-#  save_interval:                   Save interval in minutes, 0 to disable (integer >= 0)
+#  debug*:                          Enable debug messages for verbose console messages (true/false)
+#  world_name*:                     Primary world name, this world is the only place that players can settle towns (string)
+#  save_interval*:                  Save interval in minutes, 0 to disable (integer >= 0)
 #  community_link:                  URL which will appear in the /k community link icon (string)
 #  accomplishment_prefix:           Enable the usage of accomplishment prefixes applied to player names (true/false)
 #  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
 #  format_chat_messages:            Enable Konquest formatting chat messages, which overrides all other plugin chat formatting (true/false)
 #  travel_wild_random_radius:       Radius in blocks from the center of the primary world for random wild travel (integer > 0)
 #  integration:
-#    quickshop:                     Enable plugin integration with QuickShop (true/false)
-#    luckperms:                     Enable plugin integration with LuckPerms (true/false)
+#    quickshop*:                    Enable plugin integration with QuickShop (true/false)
+#    luckperms*:                    Enable plugin integration with LuckPerms (true/false)
 #  kingdoms:
-#    capital_suffix:                Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
+#    capital_suffix*:               Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
 #    capital_pvp:                   Allow player damage in capitals (true/false)
 #    protect_containers_use:        Prevent players in other kingdoms using containers in claimed land (true/false)
 #    protect_containers_break:      Prevent players in other kingdoms breaking containers in claimed land (true/false)
@@ -53,13 +56,13 @@ For details on the settings within core.yml and upgrades.yml, refer to the comme
 #  camps:
 #    init_radius:                   Radius of camps for barbarians. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
 #  monuments:
-#    critical_block:                Blocks which must be destroyed to capture a town monument (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    critical_block*:               Blocks which must be destroyed to capture a town monument (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
 #    destroy_amount:                Amount of each destroy_blocks that must be destroyed to capture a town monument (integer >= 0)
 #    damage_regen:                  The time in seconds it takes a damaged monument to regenerate after being attacked (integer >= 0)
 #    loot_refresh:                  Time in seconds between monument loot refresh (integer >= 0)
 #    loot_count:                    Number of loot items to appear in monument loot chests (integer >= 0)
 #  ruins:
-#    critical_block:                Blocks which must be destroyed to capture a ruin (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    critical_block*:               Blocks which must be destroyed to capture a ruin (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
 #    capture_cooldown:              Time in seconds between ruin captures (integer >= 0)
 #    respawn_cooldown:              Time in seconds for ruin golems to respawn (integer >= 0)
 #    capture_reward_favor:          Amount of Favor rewarded to players upon ruin capture (integer >= 0)
