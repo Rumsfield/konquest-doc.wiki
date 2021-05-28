@@ -12,5 +12,6 @@ Server Help
 * [Permissions](https://github.com/Rumsfield/konquest-doc/wiki/Permissions)
 * [Commands](https://github.com/Rumsfield/konquest-doc/wiki/Commands)
 * [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration)
+  * [Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
 * [Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
   * [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
