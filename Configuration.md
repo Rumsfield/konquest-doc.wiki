@@ -3,18 +3,51 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
 * _camps.yml_ - Data storage for camp info. DO NOT MODIFY
 * **core.yml** - Main plugin configuration settings.
 * _kingdoms.yml_ - Data storage for kingdom info. DO NOT MODIFY
-* _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. DO NOT MODIFY
+* _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. Used when `core.database.connection` is set to "sqlite". DO NOT MODIFY
 * _ruins.yml_ - Data storage for ruin info. DO NOT MODIFY
 * **upgrades.yml** - Supplemental plugin configuration settings for town upgrades.
 
-Only modify the **core.yml** and **upgrades.yml** files. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. **DO NOT use the "/reload" command, it will break Konquest and you'll have to restart the server.**
+Only modify the **core.yml** and **upgrades.yml** files. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. For details on the settings within core.yml and upgrades.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
 
-For details on the settings within core.yml and upgrades.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
+## SQL Database Options
+Konquest supports the following SQL options:
+* SQLite
+* MySQL
+
+The **core.yml** configuration contains options for SQL database type. By default, Konquest uses SQLite:
+```
+core:
+  database:
+    connection: sqlite
+    mysql:
+      hostname: localhost
+      port: 3306
+      database: example_database
+      username: example_user
+      password: example_password
+      properties: []
+```
+If MySQL is desired, then it is your responsibility to create a database within a MySQL server (e.g. `$ mysql> CREATE DATABASE Konquest;`) and set the appropriate options in **core.yml**. Optional properties may be specified, such as SSL settings:
+```
+core:
+  database:
+    connection: mysql
+    mysql:
+      hostname: localhost
+      port: 3306
+      database: Konquest
+      username: admin
+      password: password
+      properties:
+      - autoReconnect=true
+      - useSSL=false
+```
 
 ## core.yml
 ```
 # Core Konquest Settings
 # (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. NEVER USE /reload.
+# language*:                        Language file selection, must match a file name in the /lang folder (e.g. english for lang/english.yml)
 # core:
 #  debug*:                          Enable debug messages for verbose console messages (true/false)
 #  world_name*:                     Primary world name, this world is the only place that players can settle towns (string)
@@ -24,6 +57,15 @@ For details on the settings within core.yml and upgrades.yml, refer to the comme
 #  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
 #  format_chat_messages:            Enable Konquest formatting chat messages, which overrides all other plugin chat formatting (true/false)
 #  travel_wild_random_radius:       Radius in blocks from the center of the primary world for random wild travel (integer > 0)
+#  database:
+#      connection:                  Database connection type (sqlite or mysql)
+#      mysql:
+#        hostname:                  MySQL database hostname
+#        port:                      MySQL database port number
+#        database:                  MySQL database name
+#        username:                  MySQL database username
+#        password:                  MySQL database password
+#        properties:                MySQL connection properties as a string list (e.g. ["autoReconnect=true","useSSL=false"])
 #  integration:
 #    quickshop*:                    Enable plugin integration with QuickShop (true/false)
 #    luckperms*:                    Enable plugin integration with LuckPerms (true/false)
