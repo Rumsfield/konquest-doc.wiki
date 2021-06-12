@@ -8,6 +8,13 @@ The overall steps for setup are:
 4. Create the monument template
 5. Save & repeat for all desired kingdoms
 
+### Custom world names
+The default world name is "world", and is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_name`. If your primary world is not called "word", for example "mainPlayerWorld", then you must put this name in the core.yml `core.world_name` option. This world is the only one with kingdoms and towns. For example, in core.yml:
+```
+core:
+  world_name: mainPlayerWorld
+```
+
 ## 1 Create a Kingdom
 * Join the server and op yourself, or give yourself the `konquest.command.admin` permission, then go to a suitable location to place the kingdom capital.
 * Stand at the spot where you want the kingdom capital to be centered, and type **/k admin makekingdom (name)**.
