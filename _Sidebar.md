@@ -15,3 +15,4 @@ Server Help
   * [Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
 * [Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
   * [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
+  * [Economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy)
