@@ -47,11 +47,16 @@ core:
 ## core.yml
 ```
 # Core Konquest Settings
-# (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. NEVER USE /reload.
+#    (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. NEVER USE /reload.
+#    [LEGACY] means a setting is not used in the current version, but still exists to support backwards compatability with previous Konquest versions.
+#    Lines that begin with "#" (the entire top-half of this file) are comments and do not control any settings.
+# 
 # language*:                        Language file selection, must match a file name in the /lang folder (e.g. english for lang/english.yml)
 # core:
 #  debug*:                          Enable debug messages for verbose console messages (true/false)
-#  world_name*:                     Primary world name, this world is the only place that players can settle towns (string)
+#  world_name*:                     [LEGACY] Primary world name for kingdoms and towns created before v0.3.0 (string)
+#  world_blacklist*:                World names where kingdoms and towns cannot exist (string list)
+#  world_blacklist_reverse*:        Reverse world_blacklist into a whitelist, where listed world names become the only worlds where kingdoms and towns can exist (true/false)
 #  save_interval*:                  Save interval in minutes, 0 to disable (integer >= 0)
 #  community_link:                  URL which will appear in the /k community link icon (string)
 #  accomplishment_prefix:           Enable the usage of accomplishment prefixes applied to player names (true/false)
@@ -99,13 +104,13 @@ core:
 #  camps:
 #    init_radius:                   Radius of camps for barbarians. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
 #  monuments:
-#    critical_block*:               Blocks which must be destroyed to capture a town monument (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    critical_block*:               Blocks which must be destroyed to capture a town monument (Material, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html, e.g. for obsidian, enum is OBSIDIAN)
 #    destroy_amount:                Amount of each destroy_blocks that must be destroyed to capture a town monument (integer >= 0)
 #    damage_regen:                  The time in seconds it takes a damaged monument to regenerate after being attacked (integer >= 0)
 #    loot_refresh:                  Time in seconds between monument loot refresh (integer >= 0)
 #    loot_count:                    Number of loot items to appear in monument loot chests (integer >= 0)
 #  ruins:
-#    critical_block*:               Blocks which must be destroyed to capture a ruin (Material, https://minecraft-ids.grahamedgecombe.com/, e.g. for obsidian, enum is minecraft:obsidian, use OBSIDIAN)
+#    critical_block*:               Blocks which must be destroyed to capture a ruin (Material, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html, e.g. for obsidian, enum is OBSIDIAN)
 #    capture_cooldown:              Time in seconds between ruin captures (integer >= 0)
 #    respawn_cooldown:              Time in seconds for ruin golems to respawn (integer >= 0)
 #    capture_reward_favor:          Amount of Favor rewarded to players upon ruin capture (integer >= 0)
@@ -118,6 +123,7 @@ core:
 #    cost_claim:                    Cost to claim land (decimal >= 0)
 #    cost_travel:                   Cost to travel (decimal >= 0)
 #    cost_travel_per_chunk:         Additional cost to travel per-chunk (decimal >= 0)
+#    cost_travel_world:             Cost to travel between worlds (decimal >= 0)
 #    allow_travel_always:           Allow players to travel even when they can't pay the cost (true/false)
 #    rewards:
 #      settle_town:                 Quest reward for settling a town, requires konquest.directive.settle permission (integer >= 0)
