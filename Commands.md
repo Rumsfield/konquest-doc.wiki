@@ -24,8 +24,8 @@ Below are all commands and their usage for Konquest. Every command begins with /
 > List all Kingdoms or Towns in the player’s Kingdom.
 * **/k map [far|auto]**
 > Display a map in chat of chunks surrounding the player. Use no arguments to display a map of 9x9 chunks. Use "/k map far" to display a map of 19x19 chunks. Use "/k map auto" to display a 9x9 map every time you enter a new chunk (toggle on/off).
-* **/k prefix (name)|off**
-> Apply prefix titles to the in-chat player name, unlocked from different stat levels. Use "/k prefix off" to remove the prefix.
+* **/k prefix**
+> Apply prefix titles to the in-chat player name, unlocked from different stat levels. Opens a GUI menu to select from unlocked prefix titles, or choose to disable your prefix.
 * **/k quest**
 > Display the tutorial quest log book.
 * **/k score [(player)|all]**
