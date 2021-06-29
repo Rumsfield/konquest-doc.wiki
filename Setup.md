@@ -8,11 +8,15 @@ The overall steps for setup are:
 4. Create the monument template
 5. Save & repeat for all desired kingdoms
 
-### Custom world names
-The default world name is "world", and is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_name`. If your primary world is not called "word", for example "mainPlayerWorld", then you must put this name in the core.yml `core.world_name` option. This world is the only one with kingdoms and towns. For example, in core.yml:
+### Allowed worlds
+By default, all worlds are allowed to have kingdoms except for those worlds listed in the world blacklist. This list is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_blacklist`. When `core.world_blacklist_reverse` is set to **false**, world names in the list cannot contain kingdoms or towns. Else, if `core.world_blacklist_reverse` is **true**, then only the world names in the list can contain kingdoms and towns.
 ```
 core:
-  world_name: mainPlayerWorld
+  world_blacklist:
+  - world_nether
+  - world_the_end
+  - example_world_name
+  world_blacklist_reverse: false
 ```
 
 ## 1 Create a Kingdom
