@@ -2,7 +2,7 @@
 The Konquest plugin implements many features and mechanics which allow server admins to create a fun and engaging experience. Most features are configurable. See the [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration) page for a full list of configuration options.
 
 ## Feature Summary
-* Specify a single world name as the primary world for Konquest. Players can only settle towns in the primary world, but may still explore other worlds for resources.
+* Allow kingdoms and towns to exist in multiple worlds with configurable blacklist/whitelist. Players can only settle towns in allowed world, but may still explore other worlds for resources.
 * Use your own [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy) with Vault, and implement your own custom ways for earning money.
 * Create any number of kingdoms for players to join, with relative [name coloring](https://github.com/Rumsfield/konquest-doc/wiki/Features#name-colors) based on friend/foe.
 * Set whether players can switch kingdoms or are stuck with the first one they join.
