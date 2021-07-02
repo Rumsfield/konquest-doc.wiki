@@ -2,7 +2,7 @@
 Konquest must depend on another economy plugin of your choice using [Vault](https://dev.bukkit.org/projects/vault). Vault is a separate plugin which acts like a middleman between Konquest and your economy.
 
 ## What is an economy plugin?
-An economy plugin, like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) or [AConomy](https://www.spigotmc.org/resources/aconomy-simple-vault-economy.64569/), allows players on your server to have a currency. Typically, the plugin will keep track of a player's money and allow them to deposit or withdraw from their account. Most economy plugins require Vault to work.
+An economy plugin, like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/), [Economy](https://www.spigotmc.org/resources/economy.87053/) or [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/), allows players on your server to have a currency. Typically, the plugin will keep track of a player's money and allow them to deposit or withdraw from their account. Most economy plugins require Vault to work.
 
 ## How does currency work with Konquest?
 No matter what economy plugin you choose, Konquest will use its main currency and refer to it as "Favor". Konquest interacts with Vault to do the following:
