@@ -6,20 +6,26 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
 
 ## Versions
-Starting with the initial public release v0.1.0, Konquest is made only for Minecraft Spigot/Paper version 1.16.5. Other versions have not been tested and are not guaranteed to work.
+The latest Konquest version (0.4.0) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
+* 1.16.4
+* 1.16.5
+* 1.17
+
+**It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
 ## Dependencies
 These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is optional.
+* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) 4.6.0 or newer **[Hard Dependency]**
 * [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
 * Any economy plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
-* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.2.9 or newer **[Soft Dependency]**
-* [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.1.15 or newer **[Soft Dependency]**
+* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.9.4 or newer **[Soft Dependency]**
+* [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.3.47 or newer **[Soft Dependency]**
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
-2. Ensure that Vault and an economy plugin are also included in the "plugins" folder.
+2. Ensure that all **hard dependencies** listed above are also included in the "plugins" folder.
 3. Run the server, then stop the server. Konquest will create its default configuration files in the "plugins/Konquest" folder.
-4. Edit the core.yml and upgrades.yml configuration files to your liking.
+4. Edit the core.yml and upgrades.yml configuration files to your liking. Then start the server again.
 5. Follow the [Konquest Setup Guide](https://github.com/Rumsfield/konquest-doc/wiki/Setup) page on how to set up your kingdoms on the server.
 
 ### A Note on Server Online-Mode
