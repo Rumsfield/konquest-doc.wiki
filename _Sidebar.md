@@ -7,6 +7,7 @@ Plugin Info
   * [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats)
   * [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments)
 * [Integrations](https://github.com/Rumsfield/konquest-doc/wiki/Integrations)
+* [History](https://github.com/Rumsfield/konquest-doc/wiki/History)
 
 Server Help
 * [Permissions](https://github.com/Rumsfield/konquest-doc/wiki/Permissions)
