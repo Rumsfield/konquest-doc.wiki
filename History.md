@@ -1,6 +1,22 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.4.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Updated Spigot API to 1.17.1
+  * Added bStats plugin metrics
+  * Optimized monument loading
+    * Significantly reduced town loading time on startup & reload
+    * Town monuments automatically update 5 minutes after kingdom monument template is modified
+  * Bug fixes
+    * Smallest kingdom EXP boost message no longer displays to players when boost value is 0 in core.yml
+    * Added "/k travel wild" auto-complete suggestion for barbarian players
+    * Monument travel locations correctly update when kingdom monument template is re-created
+    * Fixed language file format of path "protection.notice.raid" to correctly expect 2 "%s" placeholders
+
 ## 0.4.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17
 * **Supported server(s):** Spigot, Paper
