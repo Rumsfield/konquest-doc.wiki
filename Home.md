@@ -8,10 +8,11 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
 
 ## Versions
-The latest Konquest version (0.4.0) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
+The latest Konquest version (0.4.1) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
 * 1.16.4
 * 1.16.5
 * 1.17
+* 1.17.1
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -41,6 +42,11 @@ These are other plugins that must be included on the server which Konquest relie
 1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
 2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
 3. Edit the new core.yml and upgrades.yml configuration files to your liking.
+
+## Metrics
+As of Konquest version 0.4.1, the plugin uses [bStats](https://bstats.org/) to gather anonymous statistics about your server using open-source software. This helps provide insight into how Konquest is being used and aids in the future development of the plugin. To disable bStats metrics gathering, open the file /plugins/bStats/config.yml in your server directory and set `enabled: false`.
+
+The Konquest bStats statistics page is [here](https://bstats.org/plugin/bukkit/Konquest/11980). Only servers using version 0.4.1 or newer will contribute to the statistics page.
 
 ## This plugin is in BETA and has been written from scratch, so expect there to be bugs and issues.
 I have chosen to keep the source code for this plugin on a private repository for now. That may change in the future.
