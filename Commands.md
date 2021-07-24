@@ -36,7 +36,7 @@ Below are all commands and their usage for Konquest. Every command begins with /
 > Generate an unexplored map centered on the nearest enemy Town. This may cost Favor.
 * **/k stats**
 > Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock.
-* **/k town (town) open|close|add|kick|knight|lord|rename|upgrade [(name)]**
+* **/k town (town) open|close|add|kick|knight|lord|rename|upgrade|shield [(name)]**
 > Manages towns which the player has access to. See below for details.
 * **/k travel (town)|capital|camp|wild**
 > Teleport to the given Town, or to your Kingdom’s capital, or to your Barbarian Camp, or to a random Wild location near the center of the world.
@@ -50,6 +50,7 @@ The "/k town" command has many sub-commands, all for the purpose of managing a T
 * **/k town (town) lord (player)** - Transfer Lordship to another Kingdom member. Can be used to claim Lordship if a Town is partially or fully abandoned. (Lord only if there is a Lord, else Knight only if there are any Knights, else Residents only if there are any Residents, else any Kingdom member)
 * **/k town (town) rename (name)** - Changes the name of the Town. (Lord only)
 * **/k town (town) upgrade** - Displays an inventory GUI of available Town Upgrades to purchase.
+* **/k town (town) shield** - Displays an inventory GUI of available Town Shields and Town Armors to purchase.
 
 ## Admin Commands
 * **/k admin bypass**
@@ -62,7 +63,7 @@ The "/k town" command has many sub-commands, all for the purpose of managing a T
 > Force a player into exile and turn them into a Barbarian. Use the “full” argument to revert a player back to as if they are a new player to the server.
 * **/k admin forcejoin (player) (kingdom)**
 > Force a player to join the given Kingdom name. They will be teleported to the new Kingdom's capital travel point.
-* **/k admin forcetown (town) open|close|add|kick|lord|knight|rename|upgrade [(arg1)] [(arg2)]**
+* **/k admin forcetown (town) open|close|add|kick|lord|knight|rename|upgrade|shield|armor [(arg1)] [(arg2)]**
 > Force a Town to accept the given management properties, similar to /k town. When using the "upgrade" sub-command, specify the upgrade name and level as arguments.
 * **/k admin help**
 > Displays a list of all admin commands with descriptions in the chat box.
