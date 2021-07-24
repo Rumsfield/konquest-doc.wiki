@@ -5,11 +5,13 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Allow kingdoms and towns to exist in multiple worlds with configurable blacklist/whitelist. Players can only settle towns in allowed world, but may still explore other worlds for resources.
 * Use your own [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy) with Vault, and implement your own custom ways for earning money.
 * Create any number of kingdoms for players to join, with relative [name coloring](https://github.com/Rumsfield/konquest-doc/wiki/Features#name-colors) based on friend/foe.
+* Optionally create per-kingdom permissions that players need to join specific kingdoms.
 * Set whether players can switch kingdoms or are stuck with the first one they join.
 * Claim land for kingdom capitals as a safe zone to build per-kingdom spawn areas.
 * Prevent enemies from accessing or breaking containers within town land.
 * Prevent enemies from entering kingdom capitals.
 * Settle towns and claim chunks of land to grow kingdom territory.
+* Set optional minimum and maximum distances between settled towns and the kingdom capital.
 * Travel (teleport) between friendly towns in your kingdom.
 * Allow players to always travel even if they run out of favor.
 * Manage residents of towns, promote some to knights with add/kick access.
@@ -21,6 +23,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Control town settlement constraints, such as min/max height and distance between other territories.
 * Set how much land new towns start with.
 * Enable or disable [town upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades), and set their costs and population requirements.
+* Use town shields to block all enemy attacks for some time, or use town armor to protect a limited number of blocks from enemies.
 * Set cooldown durations, such as time between town captures, traveling and raid alerts.
 * Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
 * Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
@@ -32,6 +35,8 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Enable or disable plugin chat formatting.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
+* Use Dynmap and view all Konquest territory boundaries.
+* Use PlaceholderAPI to get player info, like what kingdom they're in, which territory they're standing in, and much more.
 
 ## Select Features
 Here are more details on specific plugin features.
