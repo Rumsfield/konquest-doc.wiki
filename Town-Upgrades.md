@@ -22,7 +22,7 @@ Every town can be upgraded, assuming the feature is enabled in the core.yml conf
 | Level | Cost | Population | Description |
 | --- | --- | --- | --- |
 | 1 | 400 | 6 | Prevent spy maps from locating this town |
-| 2 | 400 | 8 | Prevent compasses from pointing to this town |
+| 2 | 400 | 8 | Prevent spy maps from locating, and compasses from pointing to this town |
 
 ### Health Buff
 | Level | Cost | Population | Description |
@@ -35,7 +35,7 @@ Every town can be upgraded, assuming the feature is enabled in the core.yml conf
 | Level | Cost | Population | Description |
 | --- | --- | --- | --- |
 | 1 | 250 | 6 | Prevents all fire spread |
-| 2 | 250 | 8 | Prevents all explosions |
+| 2 | 250 | 8 | Prevents all fire spread and explosions |
 
 ### Town Watch
 | Level | Cost | Population | Description |
