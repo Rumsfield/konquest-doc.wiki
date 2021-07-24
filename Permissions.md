@@ -10,6 +10,9 @@ The plugin includes permission nodes which can be used with any permissions plug
 > Gives access to all Konquest directives
 * **konquest.compass**
 > Compass points to nearest enemy town
+* **konquest.join.\<kingdom\>**
+> Allows players to join \<kingdom\>, when core.yml option `core.kingdoms.per_kingdom_join_permissions` is true.
+> For example, to join the kingdom Rome, players would need permission "konquest.join.rome".
 
 ## Command Permissions
 * **konquest.command.admin**
