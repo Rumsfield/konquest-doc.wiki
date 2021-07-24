@@ -6,8 +6,9 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
 * _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. Used when `core.database.connection` is set to "sqlite". DO NOT MODIFY
 * _ruins.yml_ - Data storage for ruin info. DO NOT MODIFY
 * **upgrades.yml** - Supplemental plugin configuration settings for town upgrades.
+* **shields.yml** - Supplemental plugin configuration settings for town shields and armors.
 
-Only modify the **core.yml** and **upgrades.yml** files. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. For details on the settings within core.yml and upgrades.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
+Only modify the **core.yml**, **upgrades.yml** and **shields.yml** files. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. For details on the settings within core.yml, upgrades.yml and shields.yml, refer to the comment header in each file. Copies of those comments are included below for convenience.
 
 ## SQL Database Options
 Konquest supports the following SQL options:
@@ -78,6 +79,7 @@ core:
 #  kingdoms:
 #    capital_suffix*:               Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
 #    capital_pvp:                   Allow player damage in capitals (true/false)
+#    capital_use:                   Allow players to interact with blocks and containers in capitals (true/false)
 #    protect_containers_use:        Prevent players in other kingdoms using containers in claimed land (true/false)
 #    protect_containers_break:      Prevent players in other kingdoms breaking containers in claimed land (true/false)
 #    no_enemy_enter:                Prevent enemy players from entering Kingdom Capitals (true/false)
@@ -91,16 +93,26 @@ core:
 #    attack_friendly_golems:        Allow players to attack iron golems inside of friendly towns (true/false)
 #    max_player_diff:               Kingdoms with this many players more than other Kingdoms will not accept new players (0 to disable, integer >= 0)
 #    allow_exile_switch:            Allow barbarians to join any kingdom, even when exiled (true) or prevent exiled barbarians from switching kingdoms (false) (true/false)
+#    per_kingdom_join_permissions:  When true, players must have a permission "konquest.join.<kingdom>" to join specific kingdoms, e.g. "konquest.join.rome" to join the kingdom Rome (true/false)
 #  towns:
 #    min_settle_height:             Minimum height level for new town settlements (0 to disable, 0 - 256)
 #    max_settle_height:             Maximum height level for new town settlements (0 to disable, 0 - 256), Note, if max_settle_height is less than min_settle_height, things might break!
 #    min_distance_town:             Minimum distance in chunks between Towns and other Towns (integer >= 0)
 #    min_distance_capital:          Minimum distance in chunks between Towns and Capitals (integer >= 0)
+#    max_distance_all:              Maximum distance in chunks between Towns and all other territory (0 to disable, integer >= 0)
 #    init_radius:                   Radius of initial settlements. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
 #    capture_cooldown:              Time in seconds before a town can be captured again (integer >= 0)
 #    raid_alert_cooldown:           Time in seconds between raid alerts for Towns (integer >= 0)
 #    travel_cooldown:               Time in seconds for travel cool-down (integer >= 0)
 #    enable_upgrades:               Enable town upgrades and the upgrade GUI menu (true/false)
+#    enable_shields:                Enable town shields, which prevent all enemy attacks, in the shield GUI menu (true/false)
+#    enable_armor:                  Enable town armor, which prevents a limited number of enemy block edits, in the shield GUI menu (true/false)
+#    shields_while_attacked:        Allow shields to be charged charged while a town is under attack (true/false)
+#    armor_while_attacked:          Allow armor to be applied while a town is under attack (true/false)
+#    shields_add:                   Allow new shields to add onto existing shields when true, else require shields to deplete before charging again (true/false)
+#    armor_add:                     Allow new armor to add onto existing armor when true, else require armor to deplete before applying again (true/false)
+#    max_shields:                   Maximum shield duration in seconds that a town can have (0 to disable, integer >= 0)
+#    max_armor:                     Maximum armor amount in blocks that a town can have (0 to disable, integer >= 0)
 #  camps:
 #    init_radius:                   Radius of camps for barbarians. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
 #  monuments:
@@ -184,4 +196,26 @@ core:
 #     Level 1:    Raises enchantment offers by 1 level
 # 
 # /!\ DO NOT MODIFY VERSION /!\
+```
+
+## shields.yml
+```
+# Town Shields & Armor
+# Instructions: Set up each town shield and armor option in this file. Each option has a name, charge and cost-per-resident.
+# You may add more options, or remove the default ones. The format is below. Replace text in <> with your own values.
+# 
+# shields:
+#   <name>:
+#     charge: <shield duration in seconds>
+#     cost: <favor cost per town resident>
+# armors:
+#   <name>:
+#     charge: <armor amount in blocks>
+#     cost: <favor cost per town resident>
+# 
+# You can change existing names (Short, Light, etc), charges and costs, and add more options under shields and armors.
+# Names can have spaces.
+# Lines that begin with "#" (like this one) are comments, and do not change any settings.
+# Use a YAML parser to make sure this file is correctly formatted with no errors, like https://yaml-online-parser.appspot.com/
+# 
 ```
