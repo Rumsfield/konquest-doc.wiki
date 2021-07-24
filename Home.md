@@ -8,7 +8,7 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
 
 ## Versions
-The latest Konquest version (0.4.1) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
+The latest Konquest version (0.5.0) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
 * 1.16.4
 * 1.16.5
 * 1.17
@@ -17,12 +17,14 @@ The latest Konquest version (0.4.1) only supports the following Spigot/Paper ver
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
 ## Dependencies
-These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is optional.
+These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is **optional**.
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) 4.6.0 or newer **[Hard Dependency]**
 * [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
 * Any economy plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
 * [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.9.4 or newer **[Soft Dependency]**
 * [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.3.47 or newer **[Soft Dependency]**
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) 2.10.10 or newer **[Soft Dependency]**
+* [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 3.2 or newer **[Soft Dependency]**
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
