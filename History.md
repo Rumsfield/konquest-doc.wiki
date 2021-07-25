@@ -1,6 +1,30 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.5.0
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added PlaceholderAPI support with expansions for Konquest
+  * Added Dynmap support for drawing Konquest territory areas on the web map
+  * Added town shields and armor feature
+    * Shields are a time-based town protection that protects against all enemy attacks until the shield runs out
+    * Armor is a block-based town protection that protects against a limited number of enemy attacks
+    * New sub-command "/k town shield" and shield GUI menu
+    * New admin sub-commands "/k admin forcetown shield" and "/k admin forcetown armor"
+    * New config file, shields.yml, to specify custom town shield and armor options
+    * New configuration settings for town shields and armor
+  * Added new core.yml configuration options:
+    * Option to allow player interaction inside of capitals
+    * Option to require per-kingdom permissions to join (konquest.join.)
+    * Option for max town settle distance from other territories
+  * Added plugin version update checker on start-up
+  * Bug fixes and miscellaneous
+    * Prevented errors when loading ruins from file
+    * Updated messages in lang/english.yml
+    * Added top-screen bar labels to capitals and camps
+
 ## 0.4.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper
