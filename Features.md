@@ -23,7 +23,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Control town settlement constraints, such as min/max height and distance between other territories.
 * Set how much land new towns start with.
 * Enable or disable [town upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades), and set their costs and population requirements.
-* Use town shields to block all enemy attacks for some time, or use town armor to protect a limited number of blocks from enemies.
+* Use [town shields](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to block all enemy attacks for some time, or use [town armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to protect a limited number of blocks from enemies.
 * Set cooldown durations, such as time between town captures, traveling and raid alerts.
 * Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
 * Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
@@ -36,7 +36,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
 * Use Dynmap and view all Konquest territory boundaries.
-* Use PlaceholderAPI to get player info, like what kingdom they're in, which territory they're standing in, and much more.
+* Use [placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders) to get player info, like what kingdom they're in, which territory they're standing in, and much more.
 
 ## Select Features
 Here are more details on specific plugin features.
