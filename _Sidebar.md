@@ -18,3 +18,4 @@ Server Help
 * [Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
   * [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
   * [Economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy)
+* [Placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders)
