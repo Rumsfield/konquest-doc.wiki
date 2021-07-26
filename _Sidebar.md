@@ -16,6 +16,7 @@ Server Help
 * [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration)
   * [Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
 * [Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
+  * [Monument Templates](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates)
   * [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
   * [Economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy)
 * [Placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders)
