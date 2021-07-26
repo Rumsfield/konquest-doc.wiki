@@ -20,7 +20,7 @@ The latest Konquest version (0.5.0) only supports the following Spigot/Paper ver
 These are other plugins that must be included on the server which Konquest relies upon. A "Hard Dependency" is a plugin that must be included, or Konquest will not work. A "Soft Dependency" is a plugin which can provide additional features to Konquest but is **optional**.
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) 4.6.0 or newer **[Hard Dependency]**
 * [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
-* Any economy plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
+* Any [economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy) plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
 * [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.9.4 or newer **[Soft Dependency]**
 * [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.3.47 or newer **[Soft Dependency]**
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) 2.10.10 or newer **[Soft Dependency]**
