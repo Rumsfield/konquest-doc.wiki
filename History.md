@@ -1,6 +1,17 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.5.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug fixes and miscellaneous updates
+    * Fixed capital and ruin territory entity spawning restrictions to allow other plugins to spawn armor stands
+    * Fixed ruin golem duplicate spawning
+    * Fixed capital and ruin title bar to display on territory creation
+    * Fixed kingdoms updating protection flags, setting smallest kingdom and disabling town upgrades on "/k admin reload"
+
 ## 0.5.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper
