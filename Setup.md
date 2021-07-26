@@ -42,7 +42,7 @@ core:
 ## 3 Build a Monument Structure
 * Find an area within the capital to create a 16x16 block plot of land. This will be the base for the monument structure. It does not need to be aligned with chunk boundaries.
 ![](https://github.com/Rumsfield/konquest-doc/blob/main/img/setup_guide/step_3_plot.png)
-* Build the monument structure on the plot. It must contain at least 12 obsidian blocks, and may optionally include single-chests. Some guidelines for building monuments:
+* Build the monument structure on the plot. It must contain at least 12 obsidian blocks, and may optionally include single-chests. See the [Monument Template](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates) guide for more details and tips. Some guidelines for building monuments:
   * Separate the spawn area from the critical block area. Players will teleport into the monument when there's a raid, and you don't want defenders spawning on top of attackers trying to break the critical blocks. Either split the area in half, like in the example image, or build multiple levels with the spawn area above the critical block area.
   * Provide multiple entry points to the critical block area. You don't want to make it too difficult for the attackers.
   * Keep in mind that attackers can break any monument block, but defenders cannot. Neither group can place blocks.
