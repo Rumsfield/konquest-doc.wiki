@@ -1,6 +1,6 @@
 ![Konquest](https://github.com/Rumsfield/konquest-doc/blob/main/img/logo/konquest_banner.png)
 
-[Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
+[Official Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
 
 # Plugin Summary
 Konquest is a land-claiming and territory control plugin for survival Minecraft. As a part of server setup, admins define a set of global persistent Kingdoms, which act as groups/teams that players can join. Players cannot make their own Kingdoms. By default, a Kingdom is the enemy of all other Kingdoms. Players can settle multiple Towns in the world, which are part of the player's Kingdom. Towns are regions of the world that belong to a Kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned structure called a Monument. The Monument is built by admins per-Kingdom as a part of server setup, and gets copy-pasted into new Towns. If players from an enemy Kingdom destroy the critical parts of the Monument, the Town switches ownership to the attacker’s Kingdom. Every Kingdom and player has a score which is based on the number of Towns, claimed land and economy.
@@ -8,7 +8,7 @@ Konquest is a land-claiming and territory control plugin for survival Minecraft.
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
 
 ## Versions
-The latest Konquest version (0.5.0) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
+The latest Konquest version (0.5.1) only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
 * 1.16.4
 * 1.16.5
 * 1.17
