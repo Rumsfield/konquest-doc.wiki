@@ -1,6 +1,15 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.5.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug fixes
+    * Fixed pistons inside of towns with active shields and/or armor not working.
+    * Added more language file error checking and exception handling.
+
 ## 0.5.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper
