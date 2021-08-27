@@ -11,6 +11,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Prevent enemies from accessing or breaking containers within town land.
 * Prevent enemies from entering kingdom capitals.
 * Settle towns and claim chunks of land to grow kingdom territory.
+* Pillage and destroy towns as a [barbarian](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians) player, without joining a kingdom.
 * Set optional minimum and maximum distances between settled towns and the kingdom capital.
 * Travel (teleport) between friendly towns in your kingdom.
 * Allow players to always travel even if they run out of favor.
@@ -45,7 +46,7 @@ Here are more details on specific plugin features.
 All player names in chat and above player models are colored relatively: All enemies appear red, barbarians appear yellow and friendlies appear green. So two enemy players will see each other as red, while two friendly players will see each other as green.
 
 ### Barbarian Camps
-Barbarian players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
+[Barbarian](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians) players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
 
 ### Ruins
 [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins) are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable. Ruins offer an objective for players to attack in a PvE setting.
