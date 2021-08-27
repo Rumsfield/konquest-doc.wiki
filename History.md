@@ -1,6 +1,39 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.6.0
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Improved Dynmap rendering and label info.
+  * Added donor-focused features.
+    * "/k fly" command, requires konquest.command.fly permission (not default), to fly in friendly territory.
+    * Favor discount permissions, konquest.discount.X (not default), to apply a X% discount on all Favor withdraws.
+    * Custom prefix titles, in prefix.yml, requires konquest.prefix.<label> permission (not default), accessed in "/k prefix" menu.
+  * Added configurable monument loot with loot.yml.
+  * Added town options menu, "/k town <name> options"
+    * Open or close the town for access to friendly players.
+    * Allow or disallow enemies from using redstone switches and doors.
+  * Added barbarian clans (experimental).
+    * Disabled by default in core.yml.
+    * Adjacent camps become a clan: will not trigger raid alerts and have optional build/chest privileges. 
+  * Added core.yml configuration options.
+    * Teleport to random wild location on exile enable/disable.
+    * Separate max town size from minimum town distance.
+    * Offline protection warmup time for camps, and other camp protections.
+    * Chat formatting with kingdom label and listener priority.
+    * Town upgrades can be preserved on capture.
+    * Barbarians can destroy towns enable/disable.
+    * Konquest message prefix can be changed.
+    * Dynmap integration enable/disable.
+  * Bug fixes and miscellaneous
+    * Konquest should load after multiverse and checks for loaded worlds.
+    * Camps are now considered for map proximity.
+    * Capital territory name bar displays upon joining a kingdom.
+    * Barbarians can place beds outside of their camp.
+    * Added some placeholder values to language file: territory types, "true", "false".
+
 ## 0.5.2
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper
