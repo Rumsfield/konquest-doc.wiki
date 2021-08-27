@@ -17,4 +17,4 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
   * You must include an extra `&x` before the hex code.
 
 ## Dynmap
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) is like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. When Dynmap is included in your server's plugins folder, Konquest will automatically draw all territory areas on the Dynmap web map.
+[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) is like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. When Dynmap is included in your server's plugins folder, Konquest will automatically draw all territory areas on the Dynmap web map when the core.yml option `core.integration.dynmap` is **true**.
