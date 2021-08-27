@@ -13,6 +13,10 @@ The plugin includes permission nodes which can be used with any permissions plug
 * **konquest.join.\<kingdom\>**
 > Allows players to join \<kingdom\>, when core.yml option `core.kingdoms.per_kingdom_join_permissions` is true.
 > For example, to join the kingdom Rome, players would need permission "konquest.join.rome".
+* **konquest.discount.\<X\>**
+> Applies a X% discount to all Favor withdraws, 0 < X < 100
+* **konquest.prefix.\<label\>**
+> Grants access to a custom prefix, as defined by labels in prefix.yml
 
 ## Command Permissions
 * **konquest.command.admin**
@@ -25,6 +29,8 @@ The plugin includes permission nodes which can be used with any permissions plug
 > Gives access to exile command
 * **konquest.command.favor**
 > Gives access to favor command
+* **konquest.command.fly**
+> Gives access to fly command
 * **konquest.command.help**
 > Gives access to help command
 * **konquest.command.info**
