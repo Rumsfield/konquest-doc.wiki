@@ -7,6 +7,7 @@ Plugin Info
   * [Town Shields & Armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor)
   * [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats)
   * [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments)
+  * [Barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians)
 * [Integrations](https://github.com/Rumsfield/konquest-doc/wiki/Integrations)
 * [History](https://github.com/Rumsfield/konquest-doc/wiki/History)
 
