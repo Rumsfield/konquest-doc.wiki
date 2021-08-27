@@ -38,6 +38,8 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
 * Use Dynmap and view all Konquest territory boundaries.
 * Use [placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders) to get player info, like what kingdom they're in, which territory they're standing in, and much more.
+* Set permissions-based Favor discounts for players and permissions groups.
+* Create custom prefixes for players to purchase with in-game menus and currency.
 
 ## Select Features
 Here are more details on specific plugin features.
@@ -54,5 +56,11 @@ All player names in chat and above player models are colored relatively: All ene
 ### Monument Loot
 Chests within town monuments will periodically re-fill with random loot items. See the [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table) page for details on all possible items and probabilities.
 
+### Favor Discounts
+The permission node `konquest.discount.\<X\>` can be used to give players a global discount on all Favor costs. For example, if a player or permission group has the permission `konquest.discount.10`, then a 10% discount will be applied on all withdraws for Favor, like settling towns and purchasing town upgrades.
+
 ### Stats & Accomplishment Titles
 Konquest tracks stats per-player, from things like towns settled and land claimed to mobs killed and music discs played. From these stat values, players can unlock different title prefixes to apply to their names in the chat box. See the [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats) and [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments) pages for details.
+
+### Custom Prefixes
+Players can apply custom prefixes to their name in chat. These prefixes are defined in [prefix.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#prefixyml). Each prefix has a label, name and cost, as well as requires a permission to use (`konquest.prefix.\<label\>`). The name is what appears in chat and supports color/formatting codes. The cost can be 0 (free) or other positive number. Once a player with valid permissions purchases a custom prefix, it is unlocked and can be applied at any time. Custom prefixes can be applied using the "/k prefix" command.
