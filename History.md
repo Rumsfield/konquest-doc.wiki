@@ -1,6 +1,18 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.6.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Miscellaneous
+    * New town settlement teleports all players standing in the center chunk away while the monument is placed.
+    * Barbarian chat prefix is now linked to language file, "label.barbarians".
+  * Bug Fixes
+    * Bed placement that gets cancelled by other plugins (e.g. WorldGuard) does not create a camp.
+    * Iron Golems within the max town size range from town center ("core.towns.max_size") will now target enemy players.
+
 ## 0.6.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper, Purpur
