@@ -1,6 +1,30 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.6.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Features
+    * Added core.yml option core.kingdoms.capital_build to allow players to build within kingdom capitals. Monument Templates remain protected except for players using admin bypass.
+    * Updated core.yml option core.travel_wild_random_radius to disable "/k travel wild" command when set as 0.
+    * Added command "/k admin removecamp (player)" to delete barbarian camps manually.
+  * Miscellaneous
+    * Capital spawn points and town travel points now preserve player view angle.
+    * Offline players are now assigned to the appropriate kingdom when it is renamed.
+    * Kingdoms members are now exiled as barbarians when their kingdom is removed.
+    * Players are now correctly removed from enemy town residencies when assigned to a rival kingdom.
+  * Bug Fixes
+    * Fixed issue where players could be assigned as barbarians but still retain a kingdom assignment after their kingdom is removed.
+    * Improved logic for removing barbarian camp protection when owner logs in.
+    * Prevented default prefix assignment error from displaying to players when accomplishment prefixes are disabled in config.
+    * Fixed case sensitivity of core.yml core.chat.priority setting, can be lower or upper case.
+    * Improved error handling of MySQL connections, and updated default core.yml core.database.mysql.properties setting.
+    * Fixed kingdom capital spawn point using incorrect offset from block position.
+    * Improved town settle height logic to use max Y block under player's position instead of player's direct position.
+    * Fixed kingdom capital protections to no longer display "blocked" when interacting with player NPCs.
+
 ## 0.6.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper, Purpur
