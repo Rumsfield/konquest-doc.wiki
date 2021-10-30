@@ -4,6 +4,8 @@ Below are all commands and their usage for Konquest. Every command begins with /
 ## Player Commands
 * **/k**
 > Displays an inventory GUI with items for each available command.
+* **/k border**
+> Toggle border particles on or off.
 * **/k chat**
 > Switch between global and Kingdom-only chat.
 * **/k claim [radius|auto] [(value)]**
@@ -38,7 +40,7 @@ Below are all commands and their usage for Konquest. Every command begins with /
 > Generate an unexplored map centered on the nearest enemy Town. This may cost Favor.
 * **/k stats**
 > Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock.
-* **/k town (town) options|add|kick|knight|lord|rename|upgrade|shield [(name)]**
+* **/k town (town) options|plots|add|kick|knight|lord|rename|upgrade|shield [(name)]**
 > Manages towns which the player has access to. See below for details.
 * **/k travel (town)|capital|camp|wild**
 > Teleport to the given Town, or to your Kingdom’s capital, or to your Barbarian Camp, or to a random Wild location near the center of the world.
@@ -46,7 +48,9 @@ Below are all commands and their usage for Konquest. Every command begins with /
 The "/k town" command has many sub-commands, all for the purpose of managing a Town. Town Lords may use all sub-commands. Town Knights may only use a few.
 * **/k town (town) options** - Open the town options menu. (Lord only)
   * Open - Make a Town open, where any Kingdom member may join by using "/k join (town)".
+  * Plot - Allow residents to only build within plots.
   * Redstone - Allow enemies to use redstone switches and doors within the town.
+* **/k town (town) plots** - Open the town plots menu. (Lord, Knights)
 * **/k town (town) add (player)** - Add a Kingdom member as a Resident to the Town. The other player must also use the "/k join (town)" command. (Lord, Knight)
 * **/k town (town) kick (player)** - Kick a Resident from the Town. (Lord, Knight)
 * **/k town (town) knight (player)** - Promote a Resident to be a Knight. (Lord only)
@@ -68,7 +72,7 @@ The "/k town" command has many sub-commands, all for the purpose of managing a T
 > Force a player into exile and turn them into a Barbarian. Use the “full” argument to revert a player back to as if they are a new player to the server.
 * **/k admin forcejoin (player) (kingdom)**
 > Force a player to join the given Kingdom name. They will be teleported to the new Kingdom's capital travel point.
-* **/k admin forcetown (town) open|redstone|add|kick|lord|knight|rename|upgrade|shield|armor [(arg1)] [(arg2)]**
+* **/k admin forcetown (town) options|plots|add|kick|lord|knight|rename|upgrade|shield|armor [(arg1)] [(arg2)]**
 > Force a Town to accept the given management properties, similar to /k town. When using the "upgrade" sub-command, specify the upgrade name and level as arguments.
 * **/k admin help**
 > Displays a list of all admin commands with descriptions in the chat box.
