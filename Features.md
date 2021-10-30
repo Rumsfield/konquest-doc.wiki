@@ -16,7 +16,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Travel (teleport) between friendly towns in your kingdom.
 * Allow players to always travel even if they run out of favor.
 * Manage residents of towns, promote some to knights with add/kick access.
-* Create, edit and delete town plots to manage which town residents can build and access chests on specific land chunks.
+* Create, edit and delete [town plots](https://github.com/Rumsfield/konquest-doc/wiki/Plots) to manage which town residents can build and access chests on specific land chunks.
 * Prevent non-residents of towns from interacting with any blocks or entities (anti-grief).
 * Control whether kingdoms can be raided when there are little to no players online.
 * Give an EXP orb drop boost to players in the smallest kingdom to incentivize joining.
