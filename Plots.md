@@ -7,11 +7,20 @@ The town lord and knights can create plots of land within a town. A plot...
 * always allows the town lord to build and access containers inside
 * optionally allows town knights to build and access containers inside (`core.plots.ignore_knights`)
 * is deleted when the town is captured
+* displays a spell particle effect to show plot borders
+  * green when you are a member of plot
+  * orange when you are not a member
 
-The town plots feature can be disabled with the Konquest [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.plots.enable` set to false.
+The town plots feature can be disabled with the Konquest [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.plots.enable` set to false. **Setting this option to false will erase all town plots stored in the plugin data files.**
 
 ## Town Plot Protections
-TODO
+* Enemies do not see plot borders and ignore plot protections.
+* Town lords can always build and access containers in any plot.
+* When config option `core.plots.ignore_knights` is true, town knights can build and access containers in any plot.
+* When config option `core.plots.allow_build` is true, all town residents can build in any plot. When false, only plot members can build in their own plots.
+* When config option `core.plots.allow_containers` is true, all town residents can access containers in any plot. When false, only plot members can access containers in their own plots.
+
+The town option "plot" is set by the town lord in the town options menu, command "/k town (name) options". When **true**, all town residents may only build and access chests inside of their plots, and common town land is protected. When **false**, town residents may use town land normally, and also gain the protection of their plots.
 
 ## Town Plot Management
 The plot editor menu is used to create, edit and delete town plots. The town lord and knights can open the menu with command **/k town (name) plots**. It is an inventory menu with the following elements:
