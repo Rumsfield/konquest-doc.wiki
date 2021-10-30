@@ -21,6 +21,8 @@ The plugin includes permission nodes which can be used with any permissions plug
 ## Command Permissions
 * **konquest.command.admin**
 > Gives access to all admin commands
+* **konquest.command.border**
+> Gives access to border command
 * **konquest.command.chat**
 > Gives access to chat command
 * **konquest.command.claim**
