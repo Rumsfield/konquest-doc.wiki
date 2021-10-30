@@ -25,3 +25,15 @@ Test a placeholder by running command:
 %konquest_towns_knight% | Comma-separated list of only player's knight town names
 %konquest_towns_lord% | Comma-separated list of only player's lord town names
 %konquest_towns_resident% | Comma-separated list of only player's resident town names
+%konquest_top_score_1% | Kingdom name and score in rank 1
+%konquest_top_score_2% | Kingdom name and score in rank 2
+... | Kingdom name and score in ranks 3 - 9
+%konquest_top_score_10% | Kingdom name and score in rank 10
+%konquest_top_town_1% | Kingdom name and number of towns in rank 1
+%konquest_top_town_2% | Kingdom name and number of towns in rank 2
+... | Kingdom name and number of towns in ranks 3 - 9
+%konquest_top_town_10% | Kingdom name and number of towns in rank 10
+%konquest_top_land_1% | Kingdom name and total land in rank 1
+%konquest_top_land_2% | Kingdom name and total land in rank 2
+... | Kingdom name and total land in ranks 3 - 9
+%konquest_top_land_10% | Kingdom name and total land in rank 10
