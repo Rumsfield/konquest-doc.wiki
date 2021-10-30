@@ -16,11 +16,12 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Travel (teleport) between friendly towns in your kingdom.
 * Allow players to always travel even if they run out of favor.
 * Manage residents of towns, promote some to knights with add/kick access.
+* Create, edit and delete town plots to manage which town residents can build and access chests on specific land chunks.
 * Prevent non-residents of towns from interacting with any blocks or entities (anti-grief).
 * Control whether kingdoms can be raided when there are little to no players online.
 * Give an EXP orb drop boost to players in the smallest kingdom to incentivize joining.
 * Make iron golems attack enemy players that raid towns.
-* Force players that have been offline for too long to be removed from town resident lists.
+* Force players that have been offline for too long to be removed from town resident lists or exiled from their kingdom.
 * Control town settlement constraints, such as min/max height and distance between other territories.
 * Set how much land new towns start with.
 * Enable or disable [town upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades), and set their costs and population requirements.
@@ -33,7 +34,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Enable or disable combat tagging, and prevent players from using a customized list of commands while tagged.
 * Track [player stats](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
 * Allow players to complete tutorial quests (directives) for favor rewards.
-* Enable or disable plugin chat formatting.
+* Set up custom chat [message formats](https://github.com/Rumsfield/konquest-doc/wiki/Features#custom-chat-formats) for your server.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
 * Use Dynmap and view all Konquest territory boundaries.
@@ -64,3 +65,13 @@ Konquest tracks stats per-player, from things like towns settled and land claime
 
 ### Custom Prefixes
 Players can apply custom prefixes to their name in chat. These prefixes are defined in [prefix.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#prefixyml). Each prefix has a label, name and cost, as well as requires a permission to use (`konquest.prefix.<label>`). The name is what appears in chat and supports color/formatting codes. The cost can be 0 (free) or other positive number. Once a player with valid permissions purchases a custom prefix, it is unlocked and can be applied at any time. Custom prefixes can be applied using the "/k prefix" command.
+
+### Custom Chat Format
+The `core.chat.message` option in [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) is used to define what player chat messages look like. The message string uses basic placeholders for player names, kingdoms, etc. You can include anything you want in the message string within single-quotes ('). The placeholders are:
+* **%NAME%** - Player's name
+* **%TITLE%** - Player's [accomplishment prefix](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments) title, can be empty
+* **%KINGDOM%** - Player's kingdom name
+* **%PREFIX%** - LuckPerms meta prefix
+* **%SUFFIX%** - LuckPerms meta suffix
+
+**The placeholders must be in all capital letters.**
