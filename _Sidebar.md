@@ -5,6 +5,7 @@ Plugin Info
   * [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table)
   * [Town Upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades)
   * [Town Shields & Armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor)
+  * [Town Plots](https://github.com/Rumsfield/konquest-doc/wiki/Plots)
   * [Stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats)
   * [Accomplishments](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments)
   * [Barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians)
