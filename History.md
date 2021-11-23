@@ -1,6 +1,27 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.7.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Minor features
+    * Blocks with 0 hardness (grass, flowers, etc) no longer count toward breaking town armor.
+    * Added permissions for admin subcommands. **Make sure your group permissions still work as expected.**
+    * Added placeholder for player accomplishment prefix, %konquest_prefix%. Only works for online players.
+  * Added core configuration options to...
+    * Prevent enemies from using ender pearls within towns.
+    * Prevent PvP, building and using buttons/inventories in the wild.
+    * Enable/disable chat message name color format.
+    * Enable the Glowing effect on enemies that break town blocks, to see their outlines through the world.
+      * Town raid alerts now trigger when enemies break blocks inside of a town.
+  * Bug fixes
+    * OP error messages now only display once after server startup, and not repeatedly every login session.
+    * Fixed error on town add command tab completion.
+    * Fixed error occurring when permission node "konquest.discount" is set, which is not a valid permission.
+    * Fixed behavior of config options core.kingdoms.capital_build and core.kingdoms.capital_use to work independently of each other.
+
 ## 0.7.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper, Purpur
