@@ -18,6 +18,7 @@ Test a placeholder by running command:
 %konquest_kingdom% | Player's kingdom name
 %konquest_land% | Player's current location territory name
 %konquest_lordships% | Number of player's lordships
+%konquest_prefix% | Player's current accomplishment prefix
 %konquest_residencies% | Number of player's total residencies, including lordships
 %konquest_score% | Player's score value
 %konquest_territory% | Player's current location territory type [WILD,CAPITAL,TOWN,CAMP,RUIN,NEUTRAL,OTHER]
