@@ -71,6 +71,7 @@ core:
 #  chat:
 #     tag:                          Text tag for all Konquest plugin messages. Use '' to disable. Use & for color codes, or hex #000000. ('string')
 #     message:                      Chat message format used for all players. Use %PREFIX%, %SUFFIX%, %KINGDOM%, %TITLE% and %NAME% as placeholders. Use & for color codes, or hex #000000. ('string')
+#     name_team_color:              Use team colors (red, green, yellow) for %NAME% format, else use colors from message string (true/false)
 #     enable_format:                Enable Konquest formatting chat messages, which overrides all other plugin chat formatting (true/false)
 #     priority:                     Set the priority of Konquest's chat message formatting. Set to high to allow other plugins to modify chat first (LOWEST, LOW, NORMAL, HIGH, HIGHEST)
 #  database:
@@ -98,6 +99,7 @@ core:
 #    no_enemy_edit_offline:         Prevent enemy players from breaking any blocks in a Kingdom with no players online (true/false)
 #    no_enemy_edit_offline_warmup:  Time in seconds when a Kingdom is protected from when the minimum player disconnects (integer >= 0)
 #    no_enemy_edit_offline_minimum: Number of players required for a Kingdom to be protected (integer >= 0)
+#    no_enemy_ender_pearl:          Prevent enemy players from throwing ender pearls into kingdom territory (true/false)
 #    smallest_exp_boost_percent:    Percentage boost EXP gain for the smallest kingdom (0 to disable, 0 - 100)
 #    offline_timeout_days:          Time in days a player must be offline to be inactive, and removed from towns and camps (0 to disable, integer >= 0)
 #    offline_timeout_exile:         Remove inactive players from their kingdoms and exile them as barbarians (true/false)
@@ -106,6 +108,9 @@ core:
 #    max_player_diff:               Kingdoms with this many players more than other Kingdoms will not accept new players (0 to disable, integer >= 0)
 #    allow_exile_switch:            Allow barbarians to join any kingdom, even when exiled (true) or prevent exiled barbarians from switching kingdoms (false) (true/false)
 #    per_kingdom_join_permissions:  When true, players must have a permission "konquest.join.<kingdom>" to join specific kingdoms, e.g. "konquest.join.rome" to join the kingdom Rome (true/false)
+#    wild_pvp:                      Allow player damage in the wild (true/false)
+#    wild_use:                      Allow players to interact with blocks and containers in the wild (true/false)
+#    wild_build:                    Allow players to build in the wild (true/false)
 #  towns:
 #    min_settle_height:             Minimum height level for new town settlements (0 to disable, 0 - 256)
 #    max_settle_height:             Maximum height level for new town settlements (0 to disable, 0 - 256), Note, if max_settle_height is less than min_settle_height, things might break!
@@ -128,6 +133,7 @@ core:
 #    max_shields:                   Maximum shield duration in seconds that a town can have (0 to disable, integer >= 0)
 #    max_armor:                     Maximum armor amount in blocks that a town can have (0 to disable, integer >= 0)
 #    barbarians_destroy:            Allow barbarian players to destroy towns when true, else prevent barbarians from attacking town monuments (true/false)
+#    enemy_glow:                    Apply the Glowing effect to enemies that break blocks within a town (true/false)
 #  plots:
 #    enable*:                       Enable town plots (true/false)
 #    max_size:                      Maximum plot size in chunks (0 to disable, integer >= 0)
