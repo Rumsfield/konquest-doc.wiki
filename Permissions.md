@@ -1,6 +1,48 @@
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
+Each permission node has a default access, which says who has the permission without actually assigning the node to a group:
+| Access Type | Description |
+| --- | --- |
+OP | Only server operators have access
+Default | All players have access
+None | No players have access
+
+## Typical Permissions Setup
+It is recommended to set up permissions groups with the individual nodes that you want the group to have access to. Below are some examples.
+
+### All Commands
+Give an admin group permission to use all commands and admin sub-commands:
+```
+konquest.command.* true
+```
+
+### Restricted Commands
+Give a default player group permission for most commands, except admin and fly. To revoke admin commands, both permissions for the base admin command and sub-commands are necessary.
+```
+konquest.command.* true
+konquest.command.fly false
+konquest.command.admin false
+konquest.command.admin.* false
+```
+
+### Specific Commands
+Give a unique player group access to only some specific commands.
+```
+konquest.command.* false
+konquest.command.help true
+konquest.command.join true
+konquest.command.leave true
+konquest.command.info true
+konquest.command.chat true
+konquest.command.map true
+konquest.command.travel true
+konquest.command.favor true
+konquest.command.stats true
+konquest.command.prefix true
+konquest.command.town true
+```
+
 ## Top-Level Permissions
 | Node | Description | Default Access
 | --- | --- | --- |
