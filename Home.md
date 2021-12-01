@@ -13,6 +13,7 @@ The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest ve
 * 1.16.5
 * 1.17
 * 1.17.1
+* 0.18
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -21,7 +22,7 @@ These are other plugins that must be included on the server which Konquest relie
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) 4.6.0 or newer **[Hard Dependency]**
 * [Vault](https://www.spigotmc.org/resources/vault.34315/) 1.7.3 or newer **[Hard Dependency]**
 * Any [economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy) plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) **[Hard Dependency]**
-* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.9.4 or newer **[Soft Dependency]**
+* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) 4.0.9.10 **[Soft Dependency]**
 * [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) 5.3.47 or newer **[Soft Dependency]**
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) 2.10.10 or newer **[Soft Dependency]**
 * [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 3.2 or newer **[Soft Dependency]**
