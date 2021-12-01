@@ -1,6 +1,20 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.7.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Improvements
+    * Added support for Minecraft 1.18.
+    * Updated command permission nodes **Make sure your group permissions still work as expected AGAIN**
+  * Minor features
+    * Added core.yml option to ignore all protections in blacklist worlds.
+  * Bug fixes
+    * Added missing permission node for chat command.
+    * Fixed QuickShop issue by limiting versions from 4.0.9.4 to 4.0.9.10. Newer versions have API problems to be addressed later.
+
 ## 0.7.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1
 * **Supported server(s):** Spigot, Paper, Purpur
