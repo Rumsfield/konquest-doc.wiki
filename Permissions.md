@@ -18,11 +18,10 @@ konquest.command.* true
 ```
 
 ### Restricted Commands
-Give a default player group permission for most commands, except admin and fly. To revoke admin commands, both permissions for the base admin command and sub-commands are necessary.
+Give a default player group permission for most commands, except admin and fly. To revoke admin commands, set only `konquest.command.admin.*` to false.
 ```
 konquest.command.* true
 konquest.command.fly false
-konquest.command.admin false
 konquest.command.admin.* false
 ```
 
@@ -41,12 +40,14 @@ konquest.command.favor true
 konquest.command.stats true
 konquest.command.prefix true
 konquest.command.town true
+konquest.command.admin.bypass true
 ```
 
 ## Top-Level Permissions
 | Node | Description | Default Access
 | --- | --- | --- |
 konquest.* | Gives access to all Konquest permissions | OP
+konquest.command | Gives access to the base "/k" command | Default
 konquest.command.* | Gives access to all Konquest commands, including all admin sub-commands | OP
 konquest.command.admin.* | Gives access to all admin sub-commands | OP
 konquest.directive.* | Gives access to all Konquest directives | Default
@@ -58,7 +59,7 @@ konquest.prefix.\<label\> | Grants access to a custom prefix, as defined by labe
 ## Command Permissions
 | Node | Description | Default Access
 | --- | --- | --- |
-konquest.command.admin | Gives access to all admin sub-commands | OP
+konquest.command.admin.* | Gives access to all admin sub-commands | OP
 konquest.command.border | Toggle particle borders of territories and plots | Default
 konquest.command.chat | Switch between global and Kingdom-only chat | Default
 konquest.command.claim | Claim land for an adjacent town | Default
