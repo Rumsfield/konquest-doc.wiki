@@ -14,6 +14,7 @@ The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest ve
 * 1.17
 * 1.17.1
 * 1.18
+* 1.18.1
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
