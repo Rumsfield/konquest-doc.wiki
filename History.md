@@ -1,6 +1,21 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.7.3
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added support for Minecraft 1.18.1.
+  * Minor Improvements
+    * Added option to ignore most protections in blacklisted worlds, like PvP between kingdom members, core.world_blacklist_ignore.
+    * Added option to allow nether portals within kingdom capital land, core.kingdoms.capital_portal.
+    * Added options to allow all mob spawns within kingdom capitals and/or towns, core.kingdoms.capital_mobs and core.towns.town_mobs.
+    * Updated kingdom capital land to allow mob spawners by default.
+  * Bug Fixes
+    * Fixed error when integration for LuckPerms is true but the JAR file is missing.
+    * Fixed issue where the last critical block broken in a town monument upon capture did not paste the correct block from the new town monument.
+
 ## 0.7.2
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18
 * **Supported server(s):** Spigot, Paper, Purpur
