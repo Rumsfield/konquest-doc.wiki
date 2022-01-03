@@ -1,6 +1,20 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.7.4
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug fixes
+    * Removed comment header in core.yml to prevent YAML parser exception on server start in the latest builds of Spigot and Paper.
+      * For details on core.yml options, you must now go to the Wiki.
+    * Invalid config YAML files will be copied to new files with a ".bad" file extension, and get replaced with the default file if any.
+    * Players are now blocked from placing item frames, paintings and other hangables inside of town monuments.
+    * Fixed doors copying correctly into town monuments from monument templates.
+    * Barbarians cannot create camps in blacklisted worlds.
+    * Admins can use the "/k admin removecamp" command in any world. This command now breaks the bed within the camp.
+
 ## 0.7.3
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
