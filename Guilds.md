@@ -5,8 +5,8 @@ A guild is a group of players in the same kingdom. Towns are included as part of
 * A player can optionally join or create a guild. A player can choose to not be a member of any guild.
 * A player can only be a member of one guild at a time.
 * Guilds have a guild master with full control of the guild. There are also guild officers, which can add/kick members and control relationships with other guilds.
-* Guilds have a specialization, which is one of the villager professions (armorer, librarian, etc.). Villagers with this profession give discounts inside of guild town land.
 * Guilds make periodic payments to their members, with bonus payment to officers and the master.
+* Guilds have a specialization, which is one of the villager professions (armorer, librarian, etc.). Villagers with this profession give discounts inside of guild town land.
 * Guilds have relationships with all other guilds: hostile or armistice with enemy guilds; treaty or sanction with friendly guilds.
 
 ## Guild Command and Menu
@@ -55,3 +55,16 @@ Every guild can choose one villager [profession](https://minecraft.fandom.com/wi
 Note that the specializations "NONE" and "NITWIT" will not do anything, and give no discounts to any villager trades.
 
 For example, for a default value `core.guilds.discount_percent` = 50 and specialization of librarian, if the first trade was originally 24 paper for 1 emerald, the discounted trade would be 24 x (50/100) = **12 paper** for 1 emerald. **The librarian must be located within town land that has a lord who is a member of a guild with the librarian specialization.**
+
+### Guild Relations
+Guilds have a relationship with every other guild, friendly and enemy. By default, enemy guilds are hostile and friendly guilds are treaty.
+* Friendly guilds (same kingdom)
+  * Treaty - Default, other guild's members will receive your guild's villager specialization discounts.
+  * Sanction - Other guild's members will **not** receive your guild's villager specialization discounts.
+* Enemy guilds (different kingdom)
+  * Hostile - Default, other guild's members can PvP and attack your guild's towns as normal.
+  * Armistice - Other guild's members can **not** PvP nor attack your guild's towns.
+
+Both guilds must set their status to armistice with the other in order for the armistice to go into effect. One guild can set their status to armistice with another, but the other guild can still be hostile, and the armistice will not be active. When both guilds are in an armistice, if either guild turns back to hostile, then both sides become hostile and the armistice is broken.
+
+When an armistice is active between two enemy guilds, the players and towns will appear as different colors, the guild members cannot PvP, and cannot attack the enemy guild's towns. It's basically a temporary state of peace between just those guild members, not the entire kingdoms.
