@@ -1,7 +1,7 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
-## 0.8.0 (unreleased)
+## 0.8.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
