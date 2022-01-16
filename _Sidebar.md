@@ -16,6 +16,7 @@ Server Help
 * [Permissions](https://github.com/Rumsfield/konquest-doc/wiki/Permissions)
 * [Commands](https://github.com/Rumsfield/konquest-doc/wiki/Commands)
 * [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration)
+  * [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core)
   * [Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
 * [Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
   * [Monument Templates](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates)
