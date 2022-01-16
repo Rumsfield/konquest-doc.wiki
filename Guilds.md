@@ -8,6 +8,11 @@ A guild is a group of players in the same kingdom. Towns are included as part of
 * Guilds make periodic payments to their members, with bonus payment to officers and the master.
 * Guilds have a specialization, which is one of the villager professions (armorer, librarian, etc.). Villagers with this profession give discounts inside of guild town land.
 * Guilds have relationships with all other guilds: hostile or armistice with enemy guilds; treaty or sanction with friendly guilds.
+* It can cost Favor to do some guild management actions:
+  * Create a guild: `core.favor.guilds.cost_create`, default 100
+  * Rename a guild: `core.favor.guilds.cost_rename`, default 50
+  * Change a guild's specialization: `core.favor.guilds.cost_specialize`, default 200
+  * Change a guild's relationship with another: `core.favor.guilds.cost_relationship`, default 50
 
 ## Guild Command and Menu
 Use the guild command, **/k guild** or **/k g**, to do anything related to guilds. The guild menu is the primary GUI menu for managing a guild. To open the menu, use **/k guild** or **/k guild menu**. Creating a new guild with **/k guild create (name)** will also open the menu. For more info about the command, see the [commands](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-guild-menucreateaddkickrename-name) page.
