@@ -41,12 +41,19 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Use [placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders) to get player info, like what kingdom they're in, which territory they're standing in, and much more.
 * Set permissions-based Favor [discounts](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) for players and permissions groups.
 * Create [custom prefixes](https://github.com/Rumsfield/konquest-doc/wiki/Features#custom-prefixes) for players to purchase with in-game menus and currency.
+* Create [guilds](https://github.com/Rumsfield/konquest-doc/wiki/Guilds) of players to earn passive Favor income, get discounted villager trades and make temporary peace with enemy guilds.
 
 ## Select Features
 Here are more details on specific plugin features.
 
 ### Name Colors
-All player names in chat and above player models are colored relatively: All enemies appear red, barbarians appear yellow and friendlies appear green. So two enemy players will see each other as red, while two friendly players will see each other as green.
+All player names in chat and above player models are colored relatively: All enemies appear red, barbarians appear yellow and friendlies appear green by default. So two enemy players will see each other as red, while two friendly players will see each other as green. These relative colors are configured in [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Core) with the primary and secondary colors of each team:
+* Friendly players in the same kingdom.
+* Enemy players in different kingdoms.
+* Armistice players in different kingdoms, but in guilds that agree to peace.
+* Barbarian players without a kingdom.
+
+**Note: the colors used in core.yml must match the ChatColor names found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/ChatColor.html).**
 
 ### Barbarian Camps
 [Barbarian](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians) players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
