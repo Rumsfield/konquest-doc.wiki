@@ -1,14 +1,11 @@
 # core.yml Configuration
 
-Work In Progress.
+This is the core.yml configuration file for Konquest, which contains almost all plugin options. Note the following:
+* (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. **NEVER USE /reload.**
+* [LEGACY] means a setting is not used in the current version, but still exists to support backwards compatibility with previous Konquest versions.
+* [EXPERIMENTAL] means a setting is new and has had limited testing, use with caution.
 
 ```
-# Core Konquest Settings
-#    (*) means the server must be restarted for a change to take effect, else use the "/k admin reload" command. NEVER USE /reload.
-#    [LEGACY] means a setting is not used in the current version, but still exists to support backwards compatability with previous Konquest versions.
-#    [EXPERIMENTAL] means a setting is new and has had limited testing, use with caution.
-#    Lines that begin with "#" (the entire top-half of this file) are comments and do not control any settings.
-# 
 # language*:                        Language file selection, must match a file name in the /lang folder (e.g. english for lang/english.yml)
 # core:
 #  debug*:                          Enable debug messages for verbose console messages (true/false)
@@ -20,7 +17,6 @@ Work In Progress.
 #  community_link:                  URL which will appear in the /k community link icon (string)
 #  accomplishment_prefix:           Enable the usage of accomplishment prefixes applied to player names (true/false)
 #  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
-#  travel_wild_random_radius:       Radius in blocks from the center of the primary world for random wild travel (0 to disable, integer >= 0)
 #  placeholder_request_limit:       Minimum time in seconds between placeholder requests, use lower values for faster update rates but more lag (0 to disable, integer >= 0)
 #  chat:
 #     tag:                          Text tag for all Konquest plugin messages. Use '' to disable. Use & for color codes, or hex #000000. ('string')
@@ -28,6 +24,14 @@ Work In Progress.
 #     name_team_color:              Use team colors (red, green, yellow) for %NAME% format, else use colors from message string (true/false)
 #     enable_format:                Enable Konquest formatting chat messages, which overrides all other plugin chat formatting (true/false)
 #     priority:                     Set the priority of Konquest's chat message formatting. Set to high to allow other plugins to modify chat first (LOWEST, LOW, NORMAL, HIGH, HIGHEST)
+#  colors:                          The following colors MUST match a ChatColor enum: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/ChatColor.html
+#    friendly_primary*:             The primary color that players see for their own kingdom.
+#    friendly_secondary*:           The secondary color that players see for their own kingdom.
+#    enemy_primary*:                The primary color that players see for enemy kingdoms.
+#    enemy_secondary*:              The secondary color that players see for enemy kingdoms.
+#    armistice_primary*:            The primary color that players see for enemy players/towns with an armistice.
+#    armistice_secondary*:          The secondary color that players see for enemy players/towns with an armistice.
+#    barbarian*:                    The color that all players see for barbarians.
 #  database:
 #      connection:                  Database connection type (sqlite or mysql)
 #      mysql:
@@ -41,6 +45,16 @@ Work In Progress.
 #    quickshop*:                    Enable plugin integration with QuickShop (true/false)
 #    luckperms*:                    Enable plugin integration with LuckPerms (true/false)
 #    dynmap*:                       Enable plugin integration with Dynmap (true/false)
+#  travel:
+#    enable:
+#      towns:                       Allow players to travel to towns with the travel command (true/false)
+#      capital:                     Allow players to travel to their capital with the travel command (true/false)
+#      home:                        Allow players to travel to their bed home with the travel command (true/false)
+#      camp:                        Allow players to travel to their barbarian camp with the travel command (true/false)
+#      wild:                        Allow players to travel to the wild with the travel command (true/false)
+#    wild_radius:                   The radius in blocks to choose a random wild location (integer >= 0)
+#    wild_center_x:                 The center X coordinate to choose a random wild location (any integer)
+#    wild_center_z:                 The center Z coordinate to choose a random wild location (any integer)
 #  kingdoms:
 #    capital_suffix*:               Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
 #    capital_pvp:                   Allow player damage in capitals (true/false)
@@ -74,6 +88,7 @@ Work In Progress.
 #    min_distance_capital:          Minimum distance in chunks between Towns and Capitals (0 to disable, integer >= 0)
 #    max_distance_all:              Maximum distance in chunks between Towns and all other territory (0 to disable, integer >= 0)
 #    max_size:                      Maximum distance in chunks between land claims and the town center monument (0 to disable, integer >= 0)
+#    settle_checks_depth:           Depth below the monument base in blocks to check for excess air when settling a new town (0 to disable, integer >= 0)
 #    init_radius:                   Radius of initial settlements. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 1)
 #    capture_upgrades:              Allow town upgrades to remain when the town is captured (true/false)
 #    capture_cooldown:              Time in seconds before a town can be captured again (integer >= 0)
@@ -97,10 +112,22 @@ Work In Progress.
 #    allow_build:                   Allow all town residents to build in any town plot (true/false)
 #    allow_containers:              Allow all town residents to access containers in any town plot (true/false)
 #    ignore_knights:                Allow town knights to ignore plot protections (true/false)
+#    guilds:
+#      enable:                      Enable the guilds feature (true/false)
+#      pay_interval_seconds:        Time in seconds between guild payments (0 to disable, integer >= 0)
+#      pay_per_chunk:               Amount of Favor per land chunk of towns belonging to guild members, to include in guild payments (decimal number >= 0)
+#      pay_per_resident:            Amount of Favor per population of towns belonging to guild members, to include in guild payments (decimal number >= 0)
+#      pay_limit:                   The maximum amount of Favor a player can receive from a guild payment (0 to disable, integer >= 0)
+#      bonus_officer_percent:       Percentage between 0 and 100 of normal guild payment to pay guild officers as a bonus (0 to disable, 0 <= integer <= 100)
+#      bonus_master_percent:        Percentage between 0 and 100 of normal guild payment to pay the guild master as a bonus (0 to disable, 0 <= integer <= 100)
+#      discount_enable:             Enable villager trade discounts based on guild specialization professions (true/false)
+#      discount_percent:            Percentage between 0 and 100 of item amount to discount from villager trades (0 to disable, 0 <= integer <= 100)
+#      discount_stack:              Allow normal per-player villager discounts to add to guild specialization discounts (true/false)
 #  exile:
 #    remove_favor:                  Set a player's currency balance to 0 when exiled (true/flase)
 #    remove_stats:                  Remove all stats and accomplishment prefixes from a player when exiled (true/false)
-#    random_wild:                   Teleport a player to a random location in the wild of their current world upon exile (true/false)
+#    teleport_wild:                 Teleport a player to a random location in the wild of their current world upon exile (true/false)
+#    teleport_world_spawn:          Teleport a player to the world spawn of their current world upon exile, teleport_wild must be false (true/false)
 #  camps:
 #    enable:                        Allow barbarian players to create a camp from placed beds (true/false)
 #    init_radius:                   Radius of camps for barbarians. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 0)
@@ -143,12 +170,15 @@ Work In Progress.
 #      capture_town:                Quest reward for capturing an enemy town, requires konquest.directive.capture permission (integer >= 0)
 #      kill_enemy:                  Quest reward for killing an enemy, requires konquest.directive.kill permission (integer >= 0)
 #      defend_raid:                 Reward for defending a town from attack, does not require any permission (integer >= 0)
+#    guilds:
+#      cost_create:                 Cost to create a new guild (decimal >= 0)
+#      cost_rename:                 Cost to rename a guild (decimal >= 0)
+#      cost_specialize:             Cost to change the specialization profession of a guild (decimal >= 0)
+#      cost_relationship:           Cost to change relationship status with other guilds (decimal >= 0)
 #  combat:
 #    prevent_command_on_proximity:  Enable combat tagging when enemies are in close priximity (true/false) (NOT CURRENTLY IMPLEMENTED)
 #    prevent_command_on_damage:     Enable combat tagging when damaged by an enemy (true/false)
 #    enemy_proximity_chunks:        Distance in chunks for proximity combat tag (integer >= 0) (NOT CURRENTLY IMPLEMENTED)
 #    enemy_damage_cooldown_seconds: Time in seconds for combat tag cooldown (integer >= 0)
 #    prevent_command_list:          List of commands to prevent while combat tagged, each command belongs on its own line, e.g. - home (string list)
-# 
-# /!\ DO NOT MODIFY VERSION /!\
 ```
