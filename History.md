@@ -7,7 +7,7 @@ This is the change log for every public release of Konquest.
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
 * **Change Notes:**
   * Added kingdom guilds
-    * Added new commands, "/k guild" & "/k admin guild", and GUI menu.
+    * Added new commands, "/k guild" & "/k admin forceguild", and GUI menu.
     * Create a guild for an optional cost, which is a group of players in the same kingdom, including their towns.
     * Guild masters can control who can join their guild, and promote members to guild officers, similar to town residencies.
     * Guild members receive a configurable periodic payment based on total land and population of membership towns, while guild officers and master receive a bonus percentage.
