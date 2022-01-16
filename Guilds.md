@@ -14,9 +14,9 @@ Use the guild command, **/k guild** or **/k g**, to do anything related to guild
 
 ### Menu Layout
 There are 3 different views of the guild menu, depending on your current status within your guild (or lack of a guild):
-1. Member view - 1 row of options: Join, Leave, Invites, List
-2. Officer view - 2 rows of options: Join, Leave, Invites, List, Relationships, Requests
-3. Master view - 3 rows of options: Join, Leave, Invites, List, Relationships, Requests, Promote, Demote, Transfer, Specialization, Open, Disband
+1. Member view - 1 row of options
+2. Officer view - 2 rows of options
+3. Master view - 3 rows of options
 
 | Option | Who Can Use? | Description |
 | --- | --- | --- |
@@ -42,3 +42,16 @@ One of the main benefits of being in a guild can be receiving periodic Favor as 
 * Player's total population of their towns: `core.guilds.pay_per_resident` core.yml config option 
 
 Every guild member receives a payment of (`core.guilds.pay_per_chunk` x **member's lord towns land**) + (`core.guilds.pay_per_resident` x **member's lord town population**), up to a maxmimum of `core.guilds.pay_limit`, every `core.guilds.pay_interval_seconds` seconds.
+
+If the player is a guild officer or guild master, they receive a bonus payment of a percentage of the total guild's town land and populations, `core.guilds.bonus_officer_percent` and `core.guilds.bonus_master_percent` respectively.
+
+For example, if a guild member is the lord of 2 towns that both have 20 chunks of land total, with 5 residents total, and with default `core.guilds.pay_per_chunk` = 0.25, `core.guilds.pay_per_resident` = 0.1, then the guild payment would be (0.25 x 20) + (0.1 x 5) = **5.5 Favor**.
+
+For another example, if a guild master is the lord of 4 towns with 60 chunks of land total, and 10 residents, while all guild towns have a total of 200 land with 50 residents, the base guild payment would be (0.25 x 60) + (0.1 x 10) = 16, with a bonus of ((0.25 x 200) + (0.1 x 50)) x 0.5 = 27.5, for a total payment of **43.5 Favor**.
+
+### Guild Specialization
+Every guild can choose one villager [profession](https://minecraft.fandom.com/wiki/Villager#Professions) to specialize, for example librarian. Any villager with the same profession inside of town land that belongs to a guild member will receive a discount on all trades. The discount is configured as a percentage of the original item amounts, `core.guilds.discount_percent`.
+
+Note that the specializations "NONE" and "NITWIT" will not do anything, and give no discounts to any villager trades.
+
+For example, for a default value `core.guilds.discount_percent` = 50 and specialization of librarian, if the first trade was originally 24 paper for 1 emerald, the discounted trade would be 24 x (50/100) = **12 paper** for 1 emerald. **The librarian must be located within town land that has a lord who is a member of a guild with the librarian specialization.**
