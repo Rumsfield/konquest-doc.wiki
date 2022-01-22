@@ -1,6 +1,15 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.8.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * **Critical bug fix**
+    * Improved inventory GUI menu items to prevent players from obtaining them during poor network conditions.
+  * Combined town shield/armor bar with the main town bar and updated visual style.
+
 ## 0.8.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
