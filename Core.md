@@ -17,6 +17,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #  community_link:                  URL which will appear in the /k community link icon (string)
 #  accomplishment_prefix:           Enable the usage of accomplishment prefixes applied to player names (true/false)
 #  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
+#  reset_legacy_health:             Reset player hearts to 20 if base value is greater than 20 on player join (true/false)
 #  placeholder_request_limit:       Minimum time in seconds between placeholder requests, use lower values for faster update rates but more lag (0 to disable, integer >= 0)
 #  chat:
 #     tag:                          Text tag for all Konquest plugin messages. Use '' to disable. Use & for color codes, or hex #000000. ('string')
@@ -149,6 +150,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    respawn_cooldown:              Time in seconds for ruin golems to respawn (integer >= 0)
 #    capture_reward_favor:          Amount of Favor rewarded to players upon ruin capture (integer >= 0)
 #    capture_reward_exp:            Amount of experience rewarded to players upon ruin capture (integer >= 0)
+#    no_golem_drops:                Prevent ruin golems from dropping items upon death (true/false)
 #  favor:
 #    cost_spy:                      Cost to use the spy command (decimal >= 0)
 #    cost_settle:                   Cost to settle a new Town (decimal >= 0)
