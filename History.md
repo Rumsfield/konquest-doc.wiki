@@ -1,6 +1,14 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.8.3
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug Fix
+    * Improved MySQL database connection handling to keep the connection alive over long periods of inactivity, and to attempt reconnecting. Updated SQL exception handling logic to prevent Konquest crashing.
+
 ## 0.8.2
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
