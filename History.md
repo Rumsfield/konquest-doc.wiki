@@ -1,6 +1,14 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.8.4
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug fix
+    * Fixed score GUI menu from breaking when some icons were clicked, allowing players to take menu icons out of the virtual inventory. Only the "/k score" menu was affected.
+
 ## 0.8.3
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
