@@ -6,6 +6,16 @@ Test a placeholder by running command:
 /papi parse me <placeholder>
 ```
 
+## Holographic Displays
+As an example, here is how you would include placeholders in a hologram using the Holographic Display plugin. You'll need these plugins in addition to Konquest and its dependencies:
+* [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files/3666216)
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+
+Example hologram:
+```
+/hd create example Your kingdom is: {papi: konquest_kingdom}
+```
+
 ## Placeholder List
 
 | Placeholder | Description |
