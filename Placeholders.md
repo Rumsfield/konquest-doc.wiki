@@ -24,11 +24,13 @@ Example hologram:
 %konquest_chat% | True if player is using global chat, else false
 %konquest_claimed% | True if the player's current location is claimed, else false
 %konquest_combat% | True if player is combat tagged, else false
+%konquest_combat_tag% | The combat tag text from core.yml, core.combat.placeholder_tag
 %konquest_exile% | Player's exile kingdom name
 %konquest_kingdom% | Player's kingdom name
 %konquest_land% | Player's current location territory name
 %konquest_lordships% | Number of player's lordships
 %konquest_prefix% | Player's current accomplishment prefix
+%konquest_guild% | Player's current guild name, or empty string if no guild
 %konquest_residencies% | Number of player's total residencies, including lordships
 %konquest_score% | Player's score value
 %konquest_territory% | Player's current location territory type [WILD,CAPITAL,TOWN,CAMP,RUIN,NEUTRAL,OTHER]
