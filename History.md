@@ -1,6 +1,31 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.9.0
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added API and Javadoc.
+    * Other plugins can get a KonquestAPI instance to access methods, classes and events.
+    * Fully documented Javadoc is available for reference on GitHub.
+  * Updated support for Minecraft 1.18.2.
+  * Added more placeholders.
+    * Added relational placeholders for relationships between two players.
+    * Added kingdom-specific placeholders for info and stats.
+  * Minor Features
+    * Added configurable cooldowns for join and exile commands.
+    * Added option to override kingdom name color in chat messages.
+    * Added town armor block white/black list and improved armor logic.
+    * Changed town raid message to ignore players in admin bypass or spectator gamemode.
+    * Changed integrations (Dynmap, LuckPerms, etc) to detect automatically by default.
+    * Created separate language message paths for Dynmap labels.
+  * Bug Fixes
+    * Fixed Dynmap crashes from also crashing Konquest on plugin enable.
+    * Monsters can now be killed within capital territory always.
+    * Prevented players from bypassing territory transition checks by entering vehicles inside of the territory while the player is outside of the territory.
+    * Fixed town settlement on completely flat chunks.
+
 ## 0.8.4
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1
 * **Supported server(s):** Spigot, Paper, Purpur
