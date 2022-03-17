@@ -48,3 +48,11 @@ Example hologram:
 %konquest_top_land_2% | Kingdom name and total land in rank 2
 ... | Kingdom name and total land in ranks 3 - 9
 %konquest_top_land_10% | Kingdom name and total land in rank 10
+%konquest_players_(kingdom)% | The number of total players in the given (kingdom)
+%konquest_online_(kingdom)% | The number of online players in the given (kingdom)
+%konquest_towns_(kingdom)% | The number of towns in the given (kingdom)
+%konquest_land_(kingdom)% | The number of land chunks in the given (kingdom)
+%konquest_favor_(kingdom)% | The amount of favor owned by all players in the given (kingdom)
+%konquest_score_(kingdom)% | The score of the given (kingdom)
+%rel_konquest_relation% | The type of relationship between two players
+%rel_konquest_relation_color% | The color of the relationship between two players
