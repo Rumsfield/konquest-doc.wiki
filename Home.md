@@ -2,6 +2,10 @@
 
 [Official Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
 
+[Official Discord](https://discord.gg/mTgtdrznB9)
+
+[Konquest API Javadoc](https://rumsfield.github.io/konquest-doc/)
+
 # Plugin Summary
 Konquest is a land-claiming and territory control plugin for survival Minecraft. As a part of server setup, admins define a set of global persistent Kingdoms, which act as groups/teams that players can join. **Players cannot make their own Kingdoms, but instead make towns as part of the kingdom teams.** By default, a Kingdom is the enemy of all other Kingdoms. Players can settle multiple Towns in the world, which are part of the player's Kingdom. Towns are regions of the world that belong to a Kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned structure called a Monument. The Monument is built by admins per-Kingdom as a part of server setup, and gets copy-pasted into new Towns. If players from an enemy Kingdom destroy the critical parts of the Monument, the Town switches ownership to the attacker’s Kingdom. Every Kingdom and player has a score which is based on the number of Towns, claimed land and economy.
 
@@ -15,6 +19,7 @@ The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest ve
 * 1.17.1
 * 1.18
 * 1.18.1
+* 1.18.2
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -32,9 +37,9 @@ Soft Dependencies - Optional add-ons
 | Plugin | Recommended Version |
 | --- | --- |
 [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) | 4.0.9.10
-[LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | 5.3.47
-[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | 2.10.10
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | 3.2
+[LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | 5.4.9
+[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | 2.11.1
+[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | 3.4
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
