@@ -24,3 +24,7 @@ Server Help
   * [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
   * [Economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy)
 * [Placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders)
+
+For Developers
+* [API](https://github.com/Rumsfield/konquest-doc/wiki/Developers)
+* [Javadoc](https://rumsfield.github.io/konquest-doc/)
