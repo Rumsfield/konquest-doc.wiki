@@ -1,6 +1,15 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.9.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug fixes
+    * Fixed Guild icon in town info menu from throwing a null pointer exception.
+    * Improved GUI menu exception handling to prevent taking the items.
+
 ## 0.9.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2
 * **Supported server(s):** Spigot, Paper, Purpur
