@@ -79,6 +79,8 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    attack_friendly_golems:        Allow players to attack iron golems inside of friendly towns (true/false)
 #    max_player_diff:               Kingdoms with this many players more than other Kingdoms will not accept new players (0 to disable, integer >= 0)
 #    allow_exile_switch:            Allow barbarians to join any kingdom, even when exiled (true) or prevent exiled barbarians from switching kingdoms (false) (true/false)
+#    exile_cooldown:                Time in seconds that players must wait before using the exile command repeatedly (integer >= 0)
+#    join_cooldown:                 Time in seconds that players must wait before using the join command repeatedly (integer >= 0)
 #    per_kingdom_join_permissions:  When true, players must have a permission "konquest.join.<kingdom>" to join specific kingdoms, e.g. "konquest.join.rome" to join the kingdom Rome (true/false)
 #    wild_pvp:                      Allow player damage in the wild (true/false)
 #    wild_use:                      Allow players to interact with blocks and containers in the wild (true/false)
