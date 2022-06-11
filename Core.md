@@ -93,6 +93,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    max_distance_all:              Maximum distance in chunks between Towns and all other territory (0 to disable, integer >= 0)
 #    max_size:                      Maximum distance in chunks between land claims and the town center monument (0 to disable, integer >= 0)
 #    settle_checks_depth:           Depth below the monument base in blocks to check for excess air when settling a new town (0 to disable, integer >= 0)
+#    settle_check_flatness:         Maximum height difference in blocks in the chunks of new town settlements (-1 to disable, integer >= 0)
 #    init_radius:                   Radius of initial settlements. Initial chunk area will be (2r-1)^2 chunks squared (integer >= 1)
 #    capture_upgrades:              Allow town upgrades to remain when the town is captured (true/false)
 #    capture_cooldown:              Time in seconds before a town can be captured again (integer >= 0)
