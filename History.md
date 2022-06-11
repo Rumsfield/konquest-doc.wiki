@@ -1,6 +1,20 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.9.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added support for Minecraft 1.19.
+    * ProtocolLib dependency requires latest dev builds: https://ci.dmulloy2.net/job/ProtocolLib/lastSuccessfulBuild/
+    * Chest Boats are included in town inventory protections.
+  * Minor improvements
+    * Fixed town title bars to refresh upon player exile.
+    * Disabled the quest book from displaying on kingdom join when directive quests are disabled in config.
+    * Town monument loot chests now work for both single and double chests.
+    * Added config option for town settlement ground flatness, `core.towns.settle_check_flatness`, to control how much height variation there can be to settle a new town.
+
 ## 0.9.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2
 * **Supported server(s):** Spigot, Paper, Purpur
