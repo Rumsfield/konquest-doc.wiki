@@ -19,6 +19,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #  directive_quests:                Enable the "/k quest" command and built-in quest rewards (true/false)
 #  reset_legacy_health:             Reset player hearts to 20 if base value is greater than 20 on player join (true/false)
 #  placeholder_request_limit:       Minimum time in seconds between placeholder requests, use lower values for faster update rates but more lag (0 to disable, integer >= 0)
+#  player_nametag_format:           Enable player nametag colors. This may override other plugin nametag formatting (true/false)
 #  chat:
 #     tag:                          Text tag for all Konquest plugin messages. Use '' to disable. Use & for color codes, or hex #000000. ('string')
 #     message:                      Chat message format used for all players. Use %PREFIX%, %SUFFIX%, %KINGDOM%, %TITLE% and %NAME% as placeholders. Use & for color codes, or hex #000000. ('string')
@@ -47,6 +48,10 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    quickshop*:                    Enable plugin integration with QuickShop (true/false)
 #    luckperms*:                    Enable plugin integration with LuckPerms (true/false)
 #    dynmap*:                       Enable plugin integration with Dynmap (true/false)
+#    discordsrv*:                   Enable plugin integration with DiscordSRV (true/false)
+#    discordsrv_options:
+#      raid_alert_direct:           Send a direct message in Discord to all kingdom members, online and offline, when a critical block is broken in a town monument (true/false)
+#      raid_alert_channel:          Send a message to the linked kingdom channel in Discord when a critical block is broken in a town monument (true/false)
 #  travel:
 #    enable:
 #      towns:                       Allow players to travel to towns with the travel command (true/false)
@@ -109,6 +114,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    armor_add:                     Allow new armor to add onto existing armor when true, else require armor to deplete before applying again (true/false)
 #    max_shields:                   Maximum shield duration in seconds that a town can have (0 to disable, integer >= 0)
 #    max_armor:                     Maximum armor amount in blocks that a town can have (0 to disable, integer >= 0)
+#    shield_new_towns:              Free shield duration in seconds for all newly settled towns (0 to disable, integer >= 0)
 #    barbarians_destroy:            Allow barbarian players to destroy towns when true, else prevent barbarians from attacking town monuments (true/false)
 #    enemy_glow:                    Apply the Glowing effect to enemies that break blocks within a town (true/false)
 #    town_mobs:                     Allow all mob types to spawn within town land (true/false)
