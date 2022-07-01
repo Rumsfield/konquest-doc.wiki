@@ -41,6 +41,7 @@ Soft Dependencies - Optional add-ons
 [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | Latest
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Latest
 [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | Latest
+[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Latest
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
