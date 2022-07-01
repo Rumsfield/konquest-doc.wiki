@@ -50,7 +50,7 @@ core:
 **If you switch database types, data will not be transferred from one database to the other.** For example, if a server running Konquest with SQLite already had players join and increased their stats, and then the database type switched to MySQL, all of the player data would be reset. Players would have to re-join kingdoms and all stats/directives would be cleared to 0. If you wish to transfer data between SQL database types (e.g. SQLite to MySQL) then you are responsible for figuring out how to do that.
 
 ## core.yml
-See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core/_edit) wiki page for details on all core options.
+See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page for details on all core options.
 
 ## upgrades.yml
 ```
