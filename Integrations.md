@@ -17,3 +17,23 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
 
 ## Dynmap
 [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) is like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. When Dynmap is included in your server's plugins folder, Konquest will automatically draw all territory areas on the Dynmap web map when the core.yml option `core.integration.dynmap` is **true**.
+
+## DiscordSRV
+[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and vice-versa. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
+
+### Features
+Konquest can support the following features when DiscordSRV is installed on your server:
+* All chat is sent to DiscordSRV's "global" linked channel.
+* Kingdom chat is sent to linked channels that match the name of the kingdom (case-sensitive).
+* Conquered town status messages are sent to the "global" linked channel.
+* Core config options send town raid alerts as direct messages (`core.integration.discordsrv_options.raid_alert_direct`) and as mentions to linked kingdom chat channels (`core.integration.discordsrv_options.raid_alert_channel`).
+
+### Kingdom Chat
+When players change to kingdom chat with the `/k chat` command, their chat messages are only visible to their fellow kingdom members. When DiscordSRV is installed on your server, kingdom chat messages also get sent to a special linked channel in Discord. Each kingdom's link channel is named after the kingdom. For example, the kingdom called "Rome" sends kingdom chat messages to DiscordSRV on the "Rome" channel.
+
+**You must** add kingdom chat links in the DiscordSRV config.yml file to map them to the Discord channels you want to use. The link name is **case-sensitive**, and must match the kingdom name exactly. For example:
+```
+# The first part of channel pairs is not the Discord channel name!
+# Run "/discord reload" after changing this option to apply
+Channels: {"global": "990285913949085706", "Rome": "990286025295294475"}
+```
