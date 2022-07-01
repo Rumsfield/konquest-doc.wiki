@@ -37,6 +37,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Set up custom chat [message formats](https://github.com/Rumsfield/konquest-doc/wiki/Features#custom-chat-formats) for your server.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the LuckPerms plugin to preserve permission group prefix/suffix in chat.
+* [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the DiscordSRV plugin to chat between your Discord and Minecraft servers.
 * Use Dynmap and view all Konquest territory boundaries.
 * Use [placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders) to get player info, like what kingdom they're in, which territory they're standing in, and much more.
 * Set permissions-based Favor [discounts](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) for players and permissions groups.
