@@ -148,5 +148,7 @@ This admin-only kingdom limitation is subject to change, as Konquest is in beta 
 ### Is this plugin open source?
 No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
 
+There is, however, a well-documented [API Javadoc](https://rumsfield.github.io/konquest-doc/) for developers to use to integrated their own plugins with Konquest.
+
 ### How does X work?
 Nearly every aspect of Konquest is explained in detail on this wiki. Use the navigation links on the right to browse topics.
