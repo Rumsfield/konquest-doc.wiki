@@ -12,6 +12,7 @@ Plugin Info
   * [Barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians)
 * [Integrations](https://github.com/Rumsfield/konquest-doc/wiki/Integrations)
 * [History](https://github.com/Rumsfield/konquest-doc/wiki/History)
+* [FAQ](https://github.com/Rumsfield/konquest-doc/wiki/FAQ)
 
 Server Help
 * [Permissions](https://github.com/Rumsfield/konquest-doc/wiki/Permissions)
