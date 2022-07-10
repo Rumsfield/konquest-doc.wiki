@@ -141,9 +141,12 @@ Loading libraries, please wait...
 ## About Konquest
 
 ### Can players make kingdoms?
+No, only admins can make kingdoms. But players can make their own towns and control who has access to those towns. The kingdoms are basically teams that players join to make towns. Admins have to make kingdoms because the monument template setup for each kingdom is important for the server admins to control.
 
+This admin-only kingdom limitation is subject to change, as Konquest is in beta and improving.
 
 ### Is this plugin open source?
-
+No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
 
 ### How does X work?
+Nearly every aspect of Konquest is explained in detail on this wiki. Use the navigation links on the right to browse topics.
