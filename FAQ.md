@@ -2,13 +2,13 @@
 Check this page for answers to commonly asked questions.
 
 **Troubleshooting**
-1. No Konquest commands are working
-2. How to check that Konquest is loading correctly
+1. [No Konquest commands are working](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#no-konquest-commands-are-working)
+2. [How to check that Konquest is loading correctly](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-to-check-that-konquest-is-loading-correctly)
 
 **About Konquest**
-1. Can players make kingdoms?
-2. Is this plugin open source?
-3. How does X work?
+1. [Can players make kingdoms?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#can-players-make-kingdoms)
+2. [Is this plugin open source?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#is-this-plugin-open-source)
+3. [How does X work?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-does-x-work)
 
 ## Troubleshooting
 
