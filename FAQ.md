@@ -8,7 +8,7 @@ Check this page for answers to commonly asked questions.
 **About Konquest**
 1. [Can players make kingdoms?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#can-players-make-kingdoms)
 2. [Is this plugin open source?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#is-this-plugin-open-source)
-3. How do I get favor/money?
+3. [How do I get favor/money?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-do-i-get-favormoney)
 4. [How does X work?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-does-x-work)
 
 ## Troubleshooting
