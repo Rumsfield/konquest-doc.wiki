@@ -8,7 +8,8 @@ Check this page for answers to commonly asked questions.
 **About Konquest**
 1. [Can players make kingdoms?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#can-players-make-kingdoms)
 2. [Is this plugin open source?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#is-this-plugin-open-source)
-3. [How does X work?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-does-x-work)
+3. How do I get favor/money?
+4. [How does X work?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-does-x-work)
 
 ## Troubleshooting
 
@@ -149,6 +150,9 @@ This admin-only kingdom limitation is subject to change, as Konquest is in beta 
 No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
 
 There is, however, a well-documented [API Javadoc](https://rumsfield.github.io/konquest-doc/) for developers to use to integrated their own plugins with Konquest.
+
+### How do I get favor/money?
+Konquest uses other plugins that provide an economy/currency. Favor is simply what Konquest calls money. Konquest can give players some favor as rewards for directive quests, but this is not a sustainable way to earn money. You have to use the methods provided by the _other_ plugin that provides the economy currency, like EssentialsX, to earn money. This could be with a command or by selling blocks to admin shops. Konquest links to these other economy plugins and withdraws money as favor to do things like settle towns.
 
 ### How does X work?
 Nearly every aspect of Konquest is explained in detail on this wiki. Use the navigation links on the right to browse topics.
