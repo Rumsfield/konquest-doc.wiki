@@ -1,6 +1,14 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.10.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added support for Minecraft 1.19.1 Spigot API.
+  * Changed ProtocolLib from a hard to a soft dependency. It is still highly recommended to include ProtocolLib. Omitting it will result in errors on startup, and some Konquest features will be disabled without it: Player nametag/tab name colors, and guild specialization village discounts.
+
 ## 0.10.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19
 * **Supported server(s):** Spigot, Paper, Purpur
