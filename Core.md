@@ -62,6 +62,8 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    wild_radius:                   The radius in blocks to choose a random wild location (integer >= 0)
 #    wild_center_x:                 The center X coordinate to choose a random wild location (any integer)
 #    wild_center_z:                 The center Z coordinate to choose a random wild location (any integer)
+#    warmup:                        The number of seconds a player must wait from using the travel command to being teleported (integer >= 0)
+#    cancel_on_move:                Whether to cancel a travel warmup if the player moves to another block (true/false)
 #  kingdoms:
 #    capital_suffix*:               Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
 #    capital_pvp:                   Allow player damage in capitals (true/false)
@@ -152,6 +154,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    clan_enable:                   [EXPERIMENTAL] Enable camp clans when barbarian camps are placed next to each other (true/false)
 #    clan_allow_containers:         [EXPERIMENTAL] Allow barbarians to access containers in camps from the same clan, CAN BE ABUSED! (true/false)
 #    clan_allow_edit_offline:       [EXPERIMENTAL] Allow barbarians to edit blocks in offline-protected camps from the same clan, CAN BE ABUSED! (true/false)
+#    enemy_glow:                    Apply the Glowing effect to enemies that break blocks within a camp (true/false)
 #  monuments:
 #    critical_block*:               Blocks which must be destroyed to capture a town monument (Material, https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html, e.g. for obsidian, enum is OBSIDIAN)
 #    destroy_amount:                Amount of each destroy_blocks that must be destroyed to capture a town monument (integer >= 0)
@@ -174,6 +177,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 #    cost_travel:                   Cost to travel (decimal >= 0)
 #    cost_travel_per_chunk:         Additional cost to travel per-chunk (decimal >= 0)
 #    cost_travel_world:             Cost to travel between worlds (decimal >= 0)
+#    cost_travel_camp:              Cost to travel to a barbarian camp (decimal >= 0)
 #    allow_travel_always:           Allow players to travel even when they can't pay the cost (true/false)
 #    rewards:
 #      settle_town:                 Quest reward for settling a town, requires konquest.directive.settle permission (integer >= 0)
