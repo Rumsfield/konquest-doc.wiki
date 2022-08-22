@@ -1,6 +1,25 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.10.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+* Added support for Minecraft 1.19.2.
+  * Minor improvements
+    * Updated admin forcejoin and forceexile commands to work for offline players.
+    * Updated admin travel command to include camps.
+    * Added a sound for the travel command when the player finishes teleporting.
+  * Minor features
+    * Added a separate travel cost for camps in core.yml config (core.favor.cost_travel_camp).
+    * Enemies have the glow effect applied when breaking blocks in camps (core.camps.enemy_glow).
+    * Added travel warmup timer (core.travel.warmup) , with the option to cancel the warmup when the player moves (core.travel.cancel_on_move).
+  * Bug fixes
+    * Changed territory border particles to be the correct colors based on territory type (yellow for camps, red for enemy kingdoms, etc).
+    * Updated exile command to ignore any favor discount permissions when optionally removing the player's favor.
+    * Fixed bug that caused barbarian camps to become protected while the owner was still online.
+
 ## 0.10.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1
 * **Supported server(s):** Spigot, Paper, Purpur
