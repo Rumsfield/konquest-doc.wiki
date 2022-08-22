@@ -154,7 +154,7 @@ Set the travel teleport location for the currently occupied territory to the pla
 ### **/k admin stat (player) (stat) show|set|add|clear [(value)]**
 Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0.
 
-### **/k admin travel (kingdom)|(town)**
+### **/k admin travel (kingdom)|(town)|(camp)**
 Teleport to the given Town or Kingdom Capital. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode to be active in order to travel to enemy Capitals.
 
 ### **/k admin unclaim**
