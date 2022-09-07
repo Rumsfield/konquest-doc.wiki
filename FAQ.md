@@ -146,6 +146,9 @@ No, only admins can make kingdoms. But players can make their own towns and cont
 
 This admin-only kingdom limitation is subject to change, as Konquest is in beta and improving.
 
+### Can a player be the king/queen of a kingdom?
+Yes and no. Yes, there are [Royalty](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments#royalty) title prefixes that you can give players with an [admin command](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-stat-player-stat-showsetaddclear-value). However, this is only a name prefix. There is no king/queen role that gives the player any special powers or permissions. A kingdom is simply a group of players, and has no specific leader. Players instead can create guilds, which have managers and officers.
+
 ### Is this plugin open source?
 No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
 
