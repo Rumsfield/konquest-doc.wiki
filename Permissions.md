@@ -80,6 +80,7 @@ konquest.command.spy | Purchase a map centered on an enemy town | Default
 konquest.command.stats | Display the stats book | Default
 konquest.command.town | Manage a town | Default
 konquest.command.travel | Travel to a friendly town | Default
+konquest.command.unclaim| Unclaim land for a town | Default
 
 ## Admin Sub-Command Permissions
 | Node | Description | Default Access
