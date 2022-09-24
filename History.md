@@ -1,12 +1,30 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.10.3
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Minor features:
+    * Added town option for Iron Golem offensive control. By default this option will be off, which means that Iron Golems in towns will only attack enemies when they break town blocks. Turning the option on means that Iron Golems will attack any enemy when they enter town land (original behavior).
+    * Added unclaim command for players.
+      * "/k unclaim" has sub-commands just like "/k claim": "radius #", and "auto".
+      * Only town lords can use the unclaim command.
+      * Players are not paid any favor when unclaiming land.
+      * Territory center chunks (monument) cannot be unclaimed.
+    * Added claim "undo" sub-command for admins.
+      * Using "/k admin claim undo" will remove the most recent land claimed with "/k admin claim".
+      * Admins can undo their previous 10 claims.
+    * Added player member pages to kingdom info menu.
+    * Added comments back into the core.yml configuration file.
+
 ## 0.10.2
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
 * **Change Notes:**
-* Added support for Minecraft 1.19.2.
+  * Added support for Minecraft 1.19.2.
   * Minor improvements
     * Updated admin forcejoin and forceexile commands to work for offline players.
     * Updated admin travel command to include camps.
