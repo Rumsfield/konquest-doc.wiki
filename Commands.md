@@ -86,12 +86,15 @@ Manages towns which the player has access to.
 ### **/k travel (town)|capital|camp|wild**
 Teleport to the given Town, or to your Kingdom’s capital, or to your Barbarian Camp, or to a random Wild location near the center of the world.
 
+### **/k unclaim [radius|auto] [(value)]**
+Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k unclaim auto" to unclaim chunks as you move through the town. Only town lords can use this command on their own towns.
+
 ## Admin Commands
 ### **/k admin bypass**
 Toggle admin bypass mode on/off, which allows the player to ignore certain plugin protections like block edits in capital territory.
 
-### **/k admin claim [radius|auto] [(value)]**
-Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild.
+### **/k admin claim [radius|auto|undo] [(value)]**
+Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild. Use "/k admin claim undo" to remove the claimed land for the previous claim command, up to 10 times.
 
 ### **/k admin flag (flag) (value)**
 Sets the given Kingdom flag to the specified value. Use no arguments to list available flags.
