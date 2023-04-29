@@ -16,7 +16,7 @@ Table of Contents
 # Konquest Core Concepts
 This plugin is focused on teams (kingdoms) of players claiming territory and fighting other teams for control over all territory. The diagram below shows all major plugin concepts and how they relate to each other.
 
-![Concept Flow Diagram](https://user-images.githubusercontent.com/13357300/235283938-f4df10e3-9ef8-42dc-ae68-766b69be717d.png)
+![Concept Flow Diagram](https://user-images.githubusercontent.com/13357300/235308255-f1ae724f-1a9e-4bba-880c-8bf819de72ca.png)
 
 * **Kingdoms** are global teams which players may join or create. Kingdoms own towns settled by their members in the game world. They can be created by regular players, or set up to be fixed by admins. Kingdoms can own towns in multiple worlds. Player-created kingdoms have a kingdom master who controls options for the kingdom. Kingdoms also can have officers who can control adding/kicking members, as well as diplomacy with other kingdoms.
 * **Monument Templates** are special block structures created by admins inside of sanctuary territories. There must exist **at least one** template for any kingdoms to be created. When a kingdom is created, any template can be chosen for use by towns of that kingdom. They contain critical blocks (obsidian by default) and may contain chests. The specific layout/design of a Monument Template is up to the creativity of admins.
@@ -25,6 +25,9 @@ This plugin is focused on teams (kingdoms) of players claiming territory and fig
 * **Monuments** are structures within every town & capital that are copied from their kingdom's chosen monument template when the town is settled. Monuments cannot be edited **by their kingdom members**. They contain critical blocks (obsidian by default), that when broken by enemy kingdom players, result in the capture of the town. Upon town capture, the monument is replaced with the monument template from the attacker's kingdom, and the town territory transfers ownership.
 * **Favor** is the name that Konquest gives the server's economy currency. Favor is used to perform various actions within Konquest, but the plugin offers few methods for earning Favor. That is left up to server admins using their choice of [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy).
 * **Barbarians** are players that belong to no kingdom. By default, new players are barbarians before they join a kingdom. Barbarians cannot settle towns or claim land. They can however place beds in order to create a personal camp that offers chest protection. When a barbarian destroys the critical blocks of a town monument, the town is destroyed and erased from the world.
+* **Sanctuaries** are regions of the world that are claimed by admins, and are usually safe areas that players can travel to. The main purpose of a sanctuary is to contain monument templates that are built by admins. Sanctuary territory flag properties can be modified to allow building, pvp, travel, and more.
+* **Ruins** are special territories created by admins which contain critical blocks (obsidian by default) and Ruin Golem spawn points. Players can fight the Ruin Golem entities and destroy the critical blocks for a reward in Favor and/or Exp.
+* **The Wild** is simply any unclaimed land chunk in the world that is not covered by any territory.
 
 ## Gameplay Concepts
 ### ---> Content update work in progress <---
