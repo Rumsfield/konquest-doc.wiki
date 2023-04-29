@@ -1,3 +1,5 @@
+# !!! Currently being updated for version 0.11.0 !!!
+
 Table of Contents
 * [Konquest Core Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#konquest-core-concepts)
 * [Gameplay Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#gameplay-concepts)
@@ -12,18 +14,21 @@ Table of Contents
   * [Offline Raiding](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#offline-raiding)
 
 # Konquest Core Concepts
-This plugin is focused on teams of players claiming territory and fighting other teams for control over all territory. In order to implement and expand on this core concept, Konquest provides many mechanics to survival Minecraft gameplay:
-* **Kingdoms** are global teams which players may join. Kingdoms own land claimed by their members in the world. They are fixed teams created by admins. Kingdoms can exist in multiple worlds.
-* **Capitals** are protected claimed land areas. Each kingdom has its own capital, which acts as a safe spawn area for the kingdom members. Capitals are defined by admins and can prevent enemies from entering or damaging kingdom members.
-* **Monument Templates** are special structures created by admins per-kingdom. These structures have specific requirements and must be built for each kingdom. They contain critical blocks (obsidian by default) and may contain chests. The specific layout/design of a Monument Template is up to the creativity of admins.
-* **Favor** is the currency of Konquest. Favor is used to perform various actions within Konquest, but the plugin offers few methods for earning Favor. That is left up to server admins using their choice of [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy).
-* **Towns** are the main focus of claimed territory. Kingdom members may settle (create) multiple towns for a cost in favor. Towns are composed of a group of claimed land chunks. Players can claim more land to grow the size of a town. Towns include many other features, but the key concept for towns is that in their central land chunk is a monument. Towns can exist in multiple worlds.
-* **Monuments** are structures within every town that are copied from their kingdom's monument template when the town is settled. Monuments cannot be edited by their kingdom members. They contain critical blocks (obsidian by default), that when broken by enemy kingdom players, result in the capture of the town. Upon town capture, the monument is replaced with the monument template from the attacker's kingdom, and the town territory transfers ownership.
+This plugin is focused on teams (kingdoms) of players claiming territory and fighting other teams for control over all territory. The diagram below shows all major plugin concepts and how they relate to each other.
+
+![Concept Flow Diagram](https://user-images.githubusercontent.com/13357300/235283938-f4df10e3-9ef8-42dc-ae68-766b69be717d.png)
+
+* **Kingdoms** are global teams which players may join or create. Kingdoms own towns settled by their members in the game world. They can be created by regular players, or set up to be fixed by admins. Kingdoms can own towns in multiple worlds. Player-created kingdoms have a kingdom master who controls options for the kingdom. Kingdoms also can have officers who can control adding/kicking members, as well as diplomacy with other kingdoms.
+* **Monument Templates** are special block structures created by admins inside of sanctuary territories. There must exist **at least one** template for any kingdoms to be created. When a kingdom is created, any template can be chosen for use by towns of that kingdom. They contain critical blocks (obsidian by default) and may contain chests. The specific layout/design of a Monument Template is up to the creativity of admins.
+* **Towns** are the main focus of claimed territory. Kingdom members can settle (create) multiple towns using economy currency. Towns are composed of a group of claimed land chunks. Players can claim more land to grow the size of a town. Towns include many other features, but the _key concept_ for towns is that there is a **Monument** located in their center chunk. This monument is copied from the kingdom's chosen **Monument Template**.
+* **Capitals** are special towns that are created when a kingdom is made. The capital also has a monument. When the capital is captured by an enemy kingdom, the original kingdom is destroyed along with its remaining towns. There are extra protections for capitals in the plugin configuration.
+* **Monuments** are structures within every town & capital that are copied from their kingdom's chosen monument template when the town is settled. Monuments cannot be edited **by their kingdom members**. They contain critical blocks (obsidian by default), that when broken by enemy kingdom players, result in the capture of the town. Upon town capture, the monument is replaced with the monument template from the attacker's kingdom, and the town territory transfers ownership.
+* **Favor** is the name that Konquest gives the server's economy currency. Favor is used to perform various actions within Konquest, but the plugin offers few methods for earning Favor. That is left up to server admins using their choice of [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy).
 * **Barbarians** are players that belong to no kingdom. By default, new players are barbarians before they join a kingdom. Barbarians cannot settle towns or claim land. They can however place beds in order to create a personal camp that offers chest protection. When a barbarian destroys the critical blocks of a town monument, the town is destroyed and erased from the world.
 
-![concept overview](https://github.com/Rumsfield/konquest-doc/blob/main/img/concepts_overview.png)
-
 ## Gameplay Concepts
+### ---> Content update work in progress <---
+
 The intended gameplay of Konquest is for players to join a kingdom when they first join the server. Once joined as a kingdom member, players settle a town, build a base, and gear up. From this point, players can seek out enemy towns to raid and capture, or settle more towns in the unclaimed wild. This comes back to the main core concept of controlling the most territory. Players and kingdoms have a score based on towns and land.
 
 ### Joining a Kingdom
