@@ -1,3 +1,5 @@
+# This entire wiki is being updated in preparation for the 0.11.0 release! Some info may be out of date soon, and other info may not yet apply to version 0.10.3.
+
 ![Konquest](https://github.com/Rumsfield/konquest-doc/blob/main/img/logo/konquest_banner.png)
 
 [Official Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
@@ -7,24 +9,27 @@
 [Konquest API Javadoc](https://rumsfield.github.io/konquest-doc/)
 
 # Plugin Summary
-Konquest is a land-claiming and territory control plugin for survival Minecraft. As a part of server setup, admins define a set of global persistent Kingdoms, which act as groups/teams that players can join. **Players cannot make their own Kingdoms, but instead make towns as part of the kingdom teams.** By default, a Kingdom is the enemy of all other Kingdoms. Players can settle multiple Towns in the world, which are part of the player's Kingdom. Towns are regions of the world that belong to a Kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned structure called a Monument. The Monument is built by admins per-Kingdom as a part of server setup, and gets copy-pasted into new Towns. If players from an enemy Kingdom destroy the critical parts of the Monument, the Town switches ownership to the attacker’s Kingdom. Every Kingdom and player has a score which is based on the number of Towns, claimed land and economy.
+Konquest is a team-based land claiming and territory control plugin for survival Minecraft. Groups of players are organized into kingdoms, which can be created by players on the fly or by admins during server setup. A kingdom controls towns in the game world, and has a primary town that acts as the capital. Players can settle multiple towns in the world and control which kingdom members can build in town land. Towns are regions of the world that belong to a kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned block structure called a **Monument**. If players from an enemy kingdom destroy the critical parts of the **Monument**, the town is captured by the attacker’s kingdom. Every kingdom and player has a score which is based on the number of towns, claimed land and economy.
 
 Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
 
 For frequently asked questions, see [FAQ](https://github.com/Rumsfield/konquest-doc/wiki/FAQ).
 
 ## Versions
-The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest version only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work.
-* 1.16.4
-* 1.16.5
-* 1.17
-* 1.17.1
-* 1.18
-* 1.18.1
-* 1.18.2
-* 1.19
-* 1.19.1
-* 1.19.2
+The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest version only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work. Konquest is only a Spigot plugin, and **is not designed to work with mods like Fabric**.
+| Minecraft Version | Works with Konquest |
+| --- | --- |
+1.16.4 | Yes
+1.16.5 | Yes
+1.17 | Yes
+1.17.1 | Yes
+1.18 | Yes
+1.18.1 | Yes
+1.18.2 | Yes
+1.19 | Yes
+1.19.1 | Yes
+1.19.2 | Yes
+1.19.3 | Yes
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -65,6 +70,9 @@ Soft Dependencies - Optional add-ons
 1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
 2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
 3. Edit the new core.yml and upgrades.yml configuration files to your liking.
+
+### WARNING! Updating to version 0.11.0 is not safe!
+Konquest version 0.11.0 changes a lot of features and data related to Kingdoms. Konquest will attempt to migrate old data, but some things may break! **You MUST ensure that the server is still set up the way you want.** It is recommended to start fresh and move/remove your `plugins/Konquest` folder.
 
 ## Metrics
 As of Konquest version 0.4.1, the plugin uses [bStats](https://bstats.org/) to gather anonymous statistics about your server using open-source software. This helps provide insight into how Konquest is being used and aids in the future development of the plugin. To disable bStats metrics gathering, open the file /plugins/bStats/config.yml in your server directory and set `enabled: false`.
