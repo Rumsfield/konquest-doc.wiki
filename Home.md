@@ -1,4 +1,4 @@
-# This entire wiki is being updated in preparation for the 0.11.0 release! Some info may be out of date soon, and other info may not yet apply to version 0.10.3.
+# This entire wiki is being updated for the 0.11.0 release! Some info may be out of date and only apply to earlier plugin versions.
 
 ![Konquest](https://github.com/Rumsfield/konquest-doc/blob/main/img/logo/konquest_banner.png)
 
