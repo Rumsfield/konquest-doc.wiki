@@ -1,4 +1,4 @@
-> Updated for 0.11.0
+> Updated for version 0.11.0
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
