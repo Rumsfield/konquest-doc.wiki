@@ -30,6 +30,7 @@ The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest ve
 1.19.1 | Yes
 1.19.2 | Yes
 1.19.3 | Yes
+1.19.4 | Yes
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -71,8 +72,11 @@ Soft Dependencies - Optional add-ons
 2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
 3. Edit the new core.yml and upgrades.yml configuration files to your liking.
 
-### WARNING! Updating to version 0.11.0 is not safe!
-Konquest version 0.11.0 changes a lot of features and data related to Kingdoms. Konquest will attempt to migrate old data, but some things may break! **You MUST ensure that the server is still set up the way you want.** It is recommended to start fresh and move/remove your `plugins/Konquest` folder.
+### WARNING! Updating to version 0.11.0 requires extra review!
+Konquest version 0.11.0 changes a lot of features and internal data related to kingdoms. Konquest will attempt to migrate old data, but some things may break! **You MUST ensure that the server is still set up the way you want.** It is recommended to start fresh and move/remove your `plugins/Konquest` folder. The following will change when you update an existing server to 0.11.0:
+1. All existing kingdoms become **Admin Kingdoms** with the option `open = true`, and no master.
+2. All existing kingdom capitals will become **Sanctuaries**, with their **Monument Templates** preserved.
+3. Every kingdom will turn its largest town (by land, then population) into its **new capital**.
 
 ## Metrics
 As of Konquest version 0.4.1, the plugin uses [bStats](https://bstats.org/) to gather anonymous statistics about your server using open-source software. This helps provide insight into how Konquest is being used and aids in the future development of the plugin. To disable bStats metrics gathering, open the file /plugins/bStats/config.yml in your server directory and set `enabled: false`.
