@@ -165,7 +165,20 @@ Set the travel teleport location for the currently occupied territory to the pla
 Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0.
 
 ### **/k admin town create|destroy|add|kick|lord|knight|rename|upgrade|shield|armor|plots|options|specialize <town> [<name>] [<arg>]**
-Manage any town using sub-commands. TODO.
+Manage any town using sub-commands.
+* **/k admin town create (town)**: Creates a new town at the players location without a lord
+* **/k admin town destroy (town)**: Removes a town and its monument from the world
+* **/k admin town add (town) (player)**: Forces a player to join the given town as a resident
+* **/k admin town kick (town) (player)**: Kicks a player from the given town
+* **/k admin town lord (town) (player)**: Forces a player to become the lord of the given town
+* **/k admin town knight (town) (player)**: Switches a player between being a knight or a resident of the given town
+* **/k admin town rename (town) (name)**: Renames a town to a new name
+* **/k admin town upgrade (town) (upgrade) (level)**: Sets a town's upgrade level, setting level to 0 effectively disables the upgrade
+* **/k admin town shield (town) clear|set|add (amount)**: Clear all shields, set a shield time amount, or add a shield time amount to a town
+* **/k admin town armor (town) clear|set|add (amount)**: Clear all armor, set an armor block amount, or add an armor block amount to a town
+* **/k admin town plots (town)**: Open the town plot menu to manage plots
+* **/k admin town options (town)**: Open the town options menu to manage options
+* **/k admin town specialize(town)**: Open the town specialization menu to select a villager profession specialization
 
 ### **/k admin travel (name)**
 Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode.
