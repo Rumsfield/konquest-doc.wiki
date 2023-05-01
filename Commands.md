@@ -183,5 +183,5 @@ Manage any town using sub-commands.
 ### **/k admin travel (name)**
 Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode.
 
-### **/k admin unclaim**
-Turn the player’s current chunk back into the wild.
+### **/k admin unclaim [radius|auto] [(radius)]**
+Unclaim a chunk for the nearest territory. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k admin unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k admin unclaim auto" to unclaim chunks as you move.
