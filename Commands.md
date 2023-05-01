@@ -1,50 +1,55 @@
+> Updated for version 0.11.0
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with /k <command>. Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
 
 ## Player Commands
 ### **/k**
-Displays an inventory GUI with items for each available command.
+Displays an inventory GUI menu for every command, and a page with tips about Konquest.
 
 ### **/k border**
 Toggle border particles on or off.
 
 ### **/k chat**
-Switch between global and Kingdom-only chat.
+Switch between global and Kingdom-only chat. While in Kingdom-only chat mode, your chat messages can only be seen by your fellow kingdom members. Kingdom chat is formatted in italics.
 
 ### **/k claim [radius|auto] [(value)]**
 Claim a chunk for the adjacent Town. Use no arguments to claim only the chunk in which the player’s standing. Use "/k claim radius (value)" to claim a region of chunks centered around the player. Use "/k claim auto" to claim chunks as you move through the wild.
-
-### **/k exile**
-Leave your Kingdom and become a Barbarian. This will remove all of your Favor & stats and spawn you in a random wild location. You may rejoin your Kingdom or switch to another, depending on configuration settings.
 
 ### **/k favor**
 Display your current amount of Favor. Also displays the various costs of Konquest commands.
 
 ### **/k fly**
-Enables flight when in friendly territory.
+Enables flight when in friendly territory. If you leave your kingdom land, the flying will be disabled and you will be teleported to the ground.
 
-### **/k guild [menu|create|add|kick|rename] [name]**
-Manage a guild.
-* **/k guild** or **/k guild menu**: Opens the guild management menu.
-* **/k guild create (name)**: Create a new guild.
-* **/k guild add (name)**: Invites a player to join your guild.
-* **/k guild kick (name)**: Removes a player from your guild.
-* **/k guild rename (name)**: Changes the name of your guild.
-
-### **/k help**
+### **/k help [(page)]**
 Prints all commands, arguments and descriptions into chat.
 
 ### **/k info [(kingdom)|(town)|(player)]**
 Display info about different things. Use no argument for info on your own Kingdom. Else provide the name of a Kingdom, Town or player.
 
-### **/k join [(kingdom)|(town)]**
-Join a Kingdom. Use no argument to join the smallest Kingdom. Optionally provide the Kingdom name you wish to join. When the player is a Kingdom member, joins the given Town.
+### **/k kingdom [menu|create|invite|kick|rename|templates] [(template)] [(name)]**
+Manage a kingdom.
+* **/k kingdom** or **/k kingdom menu**: Opens the kingdom management menu, where you can:
+  * Join other kingdoms
+  * Exile from your current kingdom to become a barbarian
+  * Respond to invites to join other kingdoms
+  * List all kingdoms in the server
+  * Manage your kingdom's diplomatic relationships with other kingdoms (officers/master only)
+  * Respond to player requests to join your kingdom (officers/master only)
+  * Promote kingdom members to officers (master only)
+  * Demote kingdom officers to members (master only)
+  * Transfer kingdom master to another member (master only)
+  * Change your kingdom to open (anyone can join) or closed (requires invite) (master only)
+  * Change your kingdom's monument template (master only)
+  * Disband your kingdom and remove all towns (master only)
+* **/k kingdom create (template) (name)**: Create a new kingdom using a monument template
+* **/k kingdom invite (name)**: Invites a player to join your kingdom
+* **/k kingdom kick (name)**: Removes a player from your kingdom
+* **/k kingdom rename (name)**: Changes the name of your kingdom
+* **/k kingdom templates**: Lists all monument templates in a GUI menu
 
-### **/k leave (town)**
-When the player is a Kingdom member, leave the given Town.
-
-### **/k list kingdoms|towns**
-List all Kingdoms or Towns in the player’s Kingdom.
+### **/k list [kingdom|town|ruin|sanctuary] [(page)]**
+List all territories of a given type.
 
 ### **/k map [far|auto]**
 Display a map in chat of chunks surrounding the player. Use no arguments to display a map of 9x9 chunks. Use "/k map far" to display a map of 19x19 chunks. Use "/k map auto" to display a 9x9 map every time you enter a new chunk (toggle on/off).
@@ -56,10 +61,10 @@ Apply prefix titles to the in-chat player name, unlocked from different stat lev
 Display the tutorial quest log book.
 
 ### **/k score [(player)|all]**
-Displays an inventory GUI with pages detailing the player's Kingdom score, player score, stats and Kingdom leaderboard. Use no arguments to display the score menu for yourself. Use "/k score all" to print a summary of all Kingdom scores in chat.
+Displays an inventory GUI menu with pages detailing the player's Kingdom score, player score, stats and Kingdom leaderboard. Use no arguments to display the score menu for yourself. Use "/k score all" to print a summary of all Kingdom scores in chat.
 
 ### **/k settle (name)**
-Settle a new Town with the given name. Spawns the Kingdom Monument in the chunk where the player is located.
+Settle a new Town with the given name. Spawns the Kingdom's Monument Template in the chunk where the player is located.
 
 ### **/k spy**
 Generate an unexplored map centered on the nearest enemy Town. This may cost Favor.
@@ -67,24 +72,36 @@ Generate an unexplored map centered on the nearest enemy Town. This may cost Fav
 ### **/k stats**
 Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock.
 
-### **/k town (town) options|plots|add|kick|knight|lord|rename|upgrade|shield [(name)]**
+### **/k town [(town)] [menu|invite|kick|lord|rename] [(name)]**
 Manages towns which the player has access to.
-* **/k town (town) options**: Open the town options menu. (Lord only)
-  * Open - Make a Town open, where any Kingdom member may join by using "/k join (town)".
-  * Plot - Allow residents to only build within plots.
-  * Redstone - Allow enemies to use redstone switches and doors within the town.
-* **/k town (town) plots**: Open the town plots menu. (Lord, Knights)
-* **/k town (town) add (player)**: Add a Kingdom member as a Resident to the Town. The other player must also use the "/k join (town)" command. (Lord, Knight)
-* **/k town (town) kick (player)**: Kick a Resident from the Town. (Lord, Knight)
-* **/k town (town) knight (player)**: Promote a Resident to be a Knight. (Lord only)
-* **/k town (town) lord (player)**: Transfer Lordship to another Kingdom member. Can be used to claim Lordship if a Town is partially or fully abandoned. (Lord only if there is a Lord, else Knight only if there are any Knights, else Residents only if there are any Residents, else any Kingdom member)
-* **/k town (town) rename (name)**: Changes the name of the Town. (Lord only)
-* **/k town (town) upgrade**: Displays an inventory GUI of available Town Upgrades to purchase.
-* **/k town (town) shield**: Displays an inventory GUI of available Town Shields and Town Armors to purchase.
+* **/k town**: Opens the general town membership menu, where you can:
+  * Join other towns in your kingdom
+  * Leave towns in your kingdom
+  * Respond to invites to join towns in your kingdom
+  * View your towns that have pending join requests from other players
+  * List towns in your kingdom
+* **/k town (town)** or **/k town (town) menu**: Opens the town management menu for a specific town that you have access to, where you can:
+  * Respond to player requests to join your town (knights/lord only)
+  * Manage town plots (knights/lord only)
+  * Purchase Town Shields to protect your town for a limited time (knights/lord only)
+  * Purchase Town Armor to protect your town for a limited number of block breaks (knights/lord only)
+  * Promote town residents to knights (lord only)
+  * Demote town knights to residents (lord only)
+  * Transfer town lord to another resident (lord only)
+  * Change town options (lord only)
+    * Open - Make a Town open, where any Kingdom member may join
+    * Plot - Allow residents to only build within plots
+    * Friendly Redstone - Allow non-resident kingdom members to use redstone switches and doors
+    * Enemy Redstone - Allow enemy kingdom members to use redstone switches and doors
+  * Purchase Town Upgrades (lord only)
+  * Purchase a Town Specialization to grant villager trade discounts for a single profession (lord only)
+* **/k town (town) invite (player)**: Invite a Kingdom member to become a Resident of the Town. The other player must accept. (knights/lord only)
+* **/k town (town) kick (player)**: Kick a Resident from the Town. (knights/lord only)
+* **/k town (town) lord**: Claim Lordship of a town if it is partially or fully abandoned.
+* **/k town (town) rename (name)**: Changes the name of the Town. (lord only)
 
-
-### **/k travel (town)|capital|camp|wild**
-Teleport to the given Town, or to your Kingdom’s capital, or to your Barbarian Camp, or to a random Wild location near the center of the world.
+### **/k travel (town)|(kingdom)|(sanctuary)|capital|home|wild|camp**
+Teleport to the given Town, Kingdom Capital, Sanctuary, or your own Kingdom's capital, or to your bed respawn home, or to your Barbarian Camp, or to a random Wild location near the center of the world.
 
 ### **/k unclaim [radius|auto] [(value)]**
 Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k unclaim auto" to unclaim chunks as you move through the town. Only town lords can use this command on their own towns.
@@ -93,60 +110,50 @@ Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk
 ### **/k admin bypass**
 Toggle admin bypass mode on/off, which allows the player to ignore certain plugin protections like block edits in capital territory.
 
+### **/k admin camp create|destroy (player)**
+Create a new Barbarian Camp for the given player at your location, or destroy the current camp of the given player.
+
+### **/k admin capture (town) (kingdom)**
+Force the given town to be captured by the given kingdom, just like if a player destroyed the monument critical blocks.
+
 ### **/k admin claim [radius|auto|undo] [(value)]**
 Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild. Use "/k admin claim undo" to remove the claimed land for the previous claim command, up to 10 times.
 
 ### **/k admin flag (flag) (value)**
 Sets the given Kingdom flag to the specified value. Use no arguments to list available flags.
 
-### **/k admin forcecapture (town) (kingdom)**
-Force the given town to become captured by the given kingdom, transferring ownership and replacing the town monument.
-
-### **/k admin forceexile (player) [full]**
-Force a player into exile and turn them into a Barbarian. Use the “full” argument to revert a player back to as if they are a new player to the server.
-
-### **/k admin forcejoin (player) (kingdom)**
-Force a player to join the given Kingdom name. They will be teleported to the new Kingdom's capital travel point.
-
-### **/k admin forcetown (town) options|plots|add|kick|lord|knight|rename|upgrade|shield|armor [(arg1)] [(arg2)]**
-Force a Town to accept the given management properties, similar to /k town. When using the "upgrade" sub-command, specify the upgrade name and level as arguments.
-
-### **/k admin forceguild (guild) [menu|add|kick|rename] [name]**
-Manage any guild.
-* **/k admin forceguild (guild)** or **/k admin forceguild (guild) menu**: Opens a guild management menu.
-* **/k admin forceguild add (name)**: Invites a player to join the guild.
-* **/k admin forceguild kick (name)**: Removes a player from the guild.
-* **/k admin forceguild rename (name)**: Changes the name of the guild.
-
-### **/k admin help**
+### **/k admin help [(page)]**
 Displays a list of all admin commands with descriptions in the chat box.
 
-### **/k admin list kingdoms|towns|all**
-List all Kingdoms, all Towns, or every Town for each Kingdom (all).
+### **/k admin kingdom menu|create|destroy|add|kick|rename|admin (kingdom) [(name)]**
+Manage any kingdom, similar to the regular command "/k kingdom".
+* **/k admin kingdom menu (kingdom)**: Opens the kingdom management menu, identical to the regular command
+* **/k admin kingdom create (kingdom) (template)**: Create a new Admin Kingdom using a monument template
+* **/k admin kingdom destroy (kingdom)**: Removes the kingdom and all towns that belong to it
+* **/k admin kingdom add (player)**: Forces a player to join a kingdom
+* **/k admin kingdom kick (player)**: Removes a player from a kingdom
+* **/k admin kingdom rename (name)**: Changes the name of a kingdom
+* **/k admin kingdom admin (kingdom)**: Switches a kingdom between being an Admin Kingdom and a regular kingdom
 
-### **/k admin makekingdom (kingdom)**
-Create a new Kingdom with the given name. Claims the chunk where the player is located as the new Kingdom's capital territory.
+### **/k admin list [kingdom|town|camp|ruin|sanctuary] [(page)]**
+List all territories of the given type.
 
-### **/k admin maketown (town) (kingdom)**
-Create a new Town with the given name for the given Kingdom. Ignores Favor checks.
-
-### **/k admin monument (kingdom) create|remove|show**
-Create, remove or show a Monument Template for the given Kingdom name. See (PAGE TBD) on the rules for creating a Monument Template. Using the "show" sub-command will outline the existing Monument Template in green particles for a limited duration of time.
+### **/k admin monument create|remove|reset|show|status (name) [(cost)]**
+Manage monument templates inside of Sanctuary territories.
+* **/k admin monument create (name) (cost)**: Begins the process to create a new monument template using the given name and cost
+* **/k admin monument remove (name)**: Removes the given monument template by name
+* **/k admin monument reset (name) (cost)**: Resets the given monument template without removing it, allowing you to re-define the cost and region corners
+* **/k admin monument show (name)**: Outlines an existing monument template in green particles for a limited duration of time
+* **/k admin monument status (name)**: Prints details in chat about the given monument template
 
 ### **/k admin reload**
 Reloads plugin configuration files and updates the plugin with their current settings.
 
-### **/k admin removekingdom (kingdom)**
-Delete a Kingdom with the given name. Removes that Kingdom's capital territory and Towns.
+### **/k admin ruin create|remove|rename|criticals|spawns [(ruin)] [(name)]**
+Manage Ruin territories in any world. Create, remove or rename Ruins by name, or set the Critical and Spawn block locations within a specific Ruin.
 
-### **/k admin removetown (kingdom) (town)**
-Delete from the given Kingdom the specified Town name.
-
-### **/k admin rename (kingdom) (oldName) (newName)**
-Update the name of a Kingdom or Town for the given Kingdom. To change a Kingdom name, use "/k admin rename (kingdom) (kingdom) (newName)". To change a Town name, use "/k admin rename (kingdom) (town) (newName)".
-
-### **/k admin ruin create|remove|criticals|spawns [(name)]**
-Manage Ruin territories in any world. Create or remove Ruins by name, or set the Critical and Spawn block locations within a specific Ruin.
+### **/k admin sanctuary create|remove|rename (sanctuary) [(name)]**
+Manage Sanctuary territories in any world. Create, remove or rename Sanctuaries by name.
 
 ### **/k admin save**
 Save all Kingdom and player data to file.
@@ -157,8 +164,11 @@ Set the travel teleport location for the currently occupied territory to the pla
 ### **/k admin stat (player) (stat) show|set|add|clear [(value)]**
 Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0.
 
-### **/k admin travel (kingdom)|(town)|(camp)**
-Teleport to the given Town or Kingdom Capital. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode to be active in order to travel to enemy Capitals.
+### **/k admin town create|destroy|add|kick|lord|knight|rename|upgrade|shield|armor|plots|options|specialize <town> [<name>] [<arg>]**
+Manage any town using sub-commands. TODO.
+
+### **/k admin travel (name)**
+Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode.
 
 ### **/k admin unclaim**
 Turn the player’s current chunk back into the wild.
