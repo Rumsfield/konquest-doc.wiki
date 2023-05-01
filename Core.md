@@ -1,3 +1,4 @@
+> Updated for version 0.11.0
 # core.yml Configuration
 
 This is the core.yml configuration file for Konquest, which contains almost all plugin options. Note the following:
@@ -35,7 +36,7 @@ core:
   # URL which will appear in the "/k" community link icon (string)
   community_link: www.google.com
   
-  # Enable the usage of accomplishment prefixes applied to player names (true/false)
+  # (*) Enable the usage of accomplishment prefixes applied to player names (true/false)
   accomplishment_prefix: true
   
   # Enable the "/k quest" command and built-in quest rewards (true/false)
@@ -87,14 +88,35 @@ core:
     # (*) The secondary color that players see for enemy kingdoms.
     enemy_secondary: DARK_RED
     
-    # (*) The primary color that players see for enemy players/towns with an armistice.
-    armistice_primary: LIGHT_PURPLE
+    # (*) The primary color that players see for trading kingdoms.
+    trade_primary: LIGHT_PURPLE
+
+    # (*) The secondary color that players see for trading kingdoms.
+    trade_secondary: DARK_PURPLE
     
-    # (*) The secondary color that players see for enemy players/towns with an armistice.
-    armistice_secondary: DARK_PURPLE
+    # (*) The primary color that players see for peaceful kingdoms.
+    peaceful_primary: WHITE
+
+    # (*) The secondary color that players see for peaceful kingdoms.
+    peaceful_secondary: GRAY
     
-    # (*) The color that all players see for barbarians.
-    barbarian: YELLOW
+    # (*) The primary color that players see for allied kingdoms.
+    ally_primary: AQUA
+
+    # (*) The secondary color that players see for allied kingdoms.
+    ally_secondary: DARK_AQUA
+
+    # (*) The primary color that all players see for barbarians.
+    barbarian_primary: YELLOW
+
+    # (*) The secondary color that all players see for barbarians.
+    barbarian_secondary: GOLD
+    
+    # (*) The primary color that players see for neutral territory, like ruins and sanctuaries.
+    neutral_primary: GRAY
+
+    # (*) The secondary color that players see for neutral territory, like ruins and sanctuaries.
+    neutral_secondary: DARK_GRAY
     
   # //// CORE.DATABASE \\\\
   database:
@@ -152,7 +174,10 @@ core:
   
     # //// CORE.TRAVEL.ENABLE \\\\
     enable:
-    
+
+      # Allow players to travel to sanctuaries with the travel command (true/false)
+      sanctuary: true
+      
       # Allow players to travel to towns with the travel command (true/false)
       towns: true
       
@@ -188,30 +213,36 @@ core:
   
     # (*) Suffix to be appended to Kingdom names which will be the name of the Capital city (string)
     capital_suffix: Capital
+
+    # Force players to respawn at their kingdom capital (true/false)
+    capital_respawn: true
     
-    # Allow player damage in capitals (true/false)
-    capital_pvp: false
+    # Capitals will be immune from capture while there are this many other towns in the kingdom (0 to disable, integer >= 0)
+    capital_immunity_towns: 2
     
-    # Allow players to interact with blocks and containers in capitals (true/false)
-    capital_use: false
+    # Declaring war on a kingdom will also declare war on their allies (true), else only the target kingdom will be at war (false) (true/false)
+    ally_defense_pact: true
+
+    # Any kingdom can start a war with another (true), else both kingdoms must agree to war (false) (true/false)
+    instant_war: true
     
-    # Allow players to build inside of capitals (true/false)
-    capital_build: false
+    # Either kingdom can end a war with the enemy kingdom (true), else both kingdoms must agree to peace (false) (true/false)
+    instant_peace: false
     
-    # Allow Nether portals within kingdom capital land (true/false)
-    capital_portal: false
+    # Allow players to pvp with other kingdoms that are peaceful (true/false)
+    allow_peaceful_pvp: false
     
-    # Allow all mob types to spawn within kingdom capital land (true/false)
-    capital_mobs: false
-    
+    # Only allow admins to create new kingdoms (true), else players can create their own kingdoms (false) (true/false)
+    create_admin_only: false
+
     # Prevent players in other kingdoms using containers in claimed land (true/false)
     protect_containers_use: true
     
     # Prevent players in other kingdoms breaking containers in claimed land (true/false)
     protect_containers_break: true
     
-    # Prevent enemy players from entering Kingdom Capitals (true/false)
-    no_enemy_enter: true
+    # Prevent containers from exploding in claimed land (true/false)
+    protect_containers_explode: true
     
     # Prevent enemy players from traveling within Kingdom territory (true/false)
     no_enemy_travel: true
@@ -272,6 +303,12 @@ core:
   
     # Allow town lords to unclaim town land (true/false)
     allow_unclaim: true
+
+    # Allow players to use the claim radius sub-command (true/false)
+    allow_claim_radius: true
+
+    # Allow players to use the claim auto sub-command (true/false)
+    allow_claim_auto: true
     
     # Minimum height level for new town settlements (0 to disable, 0 - 256)
     min_settle_height: 2
@@ -283,9 +320,9 @@ core:
     # Minimum distance in chunks between Towns and other Towns (0 to disable, integer >= 0)
     min_distance_town: 16
     
-    # Minimum distance in chunks between Towns and Capitals (0 to disable, integer >= 0)
-    min_distance_capital: 16
-    
+    # Minimum distance in chunks between Towns and Sanctuaries (0 to disable, integer >= 0)
+    min_distance_sanctuary: 16
+
     # Maximum distance in chunks between Towns and all other territory (0 to disable, integer >= 0)
     max_distance_all: 99
     
@@ -338,22 +375,19 @@ core:
     armor_add: true
     
     # Maximum shield duration in seconds that a town can have (0 to disable, integer >= 0)
-    max_shields: 432000
+    max_shields: 86400
     
     # Maximum armor amount in blocks that a town can have (0 to disable, integer >= 0)
-    max_armor: 9999
+    max_armor: 1000
     
     # Free shield duration in seconds for all newly settled towns (0 to disable, integer >= 0)
-    shield_new_towns: 0
+    shield_new_towns: 3600
     
     # Allow barbarian players to destroy towns when true, else prevent barbarians from attacking town monuments (true/false)
     barbarians_destroy: true
     
     # Apply the Glowing effect to enemies that break blocks within a town (true/false)
     enemy_glow: true
-    
-    # Allow all mob types to spawn within town land (true/false)
-    town_mobs: false
     
     # Enable the armor blacklist, which excludes certain blocks from counting against town armor (true/false)
     armor_blacklist_enable: true
@@ -371,11 +405,16 @@ core:
     - JUNGLE_LEAVES
     - OAK_LEAVES
     - SPRUCE_LEAVES
-    - GRASS_BLOCK
-    - DIRT
-    - SAND
-    - GRAVEL
     - SNOW
+    
+    # Enable villager trade discounts based on town specialization professions (true/false)
+    discount_enable: true
+    
+    # Percentage between 0 and 100 of item amount to discount from villager trades (0 to disable, 0 <= integer <= 100)
+    discount_percent: 50
+    
+    # Allow normal per-player villager discounts to add to town specialization discounts (true/false)
+    discount_stack: true
     
   # //// CORE.PLOTS \\\\
   plots:
@@ -395,47 +434,14 @@ core:
     # Allow town knights to ignore plot protections (true/false)
     ignore_knights: true
     
-  # //// CORE.GUILDS \\\\
-  guilds:
-  
-    # Enable the guilds feature (true/false)
-    enable: true
-    
-    # Time in seconds between guild payments (0 to disable, integer >= 0)
-    pay_interval_seconds: 900
-    
-    # Amount of Favor per land chunk of towns belonging to guild members, to include in guild payments (decimal number >= 0)
-    pay_per_chunk: 0.25
-    
-    # Amount of Favor per population of towns belonging to guild members, to include in guild payments (decimal number >= 0)
-    pay_per_resident: 0.10
-    
-    # The maximum amount of Favor a player can receive from a guild payment (0 to disable, integer >= 0)
-    pay_limit: 100
-    
-    # Percentage between 0 and 100 of normal guild payment to pay guild officers as a bonus (0 to disable, 0 <= integer <= 100)
-    bonus_officer_percent: 20
-    
-    # Percentage between 0 and 100 of normal guild payment to pay the guild master as a bonus (0 to disable, 0 <= integer <= 100)
-    bonus_master_percent: 50
-    
-    # Enable villager trade discounts based on guild specialization professions (true/false)
-    discount_enable: true
-    
-    # Percentage between 0 and 100 of item amount to discount from villager trades (0 to disable, 0 <= integer <= 100)
-    discount_percent: 50
-    
-    # Allow normal per-player villager discounts to add to guild specialization discounts (true/false)
-    discount_stack: true
-    
   # //// CORE.EXILE \\\\
   exile:
     
     # Set a player's currency balance to 0 when exiled (true/flase)
-    remove_favor: true
+    remove_favor: false
     
     # Remove all stats and accomplishment prefixes from a player when exiled (true/false)
-    remove_stats: true
+    remove_stats: false
     
     # Teleport a player to a random location in the wild of their current world upon exile (true/false)
     teleport_wild: true
@@ -516,16 +522,7 @@ core:
   favor:
   
     # Cost to use the spy command (decimal >= 0)
-    cost_spy: 200
-    
-    # Cost to settle a new Town (decimal >= 0)
-    cost_settle: 100
-    
-    # Additional cost for each town settled (decimal >= 0)
-    cost_settle_increment: 50
-    
-    # Cost to rename a Town (decimal >= 0)
-    cost_rename: 50
+    cost_spy: 75
     
     # Cost to claim land (decimal >= 0)
     cost_claim: 10
@@ -545,9 +542,72 @@ core:
     # Allow players to travel even when they can't pay the cost (true/false)
     allow_travel_always: true
     
+    # //// CORE.FAVOR.TOWNS \\\\
+    towns:
+
+      # Cost to settle a new town (decimal >= 0)
+      cost_settle: 100
+      
+      # Additional cost for each town settled (decimal >= 0)
+      cost_settle_increment: 50
+      
+      # Cost to rename a town (decimal >= 0)
+      cost_rename: 50
+      
+      # Cost to change the specialization profession of a town (decimal >= 0)
+      cost_specialize: 200
+    
+    # //// CORE.FAVOR.KINGDOMS \\\\
+    kingdoms:
+      
+      # Cost to create a new kingdom (decimal >= 0)
+      cost_create: 100
+      
+      # Cost to rename a kingdom (decimal >= 0)
+      cost_rename: 50
+      
+      # Cost to change the monument template of a kingdom (decimal >= 0)
+      cost_template: 200
+      
+      # Time in seconds between payments (0 to disable, integer >= 0)
+      pay_interval_seconds: 900
+       
+      # Amount of Favor per land chunk of towns in a kingdom, to include in payments (decimal number >= 0)
+      pay_per_chunk: 0.25
+       
+      # Amount of Favor per population of towns in a kingdom, to include in payments (decimal number >= 0)
+      pay_per_resident: 0.10
+       
+      # The maximum amount of Favor a player can receive from a payment (0 to disable, integer >= 0)
+      pay_limit: 100
+       
+      # Percentage between 0 and 100 of normal payment to pay kingdom officers as a bonus (0 to disable, 0 <= integer <= 100)
+      bonus_officer_percent: 20
+       
+      # Percentage between 0 and 100 of normal payment to pay the kingdom master as a bonus (0 to disable, 0 <= integer <= 100)
+      bonus_master_percent: 50
+
+    # //// CORE.FAVOR.DIPLOMACY \\\\
+    diplomacy:
+
+      # Cost to declare war on another kingdom (decimal >= 0)
+      cost_war: 50
+
+      # Cost to make peace with another kingdom (decimal >= 0)
+      cost_peace: 0
+
+      # Cost to trade with another kingdom (decimal >= 0)
+      cost_trade: 50
+
+      # Cost to make an alliance with another kingdom (decimal >= 0)
+      cost_alliance: 100
+
     # //// CORE.FAVOR.REWARDS \\\\
     rewards:
-    
+
+      # Quest reward for creating a kingdom, requires konquest.directive.kingdom permission (integer >= 0)
+      create_kingdom: 50
+
       # Quest reward for settling a town, requires konquest.directive.settle permission (integer >= 0)
       settle_town: 50
       
@@ -577,21 +637,6 @@ core:
       
       # Reward for defending a town from attack, does not require any permission (integer >= 0)
       defend_raid: 50
-      
-    # //// CORE.FAVOR.GUILDS \\\\
-    guilds:
-    
-      # Cost to create a new guild (decimal >= 0)
-      cost_create: 100
-      
-      # Cost to rename a guild (decimal >= 0)
-      cost_rename: 50
-      
-      # Cost to change the specialization profession of a guild (decimal >= 0)
-      cost_specialize: 200
-      
-      # Cost to change relationship status with other guilds (decimal >= 0)
-      cost_relationship: 50
       
   # //// CORE.COMBAT \\\\
   combat:
