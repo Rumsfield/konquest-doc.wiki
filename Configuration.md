@@ -1,14 +1,16 @@
+> Updated for version 0.11.0
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
 * data folder
   * _camps.yml_ - Data storage for camp info. DO NOT MODIFY
-  * _guilds.yml_ - Data storage for guild info. DO NOT MODIFY
   * _kingdoms.yml_ - Data storage for kingdom info. DO NOT MODIFY
-  * _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. Used when `core.database.connection` is set to "sqlite". DO NOT MODIFY
   * _ruins.yml_ - Data storage for ruin info. DO NOT MODIFY
+  * _sanctuaries.yml_ - Data storage for sanctuary and monument template info. DO NOT MODIFY
+  * _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. Used when `core.database.connection` is set to "sqlite". DO NOT MODIFY
 * **core.yml** - Main plugin configuration settings.
 * **loot.yml** - Monument loot table.
 * **prefix.yml** - Custom prefix list.
+* **properties.yml** - Default property flag values for new territories and kingdoms.
 * **shields.yml** - Supplemental plugin configuration settings for town shields and armors.
 * **upgrades.yml** - Supplemental plugin configuration settings for town upgrades.
 
@@ -95,23 +97,29 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 ## shields.yml
 ```
 # Town Shields & Armor
-# Instructions: Set up each town shield and armor option in this file. Each option has a name, charge and cost-per-resident.
+# Instructions: Set up each town shield and armor option in this file.
+# Each option has a name, charge and costs.
 # You may add more options, or remove the default ones. The format is below. Replace text in <> with your own values.
 # 
 # shields:
 #   <name>:
 #     charge: <shield duration in seconds>
-#     cost: <favor cost per town resident>
+#     cost: <fixed favor cost>
+#     cost_per_resident: <favor cost per town resident>
+#     cost_per_land: <favor cost per claimed land chunk>
 # armors:
 #   <name>:
 #     charge: <armor amount in blocks>
-#     cost: <favor cost per town resident>
+#     cost: <fixed favor cost>
+#     cost_per_resident: <favor cost per town resident>
+#     cost_per_land: <favor cost per claimed land chunk>
 # 
 # You can change existing names (Short, Light, etc), charges and costs, and add more options under shields and armors.
-# Names can have spaces.
+# Names can have spaces. Costs must be greater than or equal to zero.
 # Lines that begin with "#" (like this one) are comments, and do not change any settings.
 # Use a YAML parser to make sure this file is correctly formatted with no errors, like https://yaml-online-parser.appspot.com/
-# 
+#
+# /!\ DO NOT MODIFY VERSION /!\
 ```
 
 ## loot.yml
@@ -139,7 +147,8 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 # calculated by the weight of the individual entry divided by the sum of all weights. For example, in this default
 # table, GOLD_INGOT has a weight of 4, and the sum of all weights is 150, so the percent probability of GOLD_INGOT
 # is (4/150) * 100 = 2.67%. Entries with larger weights are more likely to be chosen as loot.
-# 
+#
+# /!\ DO NOT MODIFY VERSION /!\
 ```
 
 ## prefix.yml
@@ -154,5 +163,40 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 #       cost: <integer>         # The cost in favor to apply, can be 0.
 # 
 # WARNING! If you change a LABEL after players have already purchased it, then they will lose it! You may change names and costs.
+#
+# /!\ DO NOT MODIFY VERSION /!\
+```
+
+## properties.yml
+```
+# Default Properties
 # 
+# Kingdoms, Sanctuaries, Ruins and Towns/Capitals each have unique properties per instance.
+# When players make new ones, these default properties are applied.
+# Admins can change the values of these properties in-game.
+# 
+# Properties for territories
+#  TRAVEL       Allow travel to this territory
+#  PVP          Allow player damage
+#  PVE          Allow entity damage
+#  BUILD        Allow block edits
+#  USE          Allow using blocks
+#  CHEST        Allow using containers
+#  MOBS         Allow mobs to spawn
+#  PORTALS      Allow players to use portals
+#  ENTER        Allow players to enter
+#  EXIT         Allow players to exit
+# 
+# Properties specifically for towns/capitals
+#  CAPTURE      Allow this town to be captured
+#  CLAIM        Allow players to claim land
+#  UNCLAIM      Allow players to unclaim land
+#  UPGRADE      Allow players to upgrade this town
+#  PLOTS        Allow players to set town plots
+# 
+# Properties for kingdoms
+#  PEACEFUL     Make this kingdom only peaceful
+#  GOLEMS       Enable iron golems to attack enemies
+# 
+# /!\ DO NOT MODIFY VERSION /!\
 ```
