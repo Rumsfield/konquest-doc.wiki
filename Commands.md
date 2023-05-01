@@ -164,7 +164,7 @@ Set the travel teleport location for the currently occupied territory to the pla
 ### **/k admin stat (player) (stat) show|set|add|clear [(value)]**
 Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0.
 
-### **/k admin town create|destroy|add|kick|lord|knight|rename|upgrade|shield|armor|plots|options|specialize <town> [<name>] [<arg>]**
+### **/k admin town create|destroy|add|kick|lord|knight|rename|upgrade|shield|armor|plots|options|specialize (town) [(name)] [(arg)]**
 Manage any town using sub-commands.
 * **/k admin town create (town)**: Creates a new town at the players location without a lord
 * **/k admin town destroy (town)**: Removes a town and its monument from the world
