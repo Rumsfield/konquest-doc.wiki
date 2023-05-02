@@ -2,37 +2,41 @@
 The Konquest plugin implements many features and mechanics which allow server admins to create a fun and engaging experience. Most features are configurable. See the [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration) page for a full list of configuration options.
 
 ## Feature Summary
-* Allow kingdoms and towns to exist in multiple worlds with configurable blacklist/whitelist. Players can only settle towns in allowed world, but may still explore other worlds for resources.
-* Use your own [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy) with Vault, and implement your own custom ways for earning money.
-* Create any number of kingdoms for players to join, with relative [name coloring](https://github.com/Rumsfield/konquest-doc/wiki/Features#name-colors) based on friend/foe.
+### Gameplay Features
+* Let players create and manage their own kingdoms, and set up admin kingdoms that players can join but only admins can manage.
+* Change kingdom relationships with diplomacy: peace, war, trade, alliance.
+* Player nametags and display names have relative [name coloring](https://github.com/Rumsfield/konquest-doc/wiki/Features#name-colors) based on kingdom relationships.
 * Optionally create per-kingdom permissions that players need to join specific kingdoms.
 * Set whether players can switch kingdoms or are stuck with the first one they join.
-* Claim land for kingdom capitals as a safe zone to build per-kingdom spawn areas.
-* Prevent enemies from accessing or breaking containers within town land.
-* Prevent enemies from entering kingdom capitals.
-* Settle towns and claim chunks of land to grow kingdom territory.
+* As an admin, create sanctuary territories with claimed land for anti-build, anti-pvp, anti-entry/exit and more properties.
+* Settle towns and claim chinks of land to grow kingdom territory.
+* Claimed town land prevents other players from accessing or breaking containers, killing farm animals, and more (anti-grief).
 * Pillage and destroy towns as a [barbarian](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians) player, without joining a kingdom.
-* Set optional minimum and maximum distances between settled towns and the kingdom capital.
-* Travel (teleport) between friendly towns in your kingdom.
-* Allow players to always travel even if they run out of favor.
-* Manage residents of towns, promote some to knights with add/kick access.
+* Travel (teleport) between friendly towns in your kingdom and towns in allied kingdoms.
+* Manage residents of towns to control who can build, promote some to knights with add/kick access.
 * Create, edit and delete [town plots](https://github.com/Rumsfield/konquest-doc/wiki/Plots) to manage which town residents can build and access chests on specific land chunks.
-* Prevent non-residents of towns from interacting with any blocks or entities (anti-grief).
+* Make iron golems attack enemy players that raid towns.
+* Use [town shields](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to block all enemy attacks for some time, or use [town armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to protect a limited number of blocks from enemies.
+* Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
+* As an admin, create [ruin territories](https://github.com/Rumsfield/konquest-doc/wiki/Features#ruins) for PvE objectives with rewards for their capture, and customize their critical block types, cooldowns and rewards.
+* [Player stats](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) are tracked and unlock title prefixes based on stat levels, which can be applied to chat names.
+* And much more!
+
+### Customization Features
+* Allow kingdoms and towns to exist in multiple worlds with configurable blacklist/whitelist. Players can only settle towns in allowed world, but may still explore other worlds for resources.
+* Use your own [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy) with Vault, and implement your own custom ways for earning money.
+* Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
+* Set optional minimum and maximum distances between settled towns and the kingdom capital.
+* Allow players to always travel even if they run out of favor.
 * Control whether kingdoms can be raided when there are little to no players online.
 * Give an EXP orb drop boost to players in the smallest kingdom to incentivize joining.
-* Make iron golems attack enemy players that raid towns.
 * Force players that have been offline for too long to be removed from town resident lists or exiled from their kingdom.
 * Control town settlement constraints, such as min/max height and distance between other territories.
 * Set how much land new towns start with.
 * Enable or disable [town upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades), and set their costs and population requirements.
-* Use [town shields](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to block all enemy attacks for some time, or use [town armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) to protect a limited number of blocks from enemies.
 * Set cooldown durations, such as time between town captures, traveling and raid alerts.
-* Customize kingdom monument templates with the critical block type, amount and [loot](https://github.com/Rumsfield/konquest-doc/wiki/Features#monument-loot) amount and refresh time.
-* Create [camps](https://github.com/Rumsfield/konquest-doc/wiki/Features#barbarian-camps) as a barbarian to protect containers, and configure their size.
-* Create [ruin territories](https://github.com/Rumsfield/konquest-doc/wiki/Features#ruins) for PvE objectives with rewards for their capture, and customize their critical block types, cooldowns and rewards.
 * Customize the favor cost of all commands and quest rewards.
 * Enable or disable combat tagging, and prevent players from using a customized list of commands while tagged.
-* Track [player stats](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) and allow them to unlock title prefixes based on stat levels to apply to their name in chat.
 * Allow players to complete tutorial quests (directives) for favor rewards.
 * Set up custom chat [message formats](https://github.com/Rumsfield/konquest-doc/wiki/Features#custom-chat-formats) for your server.
 * [Integrate](https://github.com/Rumsfield/konquest-doc/wiki/Integrations) with the QuickShop plugin to add chest shop features within town land.
@@ -42,7 +46,7 @@ The Konquest plugin implements many features and mechanics which allow server ad
 * Use [placeholders](https://github.com/Rumsfield/konquest-doc/wiki/Placeholders) to get player info, like what kingdom they're in, which territory they're standing in, and much more.
 * Set permissions-based Favor [discounts](https://github.com/Rumsfield/konquest-doc/wiki/Features#stats--accomplishment-titles) for players and permissions groups.
 * Create [custom prefixes](https://github.com/Rumsfield/konquest-doc/wiki/Features#custom-prefixes) for players to purchase with in-game menus and currency.
-* Create [guilds](https://github.com/Rumsfield/konquest-doc/wiki/Guilds) of players to earn passive Favor income, get discounted villager trades and make temporary peace with enemy guilds.
+* And much more!
 
 ## Select Features
 Here are more details on specific plugin features.
@@ -50,8 +54,10 @@ Here are more details on specific plugin features.
 ### Name Colors
 All player names in chat and above player models are colored relatively: All enemies appear red, barbarians appear yellow and friendlies appear green by default. So two enemy players will see each other as red, while two friendly players will see each other as green. These relative colors are configured in [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Core) with the primary and secondary colors of each team:
 * Friendly players in the same kingdom.
-* Enemy players in different kingdoms.
-* Armistice players in different kingdoms, but in guilds that agree to peace.
+* Enemy players in different kingdoms at war.
+* Trading players in different kingdoms in a trade agreement.
+* Peaceful players in different kingdoms at peace.
+* Allied players in different kingdoms in an alliance.
 * Barbarian players without a kingdom.
 
 **Note: the colors used in core.yml must match the ChatColor names found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/ChatColor.html).**
@@ -63,7 +69,7 @@ All player names in chat and above player models are colored relatively: All ene
 [Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins) are special territories that do not belong to any kingdom or player. They are created by admins with the **/k admin ruin create (name)** command. A ruin can be created in any world, not just the primary world. Ruins contain critical blocks similar to towns. They also contain spawn blocks, where the ruin will spawn modified iron golems, a.k.a Ruin Golems, to protect the critical blocks. Ruin Golems attack players who interact with the critical blocks. When players destroy all of the critical blocks, all players located inside of the ruin are rewarded with favor and experience. The ruin has a cooldown until it is again capturable. Ruins offer an objective for players to attack in a PvE setting.
 
 ### Monument Loot
-Chests within town monuments will periodically re-fill with random loot items. See the [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table) page for details on all possible items and probabilities. Each single chest within a town monument will produce random loot items periodically. **Double chests will not count as loot chests.** Only town lords and knights can open monument loot chests. Once a player takes the loot items out of the chest, it will be empty until the loot refreshes. If no one takes the loot out of the chest, it will be destroyed and replaced with new loot when the loot refreshes.
+Chests within town monuments will periodically re-fill with random loot items. See the [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table) page for details on all possible items and probabilities. Each chest within a town monument will produce random loot items periodically. Only town lords and knights can open monument loot chests. Once a player takes the loot items out of the chest, it will be empty until the loot refreshes. If no one takes the loot out of the chest, it will be destroyed and replaced with new loot when the loot refreshes. Players cannot place items into the loot chests.
 
 ### Favor Discounts
 The permission node `konquest.discount.<X>` can be used to give players a global discount on all Favor costs. For example, if a player or permission group has the permission `konquest.discount.10`, then a 10% discount will be applied on all withdraws for Favor, like settling towns and purchasing town upgrades.
