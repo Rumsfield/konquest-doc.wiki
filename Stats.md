@@ -1,6 +1,13 @@
 # Konquest Stats
 This is the list of stats that the plugin keeps track of. Stats are grouped into categories and each stat has a weighted value within its category. Players can view their stats in-game using **/k stats** or **/k score**.
 
+### Royalty
+| Stat | Weight | Description |
+| --- | --- | --- |
+| KINGDOMS | 1 | New kingdoms created* |
+| CONQUESTS | 1 | Enemy kingdoms conquered |
+* Disbanding your own kingdom will decrease the KINGDOMS stat by 1.
+
 ### Clergy
 | Stat | Weight | Description |
 | --- | --- | --- |
@@ -57,9 +64,3 @@ This is the list of stats that the plugin keeps track of. Stats are grouped into
 | Stat | Weight | Description |
 | --- | --- | --- |
 | FISH | 1 | Fishing skill |
-
-### Royalty
-| Stat | Weight | Description |
-| --- | --- | --- |
-| SPECIAL | 1 | Special points |
-* Special stat can only be obtained from admins using command **/k admin stat (player) special set (value)**
