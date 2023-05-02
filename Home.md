@@ -1,5 +1,3 @@
-# This entire wiki is being updated for the 0.11.0 release! Some info may be out of date and only apply to earlier plugin versions.
-
 ![Konquest](https://github.com/Rumsfield/konquest-doc/blob/main/img/logo/konquest_banner.png)
 
 [Official Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
