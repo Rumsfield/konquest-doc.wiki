@@ -1,6 +1,15 @@
 # Konquest Accomplishments
 This is the list of accomplishments and their prefixes which are unlocked with stats. Accomplishments are grouped into the same category as [stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats), and are unlocked when the category level meets the requirement. A category level is the sum of each of that category's stat * weight.
 
+### Royalty
+| Accomplishment | Prefix | Level Requirement |
+| --- | --- | --- |
+| KING| King| 10|
+| QUEEN| Queen| 10|
+| PRINCE| Prince| 3|
+| PRINCESS| Princess| 3|
+| NOBLE| Noble| 1|
+
 ### Clergy
 | Accomplishment | Prefix | Level Requirement |
 | --- | --- | --- |
@@ -74,12 +83,3 @@ This is the list of accomplishments and their prefixes which are unlocked with s
 | CHEF| Chef| 200|
 | COOK| Cook| 100|
 | BAKER| Baker| 20|
-
-### Royalty
-| Accomplishment | Prefix | Level Requirement |
-| --- | --- | --- |
-| KING| King| 20|
-| QUEEN| Queen| 20|
-| PRINCE| Prince| 10|
-| PRINCESS| Princess| 10|
-| NOBLE| Noble| 5|
