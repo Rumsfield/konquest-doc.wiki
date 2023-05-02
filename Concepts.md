@@ -1,9 +1,7 @@
-# !!! Currently being updated for version 0.11.0 !!!
-
 Table of Contents
 * [Konquest Core Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#konquest-core-concepts)
 * [Gameplay Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#gameplay-concepts)
-  * [Joining a Kingdom](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#joining-a-kingdom)
+  * [Getting Started with Kingdoms](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#getting-started-with-kingdoms)
   * [Settling a Town](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#settling-a-town)
   * [Claiming Land](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#claiming-land)
   * [Upgrading Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#upgrading-towns)
@@ -30,23 +28,28 @@ This plugin is focused on teams (kingdoms) of players claiming territory and fig
 * **The Wild** is simply any unclaimed land chunk in the world that is not covered by any territory.
 
 ## Gameplay Concepts
-### ---> Content update work in progress <---
 
-The intended gameplay of Konquest is for players to join a kingdom when they first join the server. Once joined as a kingdom member, players settle a town, build a base, and gear up. From this point, players can seek out enemy towns to raid and capture, or settle more towns in the unclaimed wild. This comes back to the main core concept of controlling the most territory. Players and kingdoms have a score based on towns and land.
+The intended gameplay of Konquest is for players to join or create a kingdom when they first join the server. Once a kingdom member, players settle towns, build a base, and gear up. From this point, players can seek out enemy towns to raid and capture, or settle more towns in the unclaimed wild. This comes back to the main core concept of controlling the most territory. Players and kingdoms have a score based on towns and land.
 
-### Joining a Kingdom
-New players start out assigned to the default kingdom, Barbarians. They may choose to join an available kingdom by using the **/k join** command, which will place them into the smallest kingdom. Note, the smallest kingdom receives a percentage EXP boost (`core.kingdoms.smallest_exp_boost_percent`). If the player has a preference, **/k join (name)** will place the player into the desired kingdom, provided it does not already have too many players (`core.kingdoms.max_player_diff`). The **/k list kingdoms** command will display all kingdom names. When a player joins a kingdom, they may only switch kingdoms by first exiling themselves as a Barbarian with **/k exile**. Alternatively, joining a kingdom can be a permanent assignment (`core.kingdoms.allow_exile_switch`). Admins, however, have the ability to change a player’s kingdom with **/k admin forcejoin**. Joining a Kingdom teleports the player to that Kingdom’s capital, and displays the Tutorial Quest Book, as shown below.
+### Getting Started with Kingdoms
+New players start out assigned to the default kingdom, Barbarians. They can place a bed to create a personal camp claim for chest protection, and are considered enemies to all other kingdoms and barbarians. If anyone breaks the camp's bed while the owner is online, then the camp is destroyed and containers can be accessed. Camps cannot be edited while the owner is offline. Barbarians can also use the **/k travel** command to teleport to their camp bed and sanctuaries. They can attack towns (`core.towns.barbarians_destroy`), which are destroyed when a barbarian breaks all critical blocks in the monument.
 
-Tutorial Quests, or directives, are an introductory guide to the major gameplay aspects of Konquest. There are 9 quests which players may complete for favor rewards. Each page of the book is a different quest. Players may view the Tutorial Quest Book at any time with the **/k quest** command. These quests may be disabled in the configuration (`core.directive_quests`). Players must have the appropriate `konquest.directive.*` permissions to have access to each directive/quest.
+Barbarians may choose to join an available kingdom or create their own. Use the command **/k kingdom** to open the kingdom menu, and click on the Join icon to join open kingdoms or request to join closed ones. Also view a list of all kingdoms in the menu, or use command **/k info (name)** to view information about kingdoms, players and towns. Alternatively, use the sub-command **/k kingdom create (template) (name)** to create your own kingdom using an available Monument Template. Creating a new kingdom will also create a new capital territory at the player's location, with a Monument structure copied into the center chunk.
+
+The **/k kingdom** command is the primary way to manage a kingdom, from changing diplomatic relationships with other kingdoms to promoting/demoting officers. For towns, use the **/k town** command for the general town menu (joining, leaving, lists). To manage the capital and towns in a kingdom, use command **/k town (name)**, using the name of the kingdom or of a town in the kingdom.
+
+Tutorial Quests, or directives, are an introductory guide to the major gameplay aspects of Konquest. There are 10 quests which players may complete for favor rewards. Each page of the book is a different quest. Players may view the Tutorial Quest Book at any time with the **/k quest** command. These quests may be disabled in the configuration (`core.directive_quests`). Players must have the appropriate `konquest.directive.*` permissions to have access to each directive/quest.
 
 ![directives](https://github.com/Rumsfield/konquest-doc/blob/main/img/tutorial_quest_diagram.png)
 
 ### Settling a Town
-Any player which is not a Barbarian may settle a new town with the **/k settle (name)** command. New towns must be settled far enough away from other towns and kingdom capitals. There are several criteria for successfully settling:
-* The land chunk must be flat with no more than 3 blocks of height difference at the top of the chunk
-* Cannot be too close to another territory, friendly or enemy (`core.towns.min_distance_town`, `core.towns.min_distance_capital`)
+Any player which is not a Barbarian may settle a new town with the **/k settle (name)** command. New towns must be settled far enough away from other towns and sanctuaries, but not too far away. This also applies to kingdom capitals when creating a kingdom. There are several criteria for successfully settling:
+* The land chunk must be flat with no more than 3 blocks of height difference at the top of the chunk (`core.towns.settle_check_flatness`)
+* Cannot be too close to another territory, friendly or enemy (`core.towns.min_distance_town`, `core.towns.min_distance_sanctuary`)
+* Cannot be too far from other territories, excluding camps (`core.towns.max_distance_all`)
 * The land cannot be too high or too low in the world (`core.towns.min_settle_height`, `core.towns.max_settle_height`)
 * The player must have enough favor to settle (`core.favor.cost_settle`, `core.favor.cost_settle_increment`)
+* There cannot be too much air or water below the land chunk, within a depth of 32 blocks (`core.towns.settle_checks_depth`)
 
 A new town will spawn a copy of the kingdom’s Monument Template in the center, and claim a small area of chunks around it (`core.towns.init_radius`). The more towns a player settles or is lord of, the higher the cost will be for the next settlement (`core.favor.cost_settle_increment`). Players cannot remove towns, nor move the town monument once it's been placed.
 
