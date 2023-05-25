@@ -119,8 +119,11 @@ Force the given town to be captured by the given kingdom, just like if a player 
 ### **/k admin claim [radius|auto|undo] [(value)]**
 Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild. Use "/k admin claim undo" to remove the claimed land for the previous claim command, up to 10 times.
 
-### **/k admin flag (flag) (value)**
-Sets the given Kingdom flag to the specified value. Use no arguments to list available flags.
+### **/k admin flag (name) (flag) (value)**
+Sets the given property flag to the specified value.
+* **/k admin flag (name)**: Lists all property flags for the given territory/kingdom.
+* **/k admin flag (name) (flag)**: Returns the current value of the given flag for the given territory/kingdom.
+* **/k admin flag (name) (flag) (value)**: Sets a new value for the given flag for the given territory/kingdom.
 
 ### **/k admin help [(page)]**
 Displays a list of all admin commands with descriptions in the chat box.
