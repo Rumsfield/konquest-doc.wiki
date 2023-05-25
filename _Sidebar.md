@@ -16,6 +16,7 @@ Plugin Info
 Server Help
 * [Permissions](https://github.com/Rumsfield/konquest-doc/wiki/Permissions)
 * [Commands](https://github.com/Rumsfield/konquest-doc/wiki/Commands)
+  * [Property Flags](https://github.com/Rumsfield/konquest-doc/wiki/Properties)
 * [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration)
   * [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core)
   * [Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
