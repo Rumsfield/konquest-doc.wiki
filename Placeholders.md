@@ -16,7 +16,7 @@ Example hologram:
 /hd create example Your kingdom is: {papi: konquest_kingdom}
 ```
 
-## Placeholder List
+## Player Info Placeholders
 
 | Placeholder | Description |
 | --- | --- |
@@ -37,6 +37,18 @@ Example hologram:
 %konquest_towns_knight% | Comma-separated list of only player's knight town names
 %konquest_towns_lord% | Comma-separated list of only player's lord town names
 %konquest_towns_resident% | Comma-separated list of only player's resident town names
+
+## Player Relational Placeholders
+
+| Placeholder | Description |
+| --- | --- |
+%rel_konquest_relation% | The type of relationship between two players
+%rel_konquest_relation_color% | The color of the relationship between two players
+
+## Kingdom Leaderboard Placeholders
+
+| Placeholder | Description |
+| --- | --- |
 %konquest_top_score_1% | Kingdom name and score in rank 1
 %konquest_top_score_2% | Kingdom name and score in rank 2
 ... | Kingdom name and score in ranks 3 - 9
@@ -49,6 +61,11 @@ Example hologram:
 %konquest_top_land_2% | Kingdom name and total land in rank 2
 ... | Kingdom name and total land in ranks 3 - 9
 %konquest_top_land_10% | Kingdom name and total land in rank 10
+
+## Kingdom Info Placeholders
+
+| Placeholder | Description |
+| --- | --- |
 %konquest_kingdom_players% | The number of total players in a player's kingdom
 %konquest_kingdom_online% | The number of online players in a player's kingdom
 %konquest_kingdom_towns% | The number of towns in a player's kingdom
@@ -61,5 +78,3 @@ Example hologram:
 %konquest_land_(kingdom)% | The number of land chunks in the given (kingdom)
 %konquest_favor_(kingdom)% | The amount of favor owned by all players in the given (kingdom)
 %konquest_score_(kingdom)% | The score of the given (kingdom)
-%rel_konquest_relation% | The type of relationship between two players
-%rel_konquest_relation_color% | The color of the relationship between two players
