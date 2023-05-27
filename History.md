@@ -1,6 +1,24 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.11.1
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Minor Improvements
+    * All names for towns, kingdoms, etc. can now have underscores.
+    * Updated admin flag command arguments and auto-complete suggestions.
+    * Updated peaceful kingdom protections and removed their ability to change diplomacy to anything other than peace.
+    * Added placeholders for info about the player's current kingdom.
+    * Added API methods for managing ruin critical and spawn locations.
+    * Added protection from endermen changing blocks in all territories.
+  * Bug Fixes
+    * Fixed internal errors for some placeholders.
+    * Fixed internal errors when kicking an offline player from their kingdom when they are kingdom master.
+    * Fixed border particles rendering when some territories are removed.
+    * Fixed town monuments dropping torches and other hangable items when the monument is removed.
+
 ## 0.11.0
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4
 * **Supported server(s):** Spigot, Paper, Purpur
