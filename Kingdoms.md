@@ -3,6 +3,10 @@ This page covers all details about kingdoms in Konquest.
 ## Overview
 A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
 
+The claimed land of towns and the capital of a kingdom will always protect chests and other containers from other kingdom's players when core.yml options `core.kingdoms.protect_containers_use`, `core.kingdoms.protect_containers_break`, and `core.kingdoms.protect_containers_explode` are set to `true`. Enemy players cannot use the travel command inside of claimed kingdom land when `core.kingdoms.no_enemy_travel: true`. Enemies also cannot use ender pearls inside of kingdom land when `core.kingdoms.no_enemy_ender_pearl: true`.
+
+When `core.kingdoms.smallest_exp_boost_percent` is greater than 0, the players in the kingdoms with the fewest members receive bonus EXP from normal sources, as a percentage from the setting. This setting can help give smaller kingdoms an advantage against larger kingdoms, and best works when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`), or else the newest player kingdom will get the EXP boost.
+
 ## Kingdom Types
 There are two main types of kingdoms (**Player** or **Admin**), and two more types of kingdom behavior (**Standard** or **Peaceful**). This means there are 4 combinations of kingdom types and behaviors:
 1. **Standard Player** Kingdom
@@ -56,6 +60,27 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/60d65ac1-a7b6-4d7d-b73a-803f42c7cffb)
 
+### Membership Restrictions
+Players cannot join a kingdom if it has more members than the smallest kingdom by an amount set by `core.kingdoms.max_player_diff` (set to 0 to disable). For example, if it's set to 4, then no kingdom will be able to have more than 4 members greater than any other kingdom. This feature allows the server to control the membership size of kingdoms by not letting a single kingdom grow too large relative to the others. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
+
+If `core.kingdoms.allow_exile_switch: false`, then players cannot change kingdoms after they join their first kingdom as a new barbarian player. They may only re-join their original kingdom after becoming a barbarian, and an admin would have to manually add them to another kingdom. This setting is intended for servers where players must choose a fixed admin kingdom and stick with it.
+
+There are cooldown timers for joining and leaving kingdoms, set by `core.kingdoms.join_cooldown` and `core.kingdoms.exile_cooldown` respectively. Players cannot repeatedly join or leave kingdoms within the cooldown times in seconds from these settings. This setting can be used to prevent players from frequently joining and leaving kingdoms, possible with intent to grief.
+
+If `core.kingdoms.per_kingdom_join_permissions: true`, then every player needs a unique [permission](https://github.com/Rumsfield/konquest-doc/wiki/Permissions) node in order to join every kingdom. The permission is `konquest.join.(kingdom)`, where (kingdom) must match the kingdom's name. For example, a player needs to have the permission `konquest.join.rome` in order to join a kingdom named Rome. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
+
+### Offline Player Pruning
+When `core.kingdoms.offline_timeout_days` is greater than 0, Konquest periodically checks for players that have been offline for more than the amount of days given by the setting. If a player has been offline for too long, they get pruned from their kingdoms or towns, depending on `core.kingdoms.offline_timeout_exile`:
+* `True` - Removed from all towns and kingdom membership, becomes an exiled Barbarian. If the player was the last kingdom member, and the kingdom is not an Admin Kingdom, then the kingdom is disbanded and all towns removed.
+* `False` - Removed only from all town residencies. The player remains as a kingdom member.
+
+## Kingdom Protection
+A kingdom becomes protected when not enough members are online, which is controlled by core.yml options. If `core.kingdoms.no_enemy_edit_offline: true`, any kingdom becomes protected when the number of online members drops below the amount given by `core.kingdoms.no_enemy_edit_offline_minimum`. Once there are not enough online members, a warmup timer counts down in seconds given by `core.kingdoms.no_enemy_edit_offline_warmup`. When the warmup timer ends, the kingdom becomes protected. This helps prevent members abusing protection by logging off during a raid, and gives the attackers some time to continue capturing a town.
+
+Once a kingdom is protected, enemy players cannot break/place blocks, or otherwise attack any towns in the kingdom. Protection ends when enough kingdom members log back onto the server.
+
+If the core.yml option `core.kingdoms.capital_immunity_towns` is greater than 0, then the kingdom capital will be immune from attacks while there are at least that many other towns in the kingdom. For example, if the option is set to 3, and there are 3 towns controlled by the kingdom, then its capital cannot be attacked by enemy players. The enemies must first capture at least 1 of the towns to disable the capital immunity.
+
 ## Kingdom Management
 Kingdoms have the following management features:
 
@@ -90,17 +115,9 @@ Here are the features of each relationship.
 Peace    | No | No* | No | No | No
 War      | Yes | Yes | No | No | No
 Trade    | No | No | Yes | No | No
-Alliance | No | No | Yes | Yes | Yes
+Alliance | No | No | Yes | Yes | Yes*
 * PvP during peace depends on core.yml option `core.kingdoms.allow_peaceful_pvp`
-
-When kingdoms are at war, their members can fight in PvP combat and can attack towns to capture them. The kingdom relationship may only change to peace. If core.yml option `core.kingdoms.instant_war: true`, any kingdom can instantly initiate war when at peace, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.enemy_primary` and `core.colors.enemy_secondary`.
-
-When kingdoms are at peace (default), kingdom members cannot attack or capture towns. They can optionally PvP (`core.kingdoms.allow_peaceful_pvp`). If core.yml option `core.kingdoms.instant_peace: true`, any kingdom can instantly initiate peace when at war, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.peaceful_primary` and `core.colors.peaceful_secondary`.
-
-When kingdoms are in trade, kingdom members get access to trade specialization discounts. Villagers with the same profession as a town's trade specialization will give members of the other kingdom a discount on all trades. Both kingdoms must always agree to change relationships to trade. Player names and town borders will be colored based on `core.colors.trade_primary` and `core.colors.trade_secondary`.
-
-When kingdoms are in an alliance, they get the benefits of trade plus the ability to travel to each other's towns. Lastly, they have a defensive pact
-which means that if another kingdom declares war on one ally, the other will also go to war. Player names and town borders will be colored based on `core.colors.ally_primary` and `core.colors.ally_secondary`.
+* Allied defensive pact depends on core.yml option `core.kingdoms.ally_defense_pact`
 
 Kingdom officers and the master can change diplomacy relationships in the kingdom menu, with command `/k kingdom`, and click on the Golden Sword for Relationships. Then, choose the kingdom to change diplomacy. The kingdom's current status is displayed on the helmet on the left. The 4 relationship options are in the center:
 * War - TNT
@@ -110,4 +127,84 @@ Kingdom officers and the master can change diplomacy relationships in the kingdo
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/86b7b1e5-a552-4d6b-bf2b-e7929b700336)
 
+### War
+When kingdoms are at war, their members can fight in PvP combat and can attack towns to capture them. The kingdom relationship may only change to peace. If core.yml option `core.kingdoms.instant_war: true`, any kingdom can instantly initiate war when at peace, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.enemy_primary` and `core.colors.enemy_secondary`.
 
+### Peace
+When kingdoms are at peace (default), kingdom members cannot attack or capture towns. They can optionally PvP (`core.kingdoms.allow_peaceful_pvp`). If core.yml option `core.kingdoms.instant_peace: true`, any kingdom can instantly initiate peace when at war, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.peaceful_primary` and `core.colors.peaceful_secondary`.
+
+### Trade
+When kingdoms are in trade, kingdom members get access to trade specialization discounts. Villagers with the same profession as a town's trade specialization will give members of the other kingdom a discount on all trades. Both kingdoms must always agree to change relationships to trade. Player names and town borders will be colored based on `core.colors.trade_primary` and `core.colors.trade_secondary`.
+
+### Alliance
+When kingdoms are in an alliance, they get the benefits of trade plus the ability to travel to each other's towns. Lastly, they have a defensive pact
+which means that if another kingdom declares war on one ally, the other will also go to war. Player names and town borders will be colored based on `core.colors.ally_primary` and `core.colors.ally_secondary`.
+
+## Kingdom Payments
+Kingdoms can provide a means for passive income payments to its members in the form of kingdom payments. Konquest can deposit favor (currency) to player's accounts using any chosen economy plugin and Vault. The payment is periodic and the amount is configurable based on a player's towns and role within the kingdom. Payments are given every `core.favor.kingdoms.pay_interval_seconds` seconds, with a maximum payment amount of Favor limited to `core.favor.kingdoms.pay_limit`. To disable kingdom payments, set `core.favor.kingdoms.pay_interval_seconds` to 0.
+
+Payments are based on:
+* Player's total land of their towns: `core.favor.kingdoms.pay_per_chunk` core.yml config option
+* Player's total population of their towns: `core.favor.kingdoms.pay_per_resident` core.yml config option 
+
+### Payment Equation
+Every kingdom member receives a payment calculated below based on the towns which the player is the lord of, up to a maximum of `core.favor.kingdoms.pay_limit`, every `core.favor.kingdoms.pay_interval_seconds` seconds.
+```
+A = core.favor.kingdoms.pay_per_chunk
+B = core.favor.kingdoms.pay_per_resident
+X = Member's total town land
+Y = Member's total town population
+Payment = (A * X) + (B * Y)
+```
+
+### Officer and Master Bonus Equation
+If the player is a kingdom officer or kingdom master, they receive a **bonus** payment that's a percentage of the kingdom's total town land and populations, `core.favor.kingdoms.bonus_officer_percent` and `core.favor.kingdoms.bonus_master_percent` respectively.
+```
+A = core.favor.kingdoms.pay_per_chunk
+B = core.favor.kingdoms.pay_per_resident
+C = core.favor.kingdoms.bonus_master_percent or core.favor.kingdoms.bonus_officer_percent
+X = Kingdom's total town land
+Y = Kingdom's total town population
+Bonus = ((A * X) + (B * Y)) * (C/100)
+```
+
+### Examples
+For example, if a kingdom member is the lord of 2 towns that both have 20 chunks of land total, with 5 residents total, then the guild payment would be **5.5 Favor** as shown in the equation below.
+```
+A = core.favor.kingdoms.pay_per_chunk = 0.25
+B = core.favor.kingdoms.pay_per_resident = 0.1
+X = Member's total town land = 20
+Y = Member's total town population = 5
+Payment = (0.25 * 20) + (0.1 * 5) = 5.5
+```
+
+For another example, if a kingdom master is the lord of 4 towns with 60 chunks of land total, and 10 residents, while all kingdom towns have a total of 200 land with 50 residents, the base guild payment would be (0.25 x 60) + (0.1 x 10) = 16, with a bonus of ((0.25 x 200) + (0.1 x 50)) x 0.5 = 27.5, for a total payment of **43.5 Favor**.
+```
+A = core.favor.kingdoms.pay_per_chunk = 0.25
+B = core.favor.kingdoms.pay_per_resident = 0.1
+X = Member's total town land = 60
+Y = Member's total town population = 10
+Payment = (0.25 * 60) + (0.1 * 10) = 16
+
+C = core.favor.kingdoms.bonus_master_percent = 50
+X = Kingdom's total town land = 200
+Y = Kingdom's total town residents = 50
+Bonus = ((0.25 * 200) + (0.1 * 50)) * (50/100) = 27.5
+```
+
+## Kingdom Properties
+Kingdoms have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#property-flags-only-for-kingdoms) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
+
+Use the command `/k admin flag kingdom (name)` to list all current property flag settings.
+
+### PEACEFUL
+Set the `PEACEFUL` property flag to true to make a kingdom peaceful, so that it cannot be attacked and its members cannot PvP or attack other kingdoms.
+```
+/k admin flag kingdom (name) PEACEFUL true
+```
+
+### GOLEMS
+Set the `GOLEMS` property flag to true to make Iron Golems near kingdom towns attack enemy players to defend the towns.
+```
+/k admin flag kingdom (name) GOLEMS true
+```
