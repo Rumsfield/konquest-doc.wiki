@@ -32,10 +32,65 @@ Open | All kingdom members | All kingdom members | All kingdom members | All kin
 Closed | Only residents | Only residents | Only residents | All kingdom, trade, allied members 
 
 ## Settling Towns
+Once a player is a member of a kingdom, they can create new towns with the `/k settle (name)` command. Players can settle more than one town, but the cost increases for each town they settle (`core.favor.towns.cost_settle_increment`). There are constraints on the location for new towns, like ground flatness and distance from other towns. Towns must always be settled on the highest blocks of the chunk, and never underground or in caves. Towns cannot be created over water or lava, or in the Nether.
+
+For more details on how to settle towns and the constraints for creating new towns, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#settling-a-town) page.
 
 ## Residency
+If a player wants to build in a town, they need to join it as a resident. When a player settles a new town, they automatically become the lord of that town. There are 3 levels of residency in towns:
+1. Resident - Joins the town through the Town Menu
+2. Knight - Promoted by the town lord
+3. Lord - Created the town, transferred from previous lord, or took over an abandoned town
+
+| Player | Loot Chests | Invites & Requests | Kick | Town Plots | Add Shields & Armor | Promote & Demote Knights | Transfer Lord | Upgrades | Options | Specialization |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+Resident | No | No | No | No | No | No | No | No | No | No |
+Knight   | Yes| Yes| Yes| Yes| Yes| No | No | No | No | No |
+Lord     | Yes| Yes| Yes| Yes| Yes| Yes| Yes| Yes| Yes| Yes|
+
+### Joining a Town
+Players use the **Town Menu** to join and list towns in their kingdom, using command `/k town`. This is similar to the Kingdom Menu's first row that is only used for the following:
+1. Join a town or capital (saddle)
+2. Leave a town to stop being a resident (arrow)
+3. Show towns with pending requests to join (glass bottle)
+4. Respond to invitations to join other towns (book)
+5. View a list of all towns in your kingdom (paper)
+
+This Town Menu is only used for the actions above. There is a separate town management menu for individual towns.
+
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/d8e83e31-521e-466f-be89-e6564946cc84)
+
+Clicking on the saddle brings you to the Join page, where you can choose from available towns to join. Clicking on **open** towns will join instantly. Clicking on **closed** towns will send a request to join to the town knights/lord.
+
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/936e7aed-f0b9-4470-8339-5144eaebc151)
+
+## Abandoned Towns
+When a town has no lord, either because they left or got pruned while offline, it is considered abandoned. Players can use the command `/k town (name) lord` to take over as the new town lord. There are some restrictions on which players can do this:
+* When the town has knights, only the knights may take over as lord.
+* When the town has no knights but has residents, only the residents may take over as lord.
+* When the town has no residents, any kingdom member may take over as lord.
 
 ## Management
+Towns have the following management features:
+
+| Feature | Knight Access | Lord Access | Command | Menu Icon |
+| --- | --- | --- | --- | --- |
+Invite players to join and become residents | Yes | Yes | `/k town (name) invite (player)`
+Kick residents from the town | Yes | Yes | `/k town (name) kick (player)`
+Rename the town | No | Yes | `/k town (name) rename (name)`
+Respond to requests by other players to join | Yes | Yes | `/k town (name) menu` | Glass Bottle
+Manage Town Plots | Yes | Yes | `/k town (name) menu` | Grass Block
+Add shields | Yes | Yes | `/k town (name) menu` | Shield
+Add armor | Yes | Yes | `/k town (name) menu` | Diamond Chestplate
+Promote and demote town knights | No | Yes | `/k town (name) menu` | Diamond/Leather Horse Armor
+Transfer lord to another resident/knight | No | Yes | `/k town (name) menu` | Elytra
+Add upgrades | No | Yes | `/k town (name) menu` | Golden Apple
+Manage options | No | Yes | `/k town (name) menu` | Paper
+Change specialization | No | Yes | `/k town (name) menu` | Emerald
+
+Only the town lord and knights can use the Town Management Menu, by specifying a town name in the command `/k town (name)` or `/k town (name) menu`. When the player is a knight, only the first row are visible (knight management icons). When the player is the town lord, both rows are visible (knight and master management icons).
+
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/bbddae37-6007-46ab-8b8a-29bbe4e9c736)
 
 ### Options
 
@@ -45,6 +100,22 @@ Closed | Only residents | Only residents | Only residents | All kingdom, trade, 
 
 ### Town Plots
 
+## Capturing Towns
+
 ## Trade Specialization
+Every town can choose one villager [profession](https://minecraft.fandom.com/wiki/Villager#Professions) to specialize, for example librarian. Any villager with the same profession inside of town land will receive a discount on all trades. The discount is configured as a percentage of the original item amounts, `core.towns.discount_percent`. Enable this feature by setting `core.towns.discount_enable: true`. Allow for discounts to stack on top of other discounts, like curing zombie villagers, by setting `core.towns.discount_stack: true`.
+
+Note that the specializations "NONE" and "NITWIT" will not do anything, and give no discounts to any villager trades.
+
+For example, for a default value `core.towns.discount_percent` = 50 and specialization of librarian, if the first trade was originally 24 paper for 1 emerald, the discounted trade would be 24 x (50/100) = **12 paper** for 1 emerald. **The librarian must be located within town land that has the librarian specialization.**
 
 ## Properties
+Towns have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
+
+Use the commands `/k admin flag town (name)` and `/k admin flag capital (name)` to list all current property flag settings.
+
+### PEACEFUL
+Set the `PEACEFUL` property flag to true to make a kingdom peaceful, so that it cannot be attacked and its members cannot PvP or attack other kingdoms.
+```
+/k admin flag kingdom (name) PEACEFUL true
+```
