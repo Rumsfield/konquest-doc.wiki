@@ -1,9 +1,12 @@
 This page covers all details about kingdoms in Konquest. On this page...
-1. [Overview]()
-1. [Overview]()
-1. [Overview]()
-1. [Overview]()
-
+1. [Overview](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#overview)
+2. [Kingdom Types](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-types)
+3. [Membership](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-membership)
+4. [Protection](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-protection)
+5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-management)
+6. [Diplomacy](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#diplomacy)
+7. [Payments](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-payments)
+8. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-properties)
 
 ## Overview
 A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
