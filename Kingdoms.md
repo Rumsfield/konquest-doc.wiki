@@ -1,5 +1,8 @@
 This page covers all details about kingdoms in Konquest.
 
+## Overview
+A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
+
 ## Kingdom Types
 There are two main types of kingdoms (**Player** or **Admin**), and two more types of kingdom behavior (**Standard** or **Peaceful**). This means there are 4 combinations of kingdom types and behaviors:
 1. **Standard Player** Kingdom
@@ -78,5 +81,33 @@ When a kingdom is created, it must use an available [monument template](https://
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/54a0aa58-7952-45e5-8ec9-26a868f69f34)
 
+## Diplomacy
+There are 4 diplomatic relationships: peace, war, trade and alliance. A kingdom officer or master can change relationships with any other (non-peaceful) kingdom. The default relation between kingdoms is peace. For an Admin kingdom, admins can set the relationships with other kingdoms and not promote any officers if they wish to keep the kingdom always at war, for instance.
+
+Here are the features of each relationship.
+| Relationship | Allow Town Capture | Allow PvP | Use Town Trade Specializations | Travel to Towns | Defensive Pact |
+| --- | --- | --- | --- | --- | --- |
+Peace    | No | No* | No | No | No
+War      | Yes | Yes | No | No | No
+Trade    | No | No | Yes | No | No
+Alliance | No | No | Yes | Yes | Yes
+* PvP during peace depends on core.yml option `core.kingdoms.allow_peaceful_pvp`
+
+When kingdoms are at war, their members can fight in PvP combat and can attack towns to capture them. The kingdom relationship may only change to peace. If core.yml option `core.kingdoms.instant_war: true`, any kingdom can instantly initiate war when at peace, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.enemy_primary` and `core.colors.enemy_secondary`.
+
+When kingdoms are at peace (default), kingdom members cannot attack or capture towns. They can optionally PvP (`core.kingdoms.allow_peaceful_pvp`). If core.yml option `core.kingdoms.instant_peace: true`, any kingdom can instantly initiate peace when at war, else both kingdoms must agree to change relationships. Player names and town borders will be colored based on `core.colors.peaceful_primary` and `core.colors.peaceful_secondary`.
+
+When kingdoms are in trade, kingdom members get access to trade specialization discounts. Villagers with the same profession as a town's trade specialization will give members of the other kingdom a discount on all trades. Both kingdoms must always agree to change relationships to trade. Player names and town borders will be colored based on `core.colors.trade_primary` and `core.colors.trade_secondary`.
+
+When kingdoms are in an alliance, they get the benefits of trade plus the ability to travel to each other's towns. Lastly, they have a defensive pact
+which means that if another kingdom declares war on one ally, the other will also go to war. Player names and town borders will be colored based on `core.colors.ally_primary` and `core.colors.ally_secondary`.
+
+Kingdom officers and the master can change diplomacy relationships in the kingdom menu, with command `/k kingdom`, and click on the Golden Sword for Relationships. Then, choose the kingdom to change diplomacy. The kingdom's current status is displayed on the helmet on the left. The 4 relationship options are in the center:
+* War - TNT
+* Peace - Quartz Pillar
+* Trade - Gold Block
+* Alliance - Diamond Block
+
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/86b7b1e5-a552-4d6b-bf2b-e7929b700336)
 
 
