@@ -144,10 +144,18 @@ When players attack an enemy town, they can break blocks within claimed land, bu
 ## Properties
 Towns have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
 
-Use the commands `/k admin flag town (name)` and `/k admin flag capital (name)` to list all current property flag settings.
+Use the commands `/k admin flag town (name)` and `/k admin flag capital (name)` to list all current property flag settings. The flags are:
+* CAPTURE
+* CLAIM
+* UNCLAIM
+* UPGRADE
+* PLOTS
+* TRAVEL
+* PVP
+* PVE
+* BUILD
+* USE
+* CHEST
+* MOBS
+* PORTALS
 
-### PEACEFUL
-Set the `PEACEFUL` property flag to true to make a kingdom peaceful, so that it cannot be attacked and its members cannot PvP or attack other kingdoms.
-```
-/k admin flag kingdom (name) PEACEFUL true
-```
