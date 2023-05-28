@@ -1,5 +1,11 @@
 This page covers all details about towns in Konquest. On this page...
-1. TODO
+1. [Overview](https://github.com/Rumsfield/konquest-doc/wiki/Towns#overview)
+2. [Town Features](https://github.com/Rumsfield/konquest-doc/wiki/Towns#town-features)
+3. [Settling Towns](https://github.com/Rumsfield/konquest-doc/wiki/Towns#settling-towns)
+4. [Residency](https://github.com/Rumsfield/konquest-doc/wiki/Towns#residency)
+5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Towns#management)
+6. [Capturing Towns](https://github.com/Rumsfield/konquest-doc/wiki/Towns#capturing-towns)
+7. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Towns#properties)
 
 ## Overview
 A Town is an area of claimed land with a Monument in the game world. Players create new towns for their kingdom with the command `/k settle (name)`. Kingdoms start with a special town, called the Capital, that has extra immunity conditions. When the capital is captured, the [kingdom is removed](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-conquering). When a town is captured, it changes ownership to the attacking player's kingdom, which then has access to all chests and containers within town land.
