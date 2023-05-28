@@ -64,7 +64,7 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/936e7aed-f0b9-4470-8339-5144eaebc151)
 
-## Abandoned Towns
+### Abandoned Towns
 When a town has no lord, either because they left or got pruned while offline, it is considered abandoned. Players can use the command `/k town (name) lord` to take over as the new town lord. There are some restrictions on which players can do this:
 * When the town has knights, only the knights may take over as lord.
 * When the town has no knights but has residents, only the residents may take over as lord.
@@ -92,22 +92,48 @@ Only the town lord and knights can use the Town Management Menu, by specifying a
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/bbddae37-6007-46ab-8b8a-29bbe4e9c736)
 
-### Options
+### Town Plots
+_Grass Block Icon, Knights & Lord_
 
-### Upgrades
+The claimed land of a town can be divided up into plots where only specific residents are allowed to build and open chests. If `core.plots.ignore_knights: true`, then knights can always build and use chests in any town plot. The town lord always ignores plot protections. For more details, see the [Town Plots](https://github.com/Rumsfield/konquest-doc/wiki/Plots) page.
 
 ### Shields & Armor
+_Shield and Diamond Chestplate Icons, Knights & Lord_
 
-### Town Plots
+Players can pay for added protection in towns using Favor. Shields protect from all attacks for a limited time. Armor protects from block breaks for a limited number of blocks. Both shields and armor are purchased through the Town Management Menu. For more details, see the [Shields & Armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) page.
 
-## Capturing Towns
+### Upgrades
+_Golden Apple Icon, Lord_
 
-## Trade Specialization
+Town upgrades improve various things about a town, like the amount of items dropped from animals to the quality of enchanting recipes. If the setting `core.towns.capture_upgrades: true`, then towns keep upgrades when they are captured by other kingdoms, else the upgrades are removed. Upgrades require an initial cost in favor, and also a continued population to stay active. If a town no longer has enough population to meet an upgrade's requirement, the upgrade will down-grade to the previous level, or become disabled if there is no lower level. For more details, see the [Upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades) page.
+
+### Town Options
+_Paper Icon, Lord_
+
+Every town has a set of options that each town lord can modify. Each option is either `true` or `false`, and clicking on the option icon changes it to the opposite value.
+| Option | Description | Default Value | Menu Icon |
+| --- | --- | --- | --- |
+Open | All kingdom members can build and use chests | False | Dark Oak Door
+Plot | Residents can only build and use chests in plots | False | Diamond Shovel
+Friendly Redstone | Kingdom members can use redstone switches and doors | True | Lever
+Enemy Redstone | Enemies can use redstone switches and doors | False | Redstone Dust
+Iron Golem Offense | Iron Golems will attack all enemies who enter | False | Iron Sword
+
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/90dac4e0-50d7-4a3f-8961-6b319d0f2e5e)
+
+### Trade Specialization
+_Emerald Icon, Lord_
+
 Every town can choose one villager [profession](https://minecraft.fandom.com/wiki/Villager#Professions) to specialize, for example librarian. Any villager with the same profession inside of town land will receive a discount on all trades. The discount is configured as a percentage of the original item amounts, `core.towns.discount_percent`. Enable this feature by setting `core.towns.discount_enable: true`. Allow for discounts to stack on top of other discounts, like curing zombie villagers, by setting `core.towns.discount_stack: true`.
 
 Note that the specializations "NONE" and "NITWIT" will not do anything, and give no discounts to any villager trades.
 
+![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/9500fead-f59a-4a88-b2c9-fa01d8ffd180)
+
 For example, for a default value `core.towns.discount_percent` = 50 and specialization of librarian, if the first trade was originally 24 paper for 1 emerald, the discounted trade would be 24 x (50/100) = **12 paper** for 1 emerald. **The librarian must be located within town land that has the librarian specialization.**
+
+## Capturing Towns
+When players attack an enemy town, they can break blocks within claimed land, but cannot access chests or kill farm animals. In order to capture the town for their kingdom, they must go to the **Monument** and destroy all (default 12) critical (default obsidian) blocks. The player that destroys the last critical block captures the town for their kingdom, and becomes the town's new lord. For more details on town attacks, raiding and protections, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#raiding-enemy-towns) page.
 
 ## Properties
 Towns have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
