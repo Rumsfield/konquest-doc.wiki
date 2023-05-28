@@ -95,6 +95,14 @@ Once a kingdom is protected, enemy players cannot break/place blocks, or otherwi
 ### Capital Immunity
 If the core.yml option `core.kingdoms.capital_immunity_towns` is greater than 0, then the kingdom capital will be immune from attacks while there are at least that many other towns in the kingdom. For example, if the option is set to 3, and there are 3 towns controlled by the kingdom, then its capital cannot be attacked by enemy players. The enemies must first capture at least 1 of the towns to disable the capital immunity.
 
+### Kingdom Conquering
+When a kingdom's capital is captured by enemies destroying the critical blocks within the Monument, the kingdom is conquered and removed from the game. When this happens...
+* Any remaining towns in the conquered kingdom are removed (Monument deleted, land claims disappear, but any surrounding buildings remain).
+* The capital turns into a regular town with the same name as the conquered kingdom, now owned by the enemy kingdom.
+* The kingdom is removed and all member players are exiled as Barbarians.
+
+A kingdom's capital can be set up to prevent it from being captured. Use the command `/k admin flag capital (kingdom) CAPTURE false` to set the CAPTURE property flag of the capital to false, which will prevent any attacks on the capital's Monument.
+
 ## Management
 Kingdoms have the following management features:
 
