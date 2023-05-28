@@ -2,6 +2,7 @@ Plugin Info
 * [Home](https://github.com/Rumsfield/konquest-doc/wiki)
 * [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts)
 * [Features](https://github.com/Rumsfield/konquest-doc/wiki/Features)
+  * [Kingdoms](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms)
   * [Loot Table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table)
   * [Town Upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades)
   * [Town Shields & Armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor)
