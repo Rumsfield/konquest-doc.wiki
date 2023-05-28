@@ -3,8 +3,10 @@ This page covers all details about kingdoms in Konquest.
 ## Overview
 A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
 
+### Claimed Land Benefits
 The claimed land of towns and the capital of a kingdom will always protect chests and other containers from other kingdom's players when core.yml options `core.kingdoms.protect_containers_use`, `core.kingdoms.protect_containers_break`, and `core.kingdoms.protect_containers_explode` are set to `true`. Enemy players cannot use the travel command inside of claimed kingdom land when `core.kingdoms.no_enemy_travel: true`. Enemies also cannot use ender pearls inside of kingdom land when `core.kingdoms.no_enemy_ender_pearl: true`.
 
+### Smallest Kingdom EXP Boost
 When `core.kingdoms.smallest_exp_boost_percent` is greater than 0, the players in the kingdoms with the fewest members receive bonus EXP from normal sources, as a percentage from the setting. This setting can help give smaller kingdoms an advantage against larger kingdoms, and best works when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`), or else the newest player kingdom will get the EXP boost.
 
 ## Kingdom Types
@@ -63,10 +65,13 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 ### Membership Restrictions
 Players cannot join a kingdom if it has more members than the smallest kingdom by an amount set by `core.kingdoms.max_player_diff` (set to 0 to disable). For example, if it's set to 4, then no kingdom will be able to have more than 4 members greater than any other kingdom. This feature allows the server to control the membership size of kingdoms by not letting a single kingdom grow too large relative to the others. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
 
+### Switching Kingdoms
 If `core.kingdoms.allow_exile_switch: false`, then players cannot change kingdoms after they join their first kingdom as a new barbarian player. They may only re-join their original kingdom after becoming a barbarian, and an admin would have to manually add them to another kingdom. This setting is intended for servers where players must choose a fixed admin kingdom and stick with it.
 
+### Join/Exile Cooldowns
 There are cooldown timers for joining and leaving kingdoms, set by `core.kingdoms.join_cooldown` and `core.kingdoms.exile_cooldown` respectively. Players cannot repeatedly join or leave kingdoms within the cooldown times in seconds from these settings. This setting can be used to prevent players from frequently joining and leaving kingdoms, possible with intent to grief.
 
+### Per-Kingdom Join Permissions
 If `core.kingdoms.per_kingdom_join_permissions: true`, then every player needs a unique [permission](https://github.com/Rumsfield/konquest-doc/wiki/Permissions) node in order to join every kingdom. The permission is `konquest.join.(kingdom)`, where (kingdom) must match the kingdom's name. For example, a player needs to have the permission `konquest.join.rome` in order to join a kingdom named Rome. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
 
 ### Offline Player Pruning
@@ -79,6 +84,7 @@ A kingdom becomes protected when not enough members are online, which is control
 
 Once a kingdom is protected, enemy players cannot break/place blocks, or otherwise attack any towns in the kingdom. Protection ends when enough kingdom members log back onto the server.
 
+### Capital Immunity
 If the core.yml option `core.kingdoms.capital_immunity_towns` is greater than 0, then the kingdom capital will be immune from attacks while there are at least that many other towns in the kingdom. For example, if the option is set to 3, and there are 3 towns controlled by the kingdom, then its capital cannot be attacked by enemy players. The enemies must first capture at least 1 of the towns to disable the capital immunity.
 
 ## Kingdom Management
