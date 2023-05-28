@@ -43,8 +43,8 @@ Example hologram:
 
 | Placeholder | Description |
 | --- | --- |
-%rel_konquest_relation% | The type of relationship between two players
-%rel_konquest_relation_color% | The color of the relationship between two players
+%rel_konquest_relation% | The type of relationship between two players (enemy, friendly, etc)
+%rel_konquest_relation_color% | The color code of the relationship between two players, put before other text to change its color
 
 ## Kingdom Leaderboard Placeholders
 
