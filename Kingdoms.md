@@ -1,12 +1,12 @@
 This page covers all details about kingdoms in Konquest. On this page...
 1. [Overview](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#overview)
 2. [Kingdom Types](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-types)
-3. [Membership](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-membership)
-4. [Protection](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-protection)
-5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-management)
+3. [Membership](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#membership)
+4. [Protection](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#protection)
+5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#management)
 6. [Diplomacy](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#diplomacy)
-7. [Payments](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-payments)
-8. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-properties)
+7. [Payments](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#payments)
+8. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#properties)
 
 ## Overview
 A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
@@ -40,7 +40,7 @@ The type and behavior of a kingdom can be viewed in-game through the kingdom inf
 
 The default gameplay is for players to create their own **Standard Player** kingdoms where the creator becomes the kingdom master, and the kingdoms members can pvp and attack other kingdoms through diplomacy. Admins can create **Standard Admin** or **Peaceful Admin** kingdoms in the server if they want to set up fixed kingdoms for players to join.
 
-## Kingdom Membership
+## Membership
 By default, players belong to no kingdom and are [barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians). Players may become a member of a kingdom by creating their own or joining an existing one. Kingdoms have 3 types of membership:
 1. Member - Joins the kingdom.
 2. Officer - Member gets promoted by master.
@@ -87,7 +87,7 @@ When `core.kingdoms.offline_timeout_days` is greater than 0, Konquest periodical
 * `True` - Removed from all towns and kingdom membership, becomes an exiled Barbarian. If the player was the last kingdom member, and the kingdom is not an Admin Kingdom, then the kingdom is disbanded and all towns removed.
 * `False` - Removed only from all town residencies. The player remains as a kingdom member.
 
-## Kingdom Protection
+## Protection
 A kingdom becomes protected when not enough members are online, which is controlled by core.yml options. If `core.kingdoms.no_enemy_edit_offline: true`, any kingdom becomes protected when the number of online members drops below the amount given by `core.kingdoms.no_enemy_edit_offline_minimum`. Once there are not enough online members, a warmup timer counts down in seconds given by `core.kingdoms.no_enemy_edit_offline_warmup`. When the warmup timer ends, the kingdom becomes protected. This helps prevent members abusing protection by logging off during a raid, and gives the attackers some time to continue capturing a town.
 
 Once a kingdom is protected, enemy players cannot break/place blocks, or otherwise attack any towns in the kingdom. Protection ends when enough kingdom members log back onto the server.
@@ -95,7 +95,7 @@ Once a kingdom is protected, enemy players cannot break/place blocks, or otherwi
 ### Capital Immunity
 If the core.yml option `core.kingdoms.capital_immunity_towns` is greater than 0, then the kingdom capital will be immune from attacks while there are at least that many other towns in the kingdom. For example, if the option is set to 3, and there are 3 towns controlled by the kingdom, then its capital cannot be attacked by enemy players. The enemies must first capture at least 1 of the towns to disable the capital immunity.
 
-## Kingdom Management
+## Management
 Kingdoms have the following management features:
 
 | Feature | Officer Access | Master Access | Command | Menu Icon |
@@ -154,7 +154,7 @@ When kingdoms are in trade, kingdom members get access to trade specialization d
 When kingdoms are in an alliance, they get the benefits of trade plus the ability to travel to each other's towns. Lastly, they have a defensive pact
 which means that if another kingdom declares war on one ally, the other will also go to war. Player names and town borders will be colored based on `core.colors.ally_primary` and `core.colors.ally_secondary`.
 
-## Kingdom Payments
+## Payments
 Kingdoms can provide a means for passive income payments to its members in the form of kingdom payments. Konquest can deposit favor (currency) to player's accounts using any chosen economy plugin and Vault. The payment is periodic and the amount is configurable based on a player's towns and role within the kingdom. Payments are given every `core.favor.kingdoms.pay_interval_seconds` seconds, with a maximum payment amount of Favor limited to `core.favor.kingdoms.pay_limit`. To disable kingdom payments, set `core.favor.kingdoms.pay_interval_seconds` to 0.
 
 Payments are based on:
@@ -206,7 +206,7 @@ Y = Kingdom's total town residents = 50
 Bonus = ((0.25 * 200) + (0.1 * 50)) * (50/100) = 27.5
 ```
 
-## Kingdom Properties
+## Properties
 Kingdoms have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#property-flags-only-for-kingdoms) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
 
 Use the command `/k admin flag kingdom (name)` to list all current property flag settings.
