@@ -1,6 +1,19 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.11.2
+* **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Bug Fixes
+    * Fixed errors when plugin enables in older versions of Minecraft.
+    * Fixed errors on block breaks in older versions of Minecraft.
+  * Minor Improvements
+    * Updated console message formats on plugin startup to more clearly display status.
+    * Added command usage print-out when a command is given invalid arguments.
+    * Added property labels to kingdom, town and player icons in GUI menus.
+
 ## 0.11.1
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4
 * **Supported server(s):** Spigot, Paper, Purpur
