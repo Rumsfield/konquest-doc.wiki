@@ -1,6 +1,17 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.11.3
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Updated Spigot API to version 1.20.1-R0.1-SNAPSHOT.
+  * Added support for Minecraft 1.20.1.
+  * Minor Features
+    * Added automatic backups of Konquest data folder (kingdom, player, etc. info).
+    * Older backups are automatically deleted based on setting in core.yml, default 10.
+
 ## 0.11.2
 * **Supported Minecraft version(s):** 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4
 * **Supported server(s):** Spigot, Paper, Purpur
