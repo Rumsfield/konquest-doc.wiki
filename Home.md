@@ -17,18 +17,11 @@ For frequently asked questions, see [FAQ](https://github.com/Rumsfield/konquest-
 The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest version only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work. Konquest is only a Spigot plugin, and **is not designed to work with mods like Fabric**.
 | Minecraft Version | Works with Konquest |
 | --- | --- |
-1.16.4 | Yes
 1.16.5 | Yes
-1.17 | Yes
 1.17.1 | Yes
-1.18 | Yes
-1.18.1 | Yes
 1.18.2 | Yes
-1.19 | Yes
-1.19.1 | Yes
-1.19.2 | Yes
-1.19.3 | Yes
 1.19.4 | Yes
+1.20.1 | Yes
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
