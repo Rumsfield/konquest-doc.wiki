@@ -1,4 +1,4 @@
-> Updated for version 0.11.0
+> Updated for version 0.11.3
 # core.yml Configuration
 
 This is the core.yml configuration file for Konquest, which contains almost all plugin options. Note the following:
