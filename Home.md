@@ -38,10 +38,12 @@ Any [economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy) plugin whi
 Soft Dependencies - Optional add-ons
 | Plugin | Recommended Version |
 | --- | --- |
-[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-16-ready-multi-currency.62575/) | 4.0.9.10
+[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) | Latest
+[ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) | Latest
 [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | Latest
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Latest
 [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | Latest
+[BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) | Latest
 [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Latest
 
 ## First-Time Installation
