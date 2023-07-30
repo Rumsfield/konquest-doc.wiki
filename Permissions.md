@@ -1,4 +1,4 @@
-> Updated for version 0.11.0
+> Updated for version 0.12.0
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
@@ -45,6 +45,7 @@ konquest.command.favor true
 konquest.* | Gives access to all Konquest permissions | OP
 konquest.command | Gives access to the base "/k" command | Default
 konquest.command.* | Gives access to all regular Konquest commands | OP
+konquest.create.* | Gives access to creating all territories | Default
 konquest.admin.* | Gives access to all admin sub-commands | OP
 konquest.directive.* | Gives access to all Konquest directives | Default
 konquest.compass | Compass points to nearest enemy town | Default
@@ -74,6 +75,13 @@ konquest.command.stats | Display the stats book | Default
 konquest.command.town | Manage a town | Default
 konquest.command.travel | Travel to a friendly town | Default
 konquest.command.unclaim| Unclaim land for a town | Default
+
+## Create Permissions
+| Node | Description | Default Access
+| --- | --- | --- |
+konquest.create.camp | Create barbarian camps | Default
+konquest.create.town | Create towns as a kingdom member | Default
+konquest.create.kingdom | Create new kingdoms | Default
 
 ## Admin Sub-Command Permissions
 | Node | Description | Default Access
