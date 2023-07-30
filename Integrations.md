@@ -16,7 +16,11 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
 * Set a custom hex color, ff00ff: #ff00ffMod
 
 ## Dynmap & BlueMap
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) and [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) are like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. Konquest will automatically draw all territory areas on the Dynmap and/ore BlueMap web map in a browser.
+[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) and [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) are like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. Konquest will automatically draw all territory areas on the Dynmap and/ore BlueMap web map in a browser, when enabled in the core.yml configuration file.
+* `core.integration.map_options.enable_kingdoms` - Render kingdom capitals and towns on the web-based map view.
+* `core.integration.map_options.enable_camps` - Render barbarian camps on the web-based map view.
+* `core.integration.map_options.enable_sanctuaries` - Render sanctuaries on the web-based map view.
+* `core.integration.map_options.enable_ruins` - Render ruins on the web-based map view.
 
 ## DiscordSRV
 [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and vice-versa. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
