@@ -1,10 +1,11 @@
-> Updated for version 0.11.1
+> Updated for version 0.12.0
 # Konquest Placeholders
 Konquest acts as a Placeholders Expansion with the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. This page lists all available placeholders in Konquest. You must include the PlaceholderAPI plugin JAR in your server's plugins folder to use these placeholders.
 
 Test a placeholder by running command:
 ```
 /papi parse me <placeholder>
+/papi parserel <player1> <player2> <relational placeholder>
 ```
 
 ## Holographic Displays
@@ -44,7 +45,8 @@ Example hologram:
 | Placeholder | Description |
 | --- | --- |
 %rel_konquest_relation% | The type of relationship between two players (enemy, friendly, etc)
-%rel_konquest_relation_color% | The color code of the relationship between two players, put before other text to change its color
+%rel_konquest_relation_color% | The primary color of the relationship between two players, put before other text to change its color
+%rel_konquest_relation2_color% | The secondary color of the relationship between two players, put before other text to change its color
 
 ## Kingdom Leaderboard Placeholders
 
