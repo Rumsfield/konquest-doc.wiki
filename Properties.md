@@ -1,3 +1,4 @@
+> Updated for version 0.12.0
 # Konquest Property Flags
 Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-name-flag-value).
 
