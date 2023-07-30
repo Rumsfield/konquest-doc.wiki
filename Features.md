@@ -60,7 +60,7 @@ All player names in chat and above player models are colored relatively: All ene
 * Allied players in different kingdoms in an alliance.
 * Barbarian players without a kingdom.
 
-**Note: the colors used in core.yml must match the ChatColor names found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/ChatColor.html).**
+**Note: The primary colors used in core.yml must match the ChatColor names found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/ChatColor.html). The secondary colors can use ChatColor names or Hex (#RRGGBB) color values.**
 
 ### Barbarian Camps
 [Barbarian](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians) players cannot settle towns, however they can create camps to protect their containers and prevent hostile mob spawns. Barbarians can only have one active camp. The size of the camp is configurable. A barbarian creates a camp by placing a bed in The Wild. While the camp is active, only the owner may access containers within. If any player destroys the bed, then the camp is destroyed and the containers can be accessed.
