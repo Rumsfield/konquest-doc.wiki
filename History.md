@@ -1,6 +1,35 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 0.12.0
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.1
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * New/Improved Integrations
+    * Added support for ChestShop and BlueMap.
+    * Updated web map label HTML formatting.
+    * Updated support for QuickShop to work with latest versions.
+  * Core Configuration
+    * Added map options for rendering kingdoms, sanctuaries, camps and ruins.
+    * Added kingdom option to allow kingdom masters to change the web map color, or only allow admins.
+    * Added camp clan options to join a clan group while the other members are offline, and to allow travel by enemies while inside of a camp.
+    * Updated secondary colors to support Hex (#RRGGBB) color codes, as well as chat colors. Also updated more GUI labels and displays to use secondary colors instead of primary colors.
+  * Property Flags
+    * Added SHOP flag for towns, capitals and sanctuaries, to control whether players can create chest shops.
+    * Added membership flags for kingdoms, towns and capitals to control joining, leaving, promoting, demoting, and transferring.
+    * Updated admin flag command to display more info, and to restore flags to default from properties.yml.
+    * Updated info menus to display some property flags.
+  * Commands
+    * Added new kingdom sub-command "/k kingdom webmap" to customize web map render color.
+    * Added console-only command "konquest reload" which reloads the configuration for the plugin.
+  * Permissions
+    * Added "konquest.create.*" permissions to allow players to create camps, kingdoms and towns.
+  * Miscellaneous Improvements
+    * Updated minimum Java version requirement to Java 11.
+    * Fixed enemy mining fatigue updating when kingdom diplomacy changes.
+    * Updated town menu to replace the "Requests" page with a more general "Manage" page which opens a specific town's management menu.
+
 ## 0.11.4
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.1
 * **Supported server(s):** Spigot, Paper, Purpur
