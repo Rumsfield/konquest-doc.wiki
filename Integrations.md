@@ -1,10 +1,10 @@
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
 
-## QuickShop
-[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-17-ready-multi-currency.62575/) is a chest shop plugin which allows players to make customs shops to buy/sell their items for favor. Only the shop owner may access the contents of the associated chest. Konquest can integrate with QuickShop (`core.integration.quickshop`) to offer the following features:
+## QuickShop & ChestShop
+[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) and [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) are chest shop plugins which allow players to make customs shops to buy/sell their items for favor. Only the shop owner may access the contents of the associated chest. Konquest can integrate with QuickShop (`core.integration.quickshop`) and ChestShop (`core.integration.chestshop`) to offer the following features:
 * Players may only create shops within friendly town land. Shops cannot be created in The Wild.
-* Players cannot trade with enemy shops.
+* Players can only trade with shops in their own kingdom's land, or other kingdoms with a diplomatic relationship of Trade or Alliance. Players can also trade with shops within Sanctuary land.
 * Upon town capture, all shops within the town land are removed, leaving behind the chests and items to be taken.
 
 ## LuckPerms
@@ -15,8 +15,8 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
 * Set a dark red prefix with standard codes: &4Admin
 * Set a custom hex color, ff00ff: #ff00ffMod
 
-## Dynmap
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) is like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. When Dynmap is included in your server's plugins folder, Konquest will automatically draw all territory areas on the Dynmap web map when the core.yml option `core.integration.dynmap` is **true**.
+## Dynmap & BlueMap
+[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) and [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) are like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. Konquest will automatically draw all territory areas on the Dynmap and/ore BlueMap web map in a browser.
 
 ## DiscordSRV
 [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and vice-versa. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
