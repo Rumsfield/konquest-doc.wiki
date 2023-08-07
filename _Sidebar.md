@@ -23,6 +23,7 @@
   * [:star: Core](https://github.com/Rumsfield/konquest-doc/wiki/Core)
   * [:alien: Language](https://github.com/Rumsfield/konquest-doc/wiki/Language)
 * [:construction_worker: Setup](https://github.com/Rumsfield/konquest-doc/wiki/Setup)
+  * [:church: Sanctuaries](https://github.com/Rumsfield/konquest-doc/wiki/Sanctuaries)
   * [:statue_of_liberty: Monument Templates](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates)
   * [:moyai: Ruins](https://github.com/Rumsfield/konquest-doc/wiki/Ruins)
   * [:heavy_dollar_sign: Economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy)
