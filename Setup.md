@@ -1,4 +1,4 @@
-> Updated for version 0.11.0
+> Updated for version 0.12.1
 # Konquest Setup Guide
 This page outlines the steps necessary to use Konquest on a Spigot or Paper server. You should have completed the first-time installation steps on the [Home](https://github.com/Rumsfield/konquest-doc/wiki#first-time-installation) page, and included Vault and your desired economy plugin on your server. This guide will continue assuming the default core.yml configuration file.
 
@@ -10,7 +10,7 @@ The overall steps for setup are:
 5. Save & repeat as desired
 
 ### Allowed worlds
-By default, all worlds are allowed to have kingdoms except for those worlds listed in the world blacklist. This list is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_blacklist`. When `core.world_blacklist_reverse` is set to **false**, world names in the list cannot contain kingdoms or towns. Else, if `core.world_blacklist_reverse` is **true**, then only the world names in the list can contain kingdoms and towns.
+By default, all worlds are allowed to have kingdoms except for those worlds listed in the world blacklist. This list is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_blacklist`. When `core.world_blacklist_reverse` is set to **false**, world names in the list cannot contain kingdoms or towns. Else, if `core.world_blacklist_reverse` is **true**, then only the world names in the list can contain kingdoms and towns. Note that these worlds can still contain Sanctuaries, Monument Templates, and Ruins.
 ```
 core:
   world_blacklist:
@@ -18,6 +18,14 @@ core:
   - world_the_end
   - example_world_name
   world_blacklist_reverse: false
+```
+
+### Ignored Worlds
+There is another list of world names in the core configuration, `core.world_ignorelist`, which will disable all Konquest features in those worlds. Use this list to include the names of worlds that you don't want players to use most Konquest commands in, like settling towns, creating barbarian camps, or travelling. By default, the list is empty: `core.world_ignorelist: []`. Add world names using a list format to ignore them:
+```
+core.world_ignorelist:
+- world_the_end
+- spawn_world
 ```
 
 ## 1. Create a Sanctuary
